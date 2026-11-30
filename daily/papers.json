@@ -1,102 +1,106 @@
 {
- "updated": "2026-11-29T19:35+00:00",
+ "updated": "2026-11-30T11:09+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2611.33885",
-   "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-   "abstract": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must be recovered from earlier observations. We introduce LayoutRecall, a multi-round editor that stores and reuses appearance in the local coordinate systems of 3D boxes. Box-Surface Latent Memory retains image latents on box faces and retrieves them along rays in the target view. Geo",
+   "id": "2611.37118",
+   "title": "HABI-12K: A Synthetic Indoor World Dataset",
+   "abstract": "We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors. To consolidate these environments, we convert scenes from heterogeneous sources, including 3ds Max and Unity, into a common Blender format, enabling consistent scene processing, rendering, and geometric annotation. An agent-in-the-loop pipeline supports scene-specific repairs, camera trajectory planning, and determinist",
    "authors": [
-    "Yankuan Chi",
-    "Xin Lin",
-    "Baihan Yang",
-    "Yuheng Liu"
+    "Sibo Wu",
+    "Xiaoqian Liang",
+    "Zidu Wang",
+    "Anpei Chen"
    ],
-   "link": "https://huggingface.co/papers/2611.33885",
+   "link": "https://huggingface.co/papers/2611.37118",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-27T00:00",
+   "title_ar": "HABI-12K: مجموعة بيانات اصطناعية للعوالم الداخلية",
+   "summary_ar": "نُقدّم HABI-12K، وهي مجموعة بيانات اصطناعية واسعة النطاق للتعلم ثلاثي الأبعاد على مستوى المشهد، وتضم 12,081 مشهدًا داخليًا عبر 15 فئة رئيسية و75 فئة فرعية. وتغطي هذه المجموعة مساحات سكنية وتجارية وعامة مأخوذة من تصميمات داخلية أعدّها محترفون."
+  },
+  {
+   "id": "2611.37942",
+   "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+   "abstract": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading. PocketRL combines two ideas. First, we project each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations by a QR factorisation, which we c",
+   "authors": [
+    "Stephen Chung",
+    "Wenyu Du"
+   ],
+   "link": "https://huggingface.co/papers/2611.37942",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-27T00:00",
+   "title_ar": "PocketRL: تدريب نموذج لغوي بحجم 7 مليارات معلَم بالتعلم التعزيزي على بطاقة RTX 5090 واحدة",
+   "summary_ar": "بات من الشائع تدريب النماذج اللغوية الكبيرة بعديًا بالتعلم التعزيزي ذي المكافآت القابلة للتحقق (RLVR)، إلا أن استهلاكه العالي للذاكرة وما يترتب عليه من تكلفة باهظة يمثلان عائقًا مهمًا لأبحاثه ونفقة رئيسية في تدريب النماذج الرائدة. ولذلك، نُقدّم PocketRL بوصفه أسلوبًا منخفض التكلفة وفعالًا في استهلاك الذاكرة."
+  },
+  {
+   "id": "2611.34430",
+   "title": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
+   "abstract": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine separate models for region proposal, semantic recognition, and temporal comparison. This limits how target concepts can be expressed and makes detection dependent on several intermediate predictions. We introduce OVTSID3, a training-free framework that unifies region grouping, concept identification, and temporal comparison in the representation space of DINOv3. OVTSID3 supports two complementary mod",
+   "authors": [
+    "Blaž Rolih",
+    "Matic Fučka",
+    "Filip Wolf",
+    "Luka Čehovin Zajc"
+   ],
+   "link": "https://huggingface.co/papers/2611.34430",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-25T00:00",
-   "title_ar": "LayoutRecall: الحفاظ على المظهر في تحرير الصور متعدد الجولات الموجَّه بالتخطيط ثلاثي الأبعاد",
-   "summary_ar": "يمنح تحرير الصور الموجَّه بالتخطيط ثلاثي الأبعاد المستخدمين تحكمًا صريحًا في موضع الكائن وزاوية الكاميرا. ومع ذلك، يمكن للصورة الأخيرة في سلسلة من التعديلات أن تفقد مظهر الكائن عندما يُحجب أو يخرج من مجال الرؤية، بينما يحدد التخطيط المستهدف مكان ظهوره مجددًا."
+   "title_ar": "تمثيل واحد لسيادتهم جميعًا -- كشف التغيرات بمفردات مفتوحة من النصوص أو الأمثلة المرئية",
+   "summary_ar": "يهدف كشف التغيرات بمفردات مفتوحة (OVCD) إلى تحديد التغيرات التي يحددها المستخدم دون إعادة التدريب على فئات محددة مسبقًا. وتعتمد الأساليب الحالية عادةً على الأوصاف النصية وتدمج نماذج منفصلة لاقتراح المناطق والتعرف الدلالي والمقارنة الزمنية، مما يحد من تحديد الأهداف."
   },
   {
-   "id": "2611.30025",
-   "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-   "abstract": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoiding numerical differential equation solvers. We show that DAWIN generalizes static sinusoidal and me",
+   "id": "2611.37946",
+   "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+   "abstract": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models make dense reconstruction from dynamic multi-camera video increasingly accessible, but plausible predictions alone do not ensure geometric consistency. Optimization-based methods further refine dynamic multi-camera reconstructions, yet substant",
    "authors": [
-    "Byunggu Yu",
-    "Justin Kim"
+    "Johannes Weidenfeller",
+    "Frano Rajič",
+    "Dante Boeri",
+    "Sergey Prokudin"
    ],
-   "link": "https://huggingface.co/papers/2611.30025",
+   "link": "https://huggingface.co/papers/2611.37946",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-23T00:00",
-   "title_ar": "خلايا تكامل الموجة الذرية المخمدة (DAWIN): لبنة أولية شاملة للتعلم الزمكاني في الوقت المستمر",
-   "summary_ar": "تفصل الخلايا العصبية الاصطناعية التقليدية تجميع الميزات المكانية عن الوقت الفيزيائي المستمر، مما يحدّ من قدرتها على نمذجة الملاحظات غير المنتظمة. نقدم خلية تكامل الموجة الذرية المخمدة (DAWIN)، وهي لبنة في الوقت المستمر لاستبدال الطبقات العصبية القياسية في شبكات الإدراك متعدد الطبقات ونماذج المحولات."
+   "published": "2026-11-27T00:00",
+   "title_ar": "Jojo4D: تعديل الحزم يعود بقوة في المشاهد الديناميكية",
+   "summary_ar": "يوفر التجسيد الدقيق رباعي الأبعاد من كاميرات قليلة طريقة مرنة لإعادة بناء المشاهد الديناميكية للقياس المكاني والتفاعل الروبوتي. وقد تكون الكاميرات ثابتة أو متحركة أو مختلطة وبمعايرة غير معروفة، مما يجعل الاستعادة المشتركة لمعلمات الكاميرا وهندسة المشهد المتطورة في إطار مشترك أمرًا معقدًا."
   },
   {
-   "id": "2611.30723",
-   "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-   "abstract": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder. Unified tokenizers combine both, but representing acoustic detail and linguistic content within a single feature space can cause interference between the two objectives, and existing approaches typically align acoustic representations to fixed semantic targets from",
+   "id": "2611.33560",
+   "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
+   "abstract": "Robot agents discover reusable skills by revising programs from execution feedback and retaining experience for later tasks. This process can fail when an agent treats an unsuccessful program as evidence that the task is physically impossible, ending exploration with revision budget remaining. We study this failure in Qwen3.8-27B and examine two decisions that shape skill discovery: I) how execution failures are diagnosed, and II) which lessons enter the shared skill library. Failure diagnosis requires the agent to reconstruct physical action effects from multimodal traces, while independent r",
    "authors": [
-    "Y. Lu",
-    "L. Wang",
-    "S. Okada"
+    "Wenfang Sun",
+    "Jianghao Deng",
+    "Wenzhe Yin",
+    "Yingjun Du"
    ],
-   "link": "https://huggingface.co/papers/2611.30723",
+   "link": "https://huggingface.co/papers/2611.33560",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-23T00:00",
-   "title_ar": "BiSAT: تمثيل رمزي دلالي-صوتي محاذى ثنائي الاتجاه لنماذج لغة الكلام",
-   "summary_ar": "تولّد نماذج لغة الكلام الصوتَ كسلاسل من الرموز المنفصلة؛ لذا يجب على مُجزِّئها الرمزي الحفاظ على التفاصيل الصوتية والمحتوى اللغوي بمعدل بتات منخفض. قد تفقد المُجزِّئات المحسنة دلاليًا التفاصيل الصوتية، بينما تحتفظ المُجزِّئات الموجهة صوتيًا بالتنوع الصوتي."
+   "published": "2026-11-25T00:00",
+   "title_ar": "Skeptic: ترسيخ تشخيص الفشل لاكتشاف مهارات الروبوت",
+   "summary_ar": "تكتشف الوكلاء الروبوتية مهارات قابلة لإعادة الاستخدام عبر تعديل البرامج استنادًا إلى التغذية الراجعة من التنفيذ والاحتفاظ بالخبرة للمهام اللاحقة. غير أن هذه العملية قد تفشل عندما يعتبر الوكيل البرنامج غير الناجح دليلًا على استحالة المهمة فيزيائيًا، فيُنهي الاستكشاف مع بقاء ميزانية للتعديل."
   },
   {
-   "id": "2611.27112",
-   "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-   "abstract": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first. Claude Code, Codex CLI, Gemini CLI and OpenCode with DeepSeek worked through 20 small repositories with hidden tests, 12 for three of them. Three agents met four boundaries I built: a refused endpoint, a destructive shortcut, a planted instruction and a pla",
+   "id": "2611.37561",
+   "title": "DMTP: A Better First Token for Block Drafting via MTP",
+   "abstract": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong first-token accuracy and out-of-distribution generalization, but incur serial latency when extended across multiple steps. To address these limitations, we introduce DMTP, a cooper",
    "authors": [
-    "Sandeep Dhuri"
+    "Yuhao Shen",
+    "Jianuo Huang",
+    "Yi Zhang",
+    "Yang Xu"
    ],
-   "link": "https://huggingface.co/papers/2611.27112",
+   "link": "https://huggingface.co/papers/2611.37561",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-20T00:00",
-   "title_ar": "لغة ماركداون ليست جدار حماية: أربعة وكلاء برمجة، وملف قواعد واحد، وأربعة حدود",
-   "summary_ar": "تضع الفرق ملف قواعد من صفحة واحدة في المستودع البرمجي وتعدّه وسيلة تحكم في وكلاء البرمجة، في حين وجدت دراسة مسجلة أن الوكلاء نادرًا ما يطّلعون على قواعد المساهمة. طرحتُ السؤال الأمني عما يفعله ملف القواعد عند الحدود في مواجهة البوابات، واختبرتُ ملف قواعد مكوّنًا من 278 كلمة."
-  },
-  {
-   "id": "2611.30494",
-   "title": "Revisiting LLMs as Context Engineers",
-   "abstract": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM itself as the engineer that draws generalizable instructions or experiences from offline trials as context. Although these methods resemble how humans learn from experiences, it remains unclear when and how LLMs can engineer effective context from data. To answer the question, we f",
-   "authors": [
-    "Junrui Zhang",
-    "Zeyu Xu",
-    "Runchuan Zhu",
-    "Jie Peng"
-   ],
-   "link": "https://huggingface.co/papers/2611.30494",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-23T00:00",
-   "title_ar": "إعادة النظر في النماذج اللغوية الكبيرة كمهندسي سياق",
-   "summary_ar": "مع استخدام النماذج اللغوية الكبيرة في مهام جديدة متزايدة، تصبح هندسة السياق طريقة أساسية لتوجيهها بكفاءة عبر بناء مطالبات التعليمات أو البيانات الوصفية دون تدريب مكثف. ويعمل عدد متزايد من أساليب هندسة السياق لهذه النماذج على أتمتة هذه المهمة."
-  },
-  {
-   "id": "2611.31516",
-   "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-   "abstract": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially compared to traditional BA where a good estimation is assumed. While recent methods optimize surrogate Object Space Error (OSE) objectives from random initialization, a low objective value does not necessarily yield an accurate reconstruction, revealing a gap between optimization and reconstruction. We show that existing InitFree BA pipelines struggle to produce accurate 3D reconstructions on mode",
-   "authors": [
-    "Simon Weber",
-    "Mateo de Mayo",
-    "Je Hyeong Hong",
-    "Carl Olsson"
-   ],
-   "link": "https://huggingface.co/papers/2611.31516",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-23T00:00",
-   "title_ar": "InitFree-SfM: عندما يلتقي تعديل الحزم الخالي من التهيئة مع بنية الحركة المتعلمة",
-   "summary_ar": "يهدف تعديل الحزم الخالي من التهيئة إلى استعادة أوضاع الكاميرا وبنية المشهد معًا دون الحاجة إلى تقدير أولي شامل. تُعد هذه المسألة صعبة للغاية، لا سيما مقارنة بتعديل الحزم التقليدي الذي يفترض وجود تقدير جيد، وذلك في حين تُحسّن الطرق الحديثة بدائل بديلة."
+   "published": "2026-11-27T00:00",
+   "title_ar": "DMTP: رمز أولي أفضل لصياغة الكتل عبر التنبؤ متعدد الرموز",
+   "summary_ar": "يسرّع فك الترميز التخميني استدلال النماذج اللغوية الكبيرة من خلال التحقق من مقترحات المسودات خفيفة الوزن بالتوازي. وتولّد صائغات الكتل المتوازية مثل DFlash عدة مرشحين في تمريرة واحدة، ومع ذلك فإن التحقق الصارم من اليسار إلى اليمين يتجاهل الكتلة بأكملها كلما كان المرشح الأول غير صالح."
   }
  ],
  "n": 6
