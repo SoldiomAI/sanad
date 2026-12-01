@@ -1,106 +1,107 @@
 {
- "updated": "2026-11-30T11:09+00:00",
+ "updated": "2026-12-01T00:19+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2611.37118",
-   "title": "HABI-12K: A Synthetic Indoor World Dataset",
-   "abstract": "We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors. To consolidate these environments, we convert scenes from heterogeneous sources, including 3ds Max and Unity, into a common Blender format, enabling consistent scene processing, rendering, and geometric annotation. An agent-in-the-loop pipeline supports scene-specific repairs, camera trajectory planning, and determinist",
+   "id": "2611.35321",
+   "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+   "abstract": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reasoning steps. Existing vision-based OPD methods reweight or redirect the distillation signal toward image content, leaving individual visual claims in the teacher's reasoning unverified. We propose Visual Verification for On-Policy Distillation (VV-OPD), which checks whether the ima",
    "authors": [
-    "Sibo Wu",
-    "Xiaoqian Liang",
-    "Zidu Wang",
-    "Anpei Chen"
+    "Peizhen Li",
+    "Zehong Cao",
+    "Yugu Li",
+    "Jianglin Qiao"
    ],
-   "link": "https://huggingface.co/papers/2611.37118",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-27T00:00",
-   "title_ar": "HABI-12K: مجموعة بيانات اصطناعية للعوالم الداخلية",
-   "summary_ar": "نُقدّم HABI-12K، وهي مجموعة بيانات اصطناعية واسعة النطاق للتعلم ثلاثي الأبعاد على مستوى المشهد، وتضم 12,081 مشهدًا داخليًا عبر 15 فئة رئيسية و75 فئة فرعية. وتغطي هذه المجموعة مساحات سكنية وتجارية وعامة مأخوذة من تصميمات داخلية أعدّها محترفون."
-  },
-  {
-   "id": "2611.37942",
-   "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-   "abstract": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading. PocketRL combines two ideas. First, we project each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations by a QR factorisation, which we c",
-   "authors": [
-    "Stephen Chung",
-    "Wenyu Du"
-   ],
-   "link": "https://huggingface.co/papers/2611.37942",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-27T00:00",
-   "title_ar": "PocketRL: تدريب نموذج لغوي بحجم 7 مليارات معلَم بالتعلم التعزيزي على بطاقة RTX 5090 واحدة",
-   "summary_ar": "بات من الشائع تدريب النماذج اللغوية الكبيرة بعديًا بالتعلم التعزيزي ذي المكافآت القابلة للتحقق (RLVR)، إلا أن استهلاكه العالي للذاكرة وما يترتب عليه من تكلفة باهظة يمثلان عائقًا مهمًا لأبحاثه ونفقة رئيسية في تدريب النماذج الرائدة. ولذلك، نُقدّم PocketRL بوصفه أسلوبًا منخفض التكلفة وفعالًا في استهلاك الذاكرة."
-  },
-  {
-   "id": "2611.34430",
-   "title": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
-   "abstract": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine separate models for region proposal, semantic recognition, and temporal comparison. This limits how target concepts can be expressed and makes detection dependent on several intermediate predictions. We introduce OVTSID3, a training-free framework that unifies region grouping, concept identification, and temporal comparison in the representation space of DINOv3. OVTSID3 supports two complementary mod",
-   "authors": [
-    "Blaž Rolih",
-    "Matic Fučka",
-    "Filip Wolf",
-    "Luka Čehovin Zajc"
-   ],
-   "link": "https://huggingface.co/papers/2611.34430",
+   "link": "https://huggingface.co/papers/2611.35321",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-25T00:00",
-   "title_ar": "تمثيل واحد لسيادتهم جميعًا -- كشف التغيرات بمفردات مفتوحة من النصوص أو الأمثلة المرئية",
-   "summary_ar": "يهدف كشف التغيرات بمفردات مفتوحة (OVCD) إلى تحديد التغيرات التي يحددها المستخدم دون إعادة التدريب على فئات محددة مسبقًا. وتعتمد الأساليب الحالية عادةً على الأوصاف النصية وتدمج نماذج منفصلة لاقتراح المناطق والتعرف الدلالي والمقارنة الزمنية، مما يحد من تحديد الأهداف."
+   "title_ar": "التحقق من الادعاءات المرئية خطوة بخطوة للتقطير وفق السياسة",
+   "summary_ar": "يمكن للتقطير وفق السياسة (OPD) للاستدلال البصري اللغوي أن ينقل أخطاء المعلم المرئية إلى الطالب. فعندما يخطئ المعلم في تحديد سمة كائن أو يسيء تفسير علاقة مكانية أو قراءة مشهد، يمكن أن تصبح الادعاءات الخاطئة الناتجة أهداف إشراف للطالب."
   },
   {
-   "id": "2611.37946",
-   "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
-   "abstract": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models make dense reconstruction from dynamic multi-camera video increasingly accessible, but plausible predictions alone do not ensure geometric consistency. Optimization-based methods further refine dynamic multi-camera reconstructions, yet substant",
+   "id": "2611.37957",
+   "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+   "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare ",
    "authors": [
-    "Johannes Weidenfeller",
-    "Frano Rajič",
-    "Dante Boeri",
-    "Sergey Prokudin"
+    "Sohee Yang",
+    "Selcuk Gun",
+    "Nora Kassner",
+    "Rafael Mosquera-Gómez"
    ],
-   "link": "https://huggingface.co/papers/2611.37946",
+   "link": "https://huggingface.co/papers/2611.37957",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-27T00:00",
-   "title_ar": "Jojo4D: تعديل الحزم يعود بقوة في المشاهد الديناميكية",
-   "summary_ar": "يوفر التجسيد الدقيق رباعي الأبعاد من كاميرات قليلة طريقة مرنة لإعادة بناء المشاهد الديناميكية للقياس المكاني والتفاعل الروبوتي. وقد تكون الكاميرات ثابتة أو متحركة أو مختلطة وبمعايرة غير معروفة، مما يجعل الاستعادة المشتركة لمعلمات الكاميرا وهندسة المشهد المتطورة في إطار مشترك أمرًا معقدًا."
+   "title_ar": "MultiVerse: مقياس موثوق لاستخدام الأدوات لتفويض المهام في العالم الحقيقي تحت القيود",
+   "summary_ar": "مع تحسن الوكلاء، يفوض المستخدمون مهامًا متزايدة التعقيد تتضمن تسلسلات من استدعاءات الأدوات عبر خدمات متعددة. وغالبًا ما تكون هذه الطلبات غير مكتملة أو مقيدة، مما يتطلب من الوكلاء طلب توضيح أو اتباع تعليمات تغير طريقتهم المعتادة في استخدام الأدوات والتواصل."
   },
   {
-   "id": "2611.33560",
-   "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
-   "abstract": "Robot agents discover reusable skills by revising programs from execution feedback and retaining experience for later tasks. This process can fail when an agent treats an unsuccessful program as evidence that the task is physically impossible, ending exploration with revision budget remaining. We study this failure in Qwen3.8-27B and examine two decisions that shape skill discovery: I) how execution failures are diagnosed, and II) which lessons enter the shared skill library. Failure diagnosis requires the agent to reconstruct physical action effects from multimodal traces, while independent r",
+   "id": "2611.26835",
+   "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+   "abstract": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-training protocols for language models. We achieve this by two simple yet critical contributions: i) we propose a novel non-expanding gated continued fraction inspired architectural component to replace feedforward layers in established language model architectures that may use vanill",
    "authors": [
-    "Wenfang Sun",
-    "Jianghao Deng",
-    "Wenzhe Yin",
-    "Yingjun Du"
+    "Amit Dhurandhar",
+    "Vijil Chenthamarakshan",
+    "Karthikeyan Natesan Ramamurthy",
+    "Dennis Wei"
    ],
-   "link": "https://huggingface.co/papers/2611.33560",
+   "link": "https://huggingface.co/papers/2611.26835",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-25T00:00",
-   "title_ar": "Skeptic: ترسيخ تشخيص الفشل لاكتشاف مهارات الروبوت",
-   "summary_ar": "تكتشف الوكلاء الروبوتية مهارات قابلة لإعادة الاستخدام عبر تعديل البرامج استنادًا إلى التغذية الراجعة من التنفيذ والاحتفاظ بالخبرة للمهام اللاحقة. غير أن هذه العملية قد تفشل عندما يعتبر الوكيل البرنامج غير الناجح دليلًا على استحالة المهمة فيزيائيًا، فيُنهي الاستكشاف مع بقاء ميزانية للتعديل."
+   "published": "2026-11-23T00:00",
+   "title_ar": "بنية الكسور المستمرة ذات البوابات غير المتوسعة لطبقات التغذية الأمامية في النماذج اللغوية",
+   "summary_ar": "أظهرت أعمال حديثة أن البنى العصبية المستوحاة من الكسور المستمرة (CoFrGeNets) يمكن أن تكون عالية الكفاءة في المعاملات مع الحفاظ على الأداء في النمذجة اللغوية. وفي هذا العمل، نعيد النظر في خلط القنوات القائم على الكسور المستمرة بهدف تحسين أدائه وتبسيط دمجه."
   },
   {
-   "id": "2611.37561",
-   "title": "DMTP: A Better First Token for Block Drafting via MTP",
-   "abstract": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong first-token accuracy and out-of-distribution generalization, but incur serial latency when extended across multiple steps. To address these limitations, we introduce DMTP, a cooper",
+   "id": "2611.37461",
+   "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+   "abstract": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods come with correspondences by design but miss fine details and motions that the template does not capture, dynamic Gaussian methods track primitives that do not lie on a surface, and canonical-deformation methods relate the frames only through deformations into a canonical space t",
    "authors": [
-    "Yuhao Shen",
-    "Jianuo Huang",
-    "Yi Zhang",
-    "Yang Xu"
+    "Mohamed Ebbed",
+    "Daniele Baieri",
+    "Vladislav Golyanik",
+    "Zorah Lähner"
    ],
-   "link": "https://huggingface.co/papers/2611.37561",
+   "link": "https://huggingface.co/papers/2611.37461",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-27T00:00",
-   "title_ar": "DMTP: رمز أولي أفضل لصياغة الكتل عبر التنبؤ متعدد الرموز",
-   "summary_ar": "يسرّع فك الترميز التخميني استدلال النماذج اللغوية الكبيرة من خلال التحقق من مقترحات المسودات خفيفة الوزن بالتوازي. وتولّد صائغات الكتل المتوازية مثل DFlash عدة مرشحين في تمريرة واحدة، ومع ذلك فإن التحقق الصارم من اليسار إلى اليمين يتجاهل الكتلة بأكملها كلما كان المرشح الأول غير صالح."
+   "title_ar": "FlowSurf4D: إعادة بناء الأسطح الديناميكية بتطابقات كثيفة من الفيديو متعدد الزوايا",
+   "summary_ar": "تظل إعادة بناء سطح مشوه من فيديو متعدد الزوايا، بحيث يكون دقيقًا في كل إطار وذا تطابق كثيف عبر الزمن، مسألة مفتوحة. وتفاضل الطرق الحالية بين الأمرين؛ حيث تعطي إعادة بناء كل إطار بشكل مستقل الأسطح الأكثر دقة ولكن دون تطابقات زمنية."
+  },
+  {
+   "id": "2611.33474",
+   "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+   "abstract": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improve efficiency. We propose Streaming Tax to systematically evaluate streaming VLMs on offline tasks. Our exploration spans three core dimensions: understanding, trustworthiness, and generalization across 15 benchmarks. Our findings reveal a critical gap between offline capability p",
+   "authors": [
+    "Zhi Yang",
+    "Junzhou Chen",
+    "Jindong Wang"
+   ],
+   "link": "https://huggingface.co/papers/2611.33474",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-24T00:00",
+   "title_ar": "ضريبة البث المباشر: هل يمكن لنماذج الرؤية واللغة ذات البث المباشر أن تحل محل أسلافها غير المتصلة؟",
+   "summary_ar": "تتخصص معظم نماذج الرؤية واللغة في فهم الفيديو دون اتصال بالإنترنت، في حين يمكن لنسخها المدربة لاحقًا، وهي نماذج البث المباشر، إجراء تفاعلات حية. ونحن نبحث فيما إذا كان بإمكان نماذج البث المباشر أن تحل محل نماذجها الأصلية غير المتصلة في مهام عدم الاتصال، وهو ما قد يقلل من تكاليف النشر."
+  },
+  {
+   "id": "2611.26722",
+   "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+   "abstract": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-callin",
+   "authors": [
+    "Moritz Pötzsch",
+    "Andrea Gentilini",
+    "Lisa Rossgoderer",
+    "Tom Osterfeld"
+   ],
+   "link": "https://huggingface.co/papers/2611.26722",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-19T00:00",
+   "title_ar": "TOUMAII: مجموعة بيانات لتفضيلات استدعاء الأدوات تضم 4.5 مليون زوج ومُوَلِّدها المستقل عن المصدر",
+   "summary_ar": "لكي ينفذ وكلاء المؤسسات مهام متعددة الخطوات بشكل مستقل، يجب عليهم التفاعل بموثوقية مع الأدوات أو استدعاء واجهات برمجة التطبيقات أو الاستعلام من قواعد البيانات، مما يجعل استدعاء الأدوات قدرة أساسية لنماذج الذكاء الاصطناعي. ويُحسِّن الضبط الدقيق الخاضع للإشراف (SFT) عملية إنتاج الاستدعاء الصحيح، ولكنه لا يقارنه أبدًا باستدعاء غير صحيح ولكنه معقول."
   }
  ],
  "n": 6
