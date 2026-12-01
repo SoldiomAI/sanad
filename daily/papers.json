@@ -1,107 +1,106 @@
 {
- "updated": "2026-12-01T00:19+00:00",
+ "updated": "2026-12-01T16:30+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2611.35321",
-   "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
-   "abstract": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reasoning steps. Existing vision-based OPD methods reweight or redirect the distillation signal toward image content, leaving individual visual claims in the teacher's reasoning unverified. We propose Visual Verification for On-Policy Distillation (VV-OPD), which checks whether the ima",
+   "id": "2611.03617",
+   "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+   "abstract": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in training sets and find that more monofacts consistently yield more discoveries across two open-weight mod",
    "authors": [
-    "Peizhen Li",
-    "Zehong Cao",
-    "Yugu Li",
-    "Jianglin Qiao"
+    "Arda Uzunoglu",
+    "Mahler Revsine",
+    "Michael Schatz",
+    "Benjamin Van Durme"
    ],
-   "link": "https://huggingface.co/papers/2611.35321",
+   "link": "https://huggingface.co/papers/2611.03617",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-20T00:00",
+   "title_ar": "تتبع قدرة نماذج اللغات الكبيرة على الاكتشاف العلمي وصولاً إلى بيانات تدريبها",
+   "summary_ar": "تُظهر نماذج اللغات الكبيرة وعداً متزايداً في الاكتشاف العلمي، ومع ذلك لا تزال هناك أسئلة أساسية حول ما يُمكّن من تحقيق اكتشاف موثوق. يدرس هذا البحث كيفية تتبع هذه القدرة بالرجوع إلى بيانات التدريب بوصفها مسألة كتلة احتمالية مفقودة ويطور إطاراً لذلك."
+  },
+  {
+   "id": "2611.41771",
+   "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+   "abstract": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present ter",
+   "authors": [
+    "Matthias Heyrman",
+    "Marco Hutter"
+   ],
+   "link": "https://huggingface.co/papers/2611.41771",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-30T00:00",
+   "title_ar": "خيال قائم على التضاريس: وصفة لتدريب الحركة الإدراكية للأجهزة ذات الأرجل عبر نموذج للعالم",
+   "summary_ar": "يتطلب التعلم المعزز الخالي من النماذج لحركة الكائنات ذات الأرجل الإدراكية مليارات الاستعلامات من المحاكي لحساب انتقالات الحالة عند كل خطوة زمنية. في المقابل، يُعد نموذج العالم دالة انتقال قابلة للتفاضل ومُتعلمة تتطلب خطوات محاكاة أقل للتعلم."
+  },
+  {
+   "id": "2611.38050",
+   "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+   "abstract": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend on one another, and measuring how much of a delivery works, which a whole-task verdict misses and a test pass rate can overstate. We present NL2Repo-Pro, a benchmark of 150 tasks built from real libraries with a median of 74 thousand lines of code, spanning five programming lang",
+   "authors": [
+    "Heli Qi",
+    "Minghao Liu",
+    "Jiarui Liu",
+    "Jingzhe Ding"
+   ],
+   "link": "https://huggingface.co/papers/2611.38050",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-25T00:00",
-   "title_ar": "التحقق من الادعاءات المرئية خطوة بخطوة للتقطير وفق السياسة",
-   "summary_ar": "يمكن للتقطير وفق السياسة (OPD) للاستدلال البصري اللغوي أن ينقل أخطاء المعلم المرئية إلى الطالب. فعندما يخطئ المعلم في تحديد سمة كائن أو يسيء تفسير علاقة مكانية أو قراءة مشهد، يمكن أن تصبح الادعاءات الخاطئة الناتجة أهداف إشراف للطالب."
+   "title_ar": "NL2Repo-Pro: معيار لتطوير مكتبات برمجية متعددة اللغات على نطاق الإنتاج ميزةً تلو الأخرى",
+   "summary_ar": "تطورت وكلاء البرمجة من كتابة دوال مفردة وحل المشكلات في المستودعات البرمجية الحقيقية إلى بناء مستودعات كاملة انطلاقاً من متطلبات لغوية طبيعية. ومع نمو هذه المستودعات لتصل إلى حجم مكتبة إنتاجية، تواجه اختبارات القياس تحديين أحدهما تحديد المتطلبات."
   },
   {
-   "id": "2611.37957",
-   "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-   "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare ",
+   "id": "2611.40949",
+   "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
+   "abstract": "Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantial video supervision, motivating inference-time methods that steer intermediate diffusion latents. Existing approaches typically define hand-crafted objectives over cross-attention maps, relying on indirect attention statistics rather than whether the model ultimately renders a requested object. We propose AttnSteer, a learned attention-steering m",
    "authors": [
-    "Sohee Yang",
-    "Selcuk Gun",
-    "Nora Kassner",
-    "Rafael Mosquera-Gómez"
+    "Ben Fishman",
+    "Dvir Samuel",
+    "Gal Chechik",
+    "Idan Schwartz"
    ],
-   "link": "https://huggingface.co/papers/2611.37957",
+   "link": "https://huggingface.co/papers/2611.40949",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-27T00:00",
-   "title_ar": "MultiVerse: مقياس موثوق لاستخدام الأدوات لتفويض المهام في العالم الحقيقي تحت القيود",
-   "summary_ar": "مع تحسن الوكلاء، يفوض المستخدمون مهامًا متزايدة التعقيد تتضمن تسلسلات من استدعاءات الأدوات عبر خدمات متعددة. وغالبًا ما تكون هذه الطلبات غير مكتملة أو مقيدة، مما يتطلب من الوكلاء طلب توضيح أو اتباع تعليمات تغير طريقتهم المعتادة في استخدام الأدوات والتواصل."
+   "published": "2026-11-30T00:00",
+   "title_ar": "هل سيظهر في العرض؟ توجيه الانتباه المُتعلَّم لضمان وجود الكائنات في تحويل النص إلى فيديو",
+   "summary_ar": "تولد نماذج انتشار تحويل النص إلى فيديو مقاطع واقعية بشكل متزايد، ولكنها تفشل غالباً في عرض جميع الكائنات المطلوبة في النص، لا سيما مع ازدياد عددها. ونظراً لأن تحسين هذا الالتزام الدقيق عبر التدريب يتطلب إشرافاً مكثفاً بالفيديو، فإن ذلك يدفع نحو حلول وقت الاستنتاج."
   },
   {
-   "id": "2611.26835",
-   "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
-   "abstract": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-training protocols for language models. We achieve this by two simple yet critical contributions: i) we propose a novel non-expanding gated continued fraction inspired architectural component to replace feedforward layers in established language model architectures that may use vanill",
+   "id": "2611.35534",
+   "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+   "abstract": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at every step. For a standard training corpus, however, the BF16 cache takes 34-55 TB and does not fit on the local disk of an 8-GPU node. The cache can be compressed with methods developed for KV caches, but quantizers that spread bits equally across dimensions substantially shorten the acceptance length of the drafter. We t",
    "authors": [
-    "Amit Dhurandhar",
-    "Vijil Chenthamarakshan",
-    "Karthikeyan Natesan Ramamurthy",
-    "Dennis Wei"
+    "Minsub Kim",
+    "Jaeeun Kil",
+    "Sungjae Lee",
+    "Jiwon Ryu"
    ],
-   "link": "https://huggingface.co/papers/2611.26835",
+   "link": "https://huggingface.co/papers/2611.35534",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-23T00:00",
-   "title_ar": "بنية الكسور المستمرة ذات البوابات غير المتوسعة لطبقات التغذية الأمامية في النماذج اللغوية",
-   "summary_ar": "أظهرت أعمال حديثة أن البنى العصبية المستوحاة من الكسور المستمرة (CoFrGeNets) يمكن أن تكون عالية الكفاءة في المعاملات مع الحفاظ على الأداء في النمذجة اللغوية. وفي هذا العمل، نعيد النظر في خلط القنوات القائم على الكسور المستمرة بهدف تحسين أدائه وتبسيط دمجه."
+   "published": "2026-11-26T00:00",
+   "title_ar": "SpecZip: تدريب فعال للمسودات التخمينية على مخابئ الحالات المخفية المضغوطة",
+   "summary_ar": "تتعلم المسودات التخمينية الحديثة لفك التشفير، مثل EAGLE-3 وDFlash، من الحالات المخفية للنموذج المستهدف. ويقوم التدريب دون اتصال بحساب هذه الحالات المخفية وتخزينها مؤقتاً لمرة واحدة، مما يقلل وقت استخدام معالجات الرسوميات بمقدار 2 إلى 3 أضعاف مقارنة بالتدريب المتصل."
   },
   {
-   "id": "2611.37461",
-   "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
-   "abstract": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods come with correspondences by design but miss fine details and motions that the template does not capture, dynamic Gaussian methods track primitives that do not lie on a surface, and canonical-deformation methods relate the frames only through deformations into a canonical space t",
+   "id": "2609.25498",
+   "title": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
+   "abstract": "Real-time operational triage--API gateway gating, fraud filtering, robotics safety interlocks, and smart-contract circuit breakers--requires deterministic, strongly typed sub-10 ms verdicts, yet transformer language models incur multi-gigabyte VRAM footprints, stochastic drift, and heavy memory-movement overhead. We present WERR Map v3.0, a constant-storage procedural System-1 triage engine operationalizing Fractal Neural Synthesis (FNS v4.0) and Orbital Error Dynamics (OED v4.0) by replacing persistent neural weight tensors with a 24-byte boundary seed Theta = (c_x, c_y, zoom) evaluated on th",
    "authors": [
-    "Mohamed Ebbed",
-    "Daniele Baieri",
-    "Vladislav Golyanik",
-    "Zorah Lähner"
+    "Volkan Dagli",
+    "Zerrin Dagli",
+    "Daghan Dagli",
+    "Volkan Dağlı"
    ],
-   "link": "https://huggingface.co/papers/2611.37461",
+   "link": "https://huggingface.co/papers/2609.25498",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-27T00:00",
-   "title_ar": "FlowSurf4D: إعادة بناء الأسطح الديناميكية بتطابقات كثيفة من الفيديو متعدد الزوايا",
-   "summary_ar": "تظل إعادة بناء سطح مشوه من فيديو متعدد الزوايا، بحيث يكون دقيقًا في كل إطار وذا تطابق كثيف عبر الزمن، مسألة مفتوحة. وتفاضل الطرق الحالية بين الأمرين؛ حيث تعطي إعادة بناء كل إطار بشكل مستقل الأسطح الأكثر دقة ولكن دون تطابقات زمنية."
-  },
-  {
-   "id": "2611.33474",
-   "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
-   "abstract": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improve efficiency. We propose Streaming Tax to systematically evaluate streaming VLMs on offline tasks. Our exploration spans three core dimensions: understanding, trustworthiness, and generalization across 15 benchmarks. Our findings reveal a critical gap between offline capability p",
-   "authors": [
-    "Zhi Yang",
-    "Junzhou Chen",
-    "Jindong Wang"
-   ],
-   "link": "https://huggingface.co/papers/2611.33474",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-24T00:00",
-   "title_ar": "ضريبة البث المباشر: هل يمكن لنماذج الرؤية واللغة ذات البث المباشر أن تحل محل أسلافها غير المتصلة؟",
-   "summary_ar": "تتخصص معظم نماذج الرؤية واللغة في فهم الفيديو دون اتصال بالإنترنت، في حين يمكن لنسخها المدربة لاحقًا، وهي نماذج البث المباشر، إجراء تفاعلات حية. ونحن نبحث فيما إذا كان بإمكان نماذج البث المباشر أن تحل محل نماذجها الأصلية غير المتصلة في مهام عدم الاتصال، وهو ما قد يقلل من تكاليف النشر."
-  },
-  {
-   "id": "2611.26722",
-   "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-   "abstract": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-callin",
-   "authors": [
-    "Moritz Pötzsch",
-    "Andrea Gentilini",
-    "Lisa Rossgoderer",
-    "Tom Osterfeld"
-   ],
-   "link": "https://huggingface.co/papers/2611.26722",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-19T00:00",
-   "title_ar": "TOUMAII: مجموعة بيانات لتفضيلات استدعاء الأدوات تضم 4.5 مليون زوج ومُوَلِّدها المستقل عن المصدر",
-   "summary_ar": "لكي ينفذ وكلاء المؤسسات مهام متعددة الخطوات بشكل مستقل، يجب عليهم التفاعل بموثوقية مع الأدوات أو استدعاء واجهات برمجة التطبيقات أو الاستعلام من قواعد البيانات، مما يجعل استدعاء الأدوات قدرة أساسية لنماذج الذكاء الاصطناعي. ويُحسِّن الضبط الدقيق الخاضع للإشراف (SFT) عملية إنتاج الاستدعاء الصحيح، ولكنه لا يقارنه أبدًا باستدعاء غير صحيح ولكنه معقول."
+   "published": "2026-11-29T00:00",
+   "title_ar": "خريطة قرار الحدود الإجرائية الشاملة: فرز لحظي عند الحافة بسعة تخزين ثابتة عبر مجالات غير متجانسة",
+   "summary_ar": "يتطلب الفرز التشغيلي في الوقت الفعلي أحكاماً حتمية وقوية النوع في أقل من 10 مللي ثانية في مجالات مثل بوابات واجهات البرمجة وفرز الاحتيال. ومع ذلك، تتسبب نماذج المحولات اللغوية في استهلاك مساحات ضخمة من ذاكرة الرسوميات (VRAM)، وتخضع لانحراف تصادفي وأعباء نقل للذاكرة."
   }
  ],
  "n": 6
