@@ -1,106 +1,107 @@
 {
- "updated": "2026-12-01T16:30+00:00",
+ "updated": "2026-12-02T14:07+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2611.03617",
-   "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
-   "abstract": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in training sets and find that more monofacts consistently yield more discoveries across two open-weight mod",
+   "id": "2611.10746",
+   "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+   "abstract": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions, ambiguous lane markings, temporary obstacles, and viewpoint changes, while downstream workflows require temporally consistent, physically valid, and auditable outputs rather than free-form descriptions. We present RoadState, a production-deployed vision-language system that tran",
    "authors": [
-    "Arda Uzunoglu",
-    "Mahler Revsine",
-    "Michael Schatz",
-    "Benjamin Van Durme"
+    "Deguo Xia",
+    "Zihan Li",
+    "Jiaqi Wang",
+    "Dong Xie"
    ],
-   "link": "https://huggingface.co/papers/2611.03617",
+   "link": "https://huggingface.co/papers/2611.10746",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-20T00:00",
-   "title_ar": "تتبع قدرة نماذج اللغات الكبيرة على الاكتشاف العلمي وصولاً إلى بيانات تدريبها",
-   "summary_ar": "تُظهر نماذج اللغات الكبيرة وعداً متزايداً في الاكتشاف العلمي، ومع ذلك لا تزال هناك أسئلة أساسية حول ما يُمكّن من تحقيق اكتشاف موثوق. يدرس هذا البحث كيفية تتبع هذه القدرة بالرجوع إلى بيانات التدريب بوصفها مسألة كتلة احتمالية مفقودة ويطور إطاراً لذلك."
+   "published": "2026-11-24T00:00",
+   "title_ar": "نظام RoadState: نظام رؤية ولغة معزز بالمعارف المسبقة للمجال لتحديث خرائط مسارات الطرق بمستوى صناعي",
+   "summary_ar": "توفر خرائط مسارات الطرق معلومات هيكلية أساسية للطرق من أجل الملاحة والقيادة الذكية وأنظمة النقل الذكية. ويُعد فهم دلالات مشاهد الطرق من الإشارات الهيكلية والسياقية أمرًا ضروريًا لتحديث هذه الخرائط بموثوقية، غير أنه لا يزال يمثل تحديًا في بيئات الإنتاج."
   },
   {
-   "id": "2611.41771",
-   "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
-   "abstract": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present ter",
+   "id": "2612.00084",
+   "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+   "abstract": "Industrial short-drama production is turning to AI video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback. A release-ready episode, however, is not a collection of independent clips: existing workflows leave the production state -- who wears what, who stands where, and how the camera relates to them -- implicit in prompts, so acting drifts, adjacent shots fail to connect, and character, scene, and prop states cannot be controlled or updated once generation has started. We present DramaFlow, a state-driven multi-agent pipeline that",
    "authors": [
-    "Matthias Heyrman",
-    "Marco Hutter"
+    "Dong Xie",
+    "Jiaosai Li",
+    "Zhilan Yang",
+    "Jingkang Wang"
    ],
-   "link": "https://huggingface.co/papers/2611.41771",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-30T00:00",
-   "title_ar": "خيال قائم على التضاريس: وصفة لتدريب الحركة الإدراكية للأجهزة ذات الأرجل عبر نموذج للعالم",
-   "summary_ar": "يتطلب التعلم المعزز الخالي من النماذج لحركة الكائنات ذات الأرجل الإدراكية مليارات الاستعلامات من المحاكي لحساب انتقالات الحالة عند كل خطوة زمنية. في المقابل، يُعد نموذج العالم دالة انتقال قابلة للتفاضل ومُتعلمة تتطلب خطوات محاكاة أقل للتعلم."
-  },
-  {
-   "id": "2611.38050",
-   "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
-   "abstract": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend on one another, and measuring how much of a delivery works, which a whole-task verdict misses and a test pass rate can overstate. We present NL2Repo-Pro, a benchmark of 150 tasks built from real libraries with a median of 74 thousand lines of code, spanning five programming lang",
-   "authors": [
-    "Heli Qi",
-    "Minghao Liu",
-    "Jiarui Liu",
-    "Jingzhe Ding"
-   ],
-   "link": "https://huggingface.co/papers/2611.38050",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-25T00:00",
-   "title_ar": "NL2Repo-Pro: معيار لتطوير مكتبات برمجية متعددة اللغات على نطاق الإنتاج ميزةً تلو الأخرى",
-   "summary_ar": "تطورت وكلاء البرمجة من كتابة دوال مفردة وحل المشكلات في المستودعات البرمجية الحقيقية إلى بناء مستودعات كاملة انطلاقاً من متطلبات لغوية طبيعية. ومع نمو هذه المستودعات لتصل إلى حجم مكتبة إنتاجية، تواجه اختبارات القياس تحديين أحدهما تحديد المتطلبات."
-  },
-  {
-   "id": "2611.40949",
-   "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
-   "abstract": "Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantial video supervision, motivating inference-time methods that steer intermediate diffusion latents. Existing approaches typically define hand-crafted objectives over cross-attention maps, relying on indirect attention statistics rather than whether the model ultimately renders a requested object. We propose AttnSteer, a learned attention-steering m",
-   "authors": [
-    "Ben Fishman",
-    "Dvir Samuel",
-    "Gal Chechik",
-    "Idan Schwartz"
-   ],
-   "link": "https://huggingface.co/papers/2611.40949",
+   "link": "https://huggingface.co/papers/2612.00084",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-30T00:00",
-   "title_ar": "هل سيظهر في العرض؟ توجيه الانتباه المُتعلَّم لضمان وجود الكائنات في تحويل النص إلى فيديو",
-   "summary_ar": "تولد نماذج انتشار تحويل النص إلى فيديو مقاطع واقعية بشكل متزايد، ولكنها تفشل غالباً في عرض جميع الكائنات المطلوبة في النص، لا سيما مع ازدياد عددها. ونظراً لأن تحسين هذا الالتزام الدقيق عبر التدريب يتطلب إشرافاً مكثفاً بالفيديو، فإن ذلك يدفع نحو حلول وقت الاستنتاج."
+   "title_ar": "نظام DramaFlow: مسار عمل متعدد الوكلاء مدفوع بالحالة لإنتاج مقاطع الدراما القصيرة الصناعية",
+   "summary_ar": "يتجه إنتاج الدراما القصيرة الصناعي نحو توليد الفيديو بالذكاء الاصطناعي لتقليص دورات التصوير وخفض التكلفة وتسريع التكرار الإبداعي بناءً على النصوص أو تقييمات السوق. ومع ذلك، فإن الحلقة الجاهزة للنشر ليست مجرد مجموعة من المقاطع المستقلة، إذ تُهمل تدفقات العمل الحالية حالة الإنتاج وتفاصيلها."
   },
   {
-   "id": "2611.35534",
-   "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
-   "abstract": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at every step. For a standard training corpus, however, the BF16 cache takes 34-55 TB and does not fit on the local disk of an 8-GPU node. The cache can be compressed with methods developed for KV caches, but quantizers that spread bits equally across dimensions substantially shorten the acceptance length of the drafter. We t",
+   "id": "2612.02432",
+   "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+   "abstract": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on",
    "authors": [
-    "Minsub Kim",
-    "Jaeeun Kil",
-    "Sungjae Lee",
-    "Jiwon Ryu"
+    "Yanqing Liu",
+    "Letian Zhang",
+    "Huaxiu Yao",
+    "Zeyu Zheng"
    ],
-   "link": "https://huggingface.co/papers/2611.35534",
+   "link": "https://huggingface.co/papers/2612.02432",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-26T00:00",
-   "title_ar": "SpecZip: تدريب فعال للمسودات التخمينية على مخابئ الحالات المخفية المضغوطة",
-   "summary_ar": "تتعلم المسودات التخمينية الحديثة لفك التشفير، مثل EAGLE-3 وDFlash، من الحالات المخفية للنموذج المستهدف. ويقوم التدريب دون اتصال بحساب هذه الحالات المخفية وتخزينها مؤقتاً لمرة واحدة، مما يقلل وقت استخدام معالجات الرسوميات بمقدار 2 إلى 3 أضعاف مقارنة بالتدريب المتصل."
+   "published": "2026-12-01T00:00",
+   "title_ar": "عائلة OpenEmbed: عائلة من نماذج التضمين متعددة الوسائط الرائدة ببيانات وكود وأوزان مفتوحة",
+   "summary_ar": "تقدم المختبرات الصناعية نماذج التضمين متعددة الوسائط الرائدة فقط عبر واجهات برمجة تطبيقات احتكارية أو بأوزان مفتوحة دون نشر كامل بيانات ما بعد التدريب ووصفاتها والرموز البرمجية. نقدم OpenEmbed، وهي عائلة من نماذج التضمين متعددة الوسائط بأحجام تتراوح بين 0.8 و9 مليارات معلَمة."
   },
   {
-   "id": "2609.25498",
-   "title": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
-   "abstract": "Real-time operational triage--API gateway gating, fraud filtering, robotics safety interlocks, and smart-contract circuit breakers--requires deterministic, strongly typed sub-10 ms verdicts, yet transformer language models incur multi-gigabyte VRAM footprints, stochastic drift, and heavy memory-movement overhead. We present WERR Map v3.0, a constant-storage procedural System-1 triage engine operationalizing Fractal Neural Synthesis (FNS v4.0) and Orbital Error Dynamics (OED v4.0) by replacing persistent neural weight tensors with a 24-byte boundary seed Theta = (c_x, c_y, zoom) evaluated on th",
+   "id": "2611.39630",
+   "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+   "abstract": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We build a controlled behavioral test bed of seven cue conflicts across spatial, chromatic, spectral, and semantic features, in which each cue supports a different class. Across open-weight VLMs, biases vary widely and often differ from those of human observers. Targeted prompts indeed steer some biase",
    "authors": [
-    "Volkan Dagli",
-    "Zerrin Dagli",
-    "Daghan Dagli",
-    "Volkan Dağlı"
+    "Paul Gavrikov",
+    "Arnas Uselis",
+    "Jovita Lukasik",
+    "Simon Schrodi"
    ],
-   "link": "https://huggingface.co/papers/2609.25498",
+   "link": "https://huggingface.co/papers/2611.39630",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-29T00:00",
-   "title_ar": "خريطة قرار الحدود الإجرائية الشاملة: فرز لحظي عند الحافة بسعة تخزين ثابتة عبر مجالات غير متجانسة",
-   "summary_ar": "يتطلب الفرز التشغيلي في الوقت الفعلي أحكاماً حتمية وقوية النوع في أقل من 10 مللي ثانية في مجالات مثل بوابات واجهات البرمجة وفرز الاحتيال. ومع ذلك، تتسبب نماذج المحولات اللغوية في استهلاك مساحات ضخمة من ذاكرة الرسوميات (VRAM)، وتخضع لانحراف تصادفي وأعباء نقل للذاكرة."
+   "title_ar": "توجيه ما ينبغي لنماذج الرؤية واللغة رؤيته بما يتجاوز حدود التوجيه بالحث",
+   "summary_ar": "تكتسب النماذج حتمًا تحيزات من تدريبها قد تتعارض مع المهمة المطلوبة أثناء وقت الاختبار. وإذ باتت نماذج الرؤية الحديثة متعددة الوسائط وتتيح الحث كطريقة طبيعية لتوجيه تلك التحيزات، فإننا نبحث في فرص هذا النهج وحدوده."
+  },
+  {
+   "id": "2611.36705",
+   "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+   "abstract": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, whereas Diffusion Large Language Models (dLLMs) can read it with bidirectional attention. Hence, dLLMs are strong candidates as judges. In this work we present the first evaluation of dLLMs as judges on nine evaluation biases. Furthermore, we introduce paradigm bias, a judge's preference for or against responses generated by models of its own paradigm (diffusion or autoregressiv",
+   "authors": [
+    "Mirko Casu",
+    "Sebastiano Battiato",
+    "Andrea Cavallaro"
+   ],
+   "link": "https://huggingface.co/papers/2611.36705",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-26T00:00",
+   "title_ar": "نماذج اللغة الكبيرة القائمة على الانتشار بصفتها مُحكِّمات: الدقة، وزمن الوصول، والتحيزات",
+   "summary_ar": "تعاني نماذج اللغة الكبيرة المُحكِّمة، التي تقيم مخرجات نماذج لغوية أخرى، من تحيزات في التقييم مثل الموقع والإسهاب. وبينما تقرأ النماذج ذاتية الانحدار مدخلاتها تسلسليًا، تستطيع نماذج اللغة القائمة على الانتشار قراءتها بانتباه ثنائي الاتجاه."
+  },
+  {
+   "id": "2612.01881",
+   "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+   "abstract": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background worker",
+   "authors": [
+    "Dolly Sah",
+    "Tanmay Sah",
+    "Harshul Jain",
+    "Tanya Sah"
+   ],
+   "link": "https://huggingface.co/papers/2612.01881",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-01T00:00",
+   "title_ar": "نظام EnterpriseSim: بيئة تدريب واختبار قياسية قائمة على المعاملات لموثوقية وكلاء الذكاء الاصطناعي",
+   "summary_ar": "تختبر غالبية مقاييس أداء وكلاء الذكاء الاصطناعي أداءهم في بيئات الفاعل الواحد؛ حيث ينجح الوكيل بمجرد استدعاء الأدوات وإغلاق التذكرة. لكن أنظمة المؤسسات الإنتاجية تختلف عن ذلك، إذ يمكن للوكيل أن يلبي طلب المستخدم ولكنه يتسبب في إعطاب قاعدة البيانات."
   }
  ],
  "n": 6
