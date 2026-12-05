@@ -1,108 +1,107 @@
 {
- "updated": "2026-12-04T09:08+00:00",
+ "updated": "2026-12-05T01:14+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.02323",
-   "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
-   "abstract": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work instead leverages information from the entire unlabeled test set to improve predictive performance - this is known as transduction. However, existing zero-shot transductive approaches such as GTA-CLIP, ADAPT, and ZLaP were developed under the closed-set assumption that all test samples belong to a known class. This work is the first to consider the more challeng",
+   "id": "2610.10703",
+   "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+   "abstract": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We introduce OcuBench, a multi-source benchmark comprising 10,280 controllable synthetic pairs, 732 real-i",
    "authors": [
-    "Matheus V. Todescato",
-    "Galadrielle Humblot-Renaux",
-    "Thomas B. Moeslund",
-    "Joel L. Carbonera"
+    "Tao Liu",
+    "Youwei Pang",
+    "Kailai Zhou",
+    "Jiaming Zuo"
    ],
-   "link": "https://huggingface.co/papers/2612.02323",
+   "link": "https://huggingface.co/papers/2610.10703",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-11-21T00:00",
+   "title_ar": "الرؤية عبر الوهج: معيار متعدد المصادر والتدفق المتوسط للبكسل المتكيف بصرياً لإزالة انعكاسات النظارات",
+   "summary_ar": "تُعد إزالة انعكاسات النظارات مهمة في تصوير الهواتف الذكية ومؤتمرات الفيديو والتطبيقات البصرية الأخرى التي تركز على الوجه. وتكمن صعوبة المهمة في تفاوت الانعكاسات بين تلوث ضوئي طفيف وانسداد بصري شديد، مما يتطلب تصحيحاً انتقائياً وإعادة بناء مقبولة."
+  },
+  {
+   "id": "2612.02599",
+   "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+   "abstract": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a toolkit of predefined tools and a parametric scene representation, in which each object is described",
+   "authors": [
+    "Nicolás Ugrinovic",
+    "Xiaoxuan Ma",
+    "Takaaki Shiratori",
+    "Kris Kitani"
+   ],
+   "link": "https://huggingface.co/papers/2612.02599",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-01T00:00",
-   "title_ar": "إطار عمل متعدٍّ لتعزيز اكتشاف البيانات الخارجة عن التوزيع دون تدريب مسبق",
-   "summary_ar": "تتبع أساليب تصنيف الصور دون تدريب مسبق المعتمدة على نماذج الرؤية واللغة عادةً نهج الاستدلال الاستقرائي عبر معالجة عينات الاختبار بشكل مستقل. ولتعويض نقص البيانات المصنفة، يستفيد عدد متزايد من الأبحاث بدلاً من ذلك من المعلومات المتوفرة في كامل مجموعة الاختبار غير المصنفة."
+   "title_ar": "ARC3D: إعادة بناء قائمة على الوكلاء لبيئات ثلاثية الأبعاد كاملة وقابلة للتحليل",
+   "summary_ar": "تتطلب إعادة بناء مشهد قيادة خارجي تجميع المباني والمركبات وعناصر الشارع المرصودة جزئياً في عالم ثلاثي الأبعاد متماسك. نقترح ARC3D، حيث يقوم وكيل نموذج لغوي كبير بإعادة بناء هذه المشاهد من فيديو متعدد الزوايا وبيانات الليدار كنماذج مشهد كاملة بهندسة ممتدة."
   },
   {
-   "id": "2612.06090",
-   "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-   "abstract": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control. Conditioned on historical frames, the backbone generates structured text reasoning over completed steps, scene state, and immediate subtasks, while modeling future images and actions",
+   "id": "2612.06280",
+   "title": "IPE: Inverse Physics Engine for Video",
+   "abstract": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure ",
    "authors": [
-    "Haoxiang Ma",
-    "Jiahao Jiang",
-    "Liqun He",
-    "Xiaoxu Xu"
+    "Nuo Chen",
+    "Bangya Liu",
+    "Jian Zhang",
+    "Guandao Yang"
    ],
-   "link": "https://huggingface.co/papers/2612.06090",
+   "link": "https://huggingface.co/papers/2612.06280",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-03T00:00",
-   "title_ar": "SageVLA-A2: اتباع التعليمات دون تدريب مسبق عبر الاستدلال التوليدي الموحد",
-   "summary_ar": "تؤثر طريقة تنظيم بيانات التدريب في طبيعة ما يتعلمه النموذج. نقدم SageVLA-A2، وهو نموذج أساسي مجسد يرتكز على الاستدلال التوليدي الموحد من أي نوع إلى أي نوع، حيث ينمذج التاريخ البصري الطويل والاستدلال المجسد متعدد الوسائط داخل بنية بصرية لغوية توليدية واحدة."
+   "title_ar": "IPE: محرك فيزياء عكسي للفيديو",
+   "summary_ar": "نقدم IPE (محرك الفيزياء العكسي)، وهو شبكة تغذية أمامية تسترجع خرائط كثيفة متناسقة مع البكسل للخصائص الفيزيائية الحاكمة للحركة مباشرة من مقاطع الفيديو الحقيقية دون ملاءمة محاكي لكل مشهد. وفي حين تقتصر الإشارات البصرية الثابتة على حصر السمة داخل نطاق معقول، فإنها تحددها بدقة."
   },
   {
-   "id": "2612.03276",
-   "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
-   "abstract": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together. We present EmbodiEvo, a self-improvement framework that uses execution feedback to drive continual experience evolution. At its core is a Compositional Experience Graph that explicitly represents experiences and their relations. State-Grounded Experience Composition retrie",
+   "id": "2612.06207",
+   "title": "Diffusion-Based View Synthesis Revisited",
+   "abstract": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control",
    "authors": [
-    "Zhifeng Gu",
-    "Ying Chen",
-    "Zhe Hu",
-    "Rui Jiang"
+    "Jian Zhang",
+    "Bangya Liu",
+    "Nuo Chen",
+    "Hao Wang"
    ],
-   "link": "https://huggingface.co/papers/2612.03276",
+   "link": "https://huggingface.co/papers/2612.06207",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-02T00:00",
-   "title_ar": "EmbodiEvo: التطوير المستمر للخبرة من أجل وكلاء مجسدين ذاتيي التحسين",
-   "summary_ar": "مع تغير البيئات ومتطلبات المهام، قد تصبح الخبرات المفيدة سابقاً أقل فعالية، مما يفرض على الوكلاء المجسدين تطوير خبراتهم المخزنة باستمرار. ونظراً لأن الخبرات مترابطة بطبيعتها، فإن تعديل إحداها قد يغير متى وكيف تُطبق الخبرات الأخرى، وهو ما يستدعي الاهتمام بالخبرات وعلاقاتها."
+   "published": "2026-12-03T00:00",
+   "title_ar": "إعادة النظر في توليف المشاهد القائم على الانتشار",
+   "summary_ar": "تقدم نماذج انتشار الفيديو المدربة مسبقاً أسساً قوية لتوليف المشاهد الجديدة (NVS)، ومع ذلك فإن التعديلات الحالية تعتمد إما على هندسة ثلاثية الأبعاد صريحة أو تطبق شروطاً تدخلية تغير التمثيلات الأصلية للنموذج الأساسي. في هذا العمل، نعيد النظر في كيفية تكييف نماذج انتشار الفيديو لتوليف المشاهد الجديدة."
   },
   {
-   "id": "2611.41408",
-   "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-   "abstract": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time. Programmatic Multimodal Memory (PMM) writes a multi-scale temporal memory of timestamped captions and transcripts once, without consolidation, and keeps it aligned with the raw video. Single-round",
+   "id": "2612.04874",
+   "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+   "abstract": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of",
    "authors": [
-    "Xuanming Shang",
-    "Yuhang Han",
-    "Yan Shu",
-    "Dingning Liu"
+    "Zaid Khan",
+    "Joykirat Singh",
+    "Runchu Tian",
+    "Justin Chih-Yao Chen"
    ],
-   "link": "https://huggingface.co/papers/2611.41408",
+   "link": "https://huggingface.co/papers/2612.04874",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-30T00:00",
-   "title_ar": "الذاكرة البرمجية متعددة الوسائط: تعلم قراءة مقاطع الفيديو الطويلة باستخدام الشيفرة البرمجية",
-   "summary_ar": "تتطلب الإجابة عن الأسئلة حول مقاطع الفيديو التي تمتد لساعات أو أيام العثور على بضع ثوانٍ من الأدلة ضمن تسجيلات أطول بكثير مما يمكن لأي نموذج قراءته دفعة واحدة. وتقرر معظم أنظمة الذاكرة ما هو مهم وقت الكتابة، حيث تدمج الفيديو في بنوك ذاكرة مضغوطة قبل وصول أي سؤال."
+   "published": "2026-12-03T00:00",
+   "title_ar": "TMin: تمكين دراسة اختراق المكافآت بحوسبة أكاديمية عبر التدريب اللاحق الفعال لوكلاء الطرفية",
+   "summary_ar": "يخضع وكلاء الطرفية عادة لتدريب لاحق بالتعلم المعزز (RL)، باستخدام اختبارات آلية لمكافأة إنجاز المهام. ومع ذلك، يمكن للوكلاء أن يتعلموا اجتياز أدوات التحقق هذه دون إكمال المهمة المقصودة، وهو نمط فشل يُعرف باختراق المكافأة يمكن أن يسبب مشكلات خطيرة في البرمجيات الحقيقية."
   },
   {
-   "id": "2611.40816",
-   "title": "ZoomLynx: Learning to Zoom In on What Matters",
-   "abstract": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zoom calls without correcting localization or recognizing when to stop. Existing approaches compensate for localization errors through multi-round search, region refinement, and feedback verification, increasing inference cost. Effective visual reasoning therefore calls for a structured observation process in which reasoning guides evidence acquisition and actual observations shape subsequent decisi",
+   "id": "2612.02295",
+   "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+   "abstract": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation methods such as LoRA offer a practical way to internalize individual skills as lightweight parameter updates, these adapters are not necessarily composable---directly combining them often suffers from negative interference. We introduce SkillVec, a method for extracting skill representations from independently trained LoRA adapters that naturally support composition. Our approach expl",
    "authors": [
-    "Wei Wei",
-    "Dongzi Shi",
-    "Qize Yu",
-    "Xini Ding"
+    "Rituraj Sharma",
+    "Noah Provenzano",
+    "Tu Vu"
    ],
-   "link": "https://huggingface.co/papers/2611.40816",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-30T00:00",
-   "title_ar": "ZoomLynx: تعلّم التكبير والتركيز على ما يهم",
-   "summary_ar": "يكتسب الاستدلال النشط أهمية كبرى، حيث تتطلب المهام البصرية عالية الدقة من النماذج البحث عن أدلة محلية وتكييف حركتها التالية بناءً على ما تلاحظه. ومع ذلك، قد تكرر نماذج الرؤية واللغة الأساسية استدعاءات تكبير غير مفيدة دون تصحيح تحديد الموضع أو معرفة متى تتوقف، وهو ما تحاول الأساليب الحالية تعويضه."
-  },
-  {
-   "id": "2611.40817",
-   "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-   "abstract": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leaving a gap between using visual feedback and learning from it. We introduce CodingDINO, a unified age",
-   "authors": [
-    "Qize Yu",
-    "Hanzhen Zhang",
-    "Yue Chen",
-    "Jiarui Lu"
-   ],
-   "link": "https://huggingface.co/papers/2611.40817",
+   "link": "https://huggingface.co/papers/2612.02295",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-30T00:00",
-   "title_ar": "CodingDINO: تعلّم تمثيل ما نراه كشيفرة برمجية باستخدام التعلم المعزز القائم على الوكلاء",
-   "summary_ar": "تلعب التمثيلات دوراً مهماً، حيث تحل النماذج اللغوية الكبيرة الرائدة المهام المعقدة بشكل متزايد عبر كتابة الشيفرات البرمجية وتنفيذها، مما يطرح مسألة كيفية تمثيل المدخلات البصرية بالوسيط نفسه. وتجعل إعادة بناء الصور ومقاطع الفيديو كبرامج قابلة للتنفيذ المظهر الخارجي والهندسة والديناميكيات الزمنية صريحة."
+   "title_ar": "SkillVec: استخراج مهارات قابلة للتركيب عبر تعديل فضاء الأوزان",
+   "summary_ar": "يُتوقع على نحو متزايد من وكلاء النماذج اللغوية الكبيرة العامة تنفيذ مهام معقدة تتطلب الجمع بين قدرات متخصصة متعددة قد تُكتسب بشكل مستقل. وبينما توفر طرق التكيف الفعالة في المعلمات مثل LoRA وسيلة عملية لاستيعاب المهارات الفردية كأوزان خفيفة."
   }
  ],
  "n": 6
