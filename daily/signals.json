@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated": "2026-12-07T12:43+00:00",
+ "updated": "2026-12-07T20:06+00:00",
  "thresholds": {
   "country_risk_score": 60,
   "watch_heat": 50,
@@ -8,59 +8,12 @@
  },
  "signals": [
   {
-   "id": "sig_00dd66c9d2c5c619",
-   "type": "watchlist-match",
-   "title": "Watch term active: ترامب إيران",
-   "title_en": "Watch term active: Trump Iran",
-   "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
-   "observed_facts": [
-    "2 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 52."
-   ],
-   "assessment": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "inference": "Term matching indicates attention, not intent, coordination, or threat.",
-   "uncertainty": "Keyword matching can include unrelated uses of the same term.",
-   "confidence": 0.7,
-   "severity": "info",
-   "countries": [],
-   "sectors": [],
-   "topics": [
-    "إيران"
-   ],
-   "evidence": [
-    {
-     "id": "ev_116b80a60d9e6e68",
-     "url": "https://www.bbc.com/persian/articles/c6dj173kd79xo?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي فارسي",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-06T22:12+00:00",
-     "title": "مدير وكالة المخابرات المركزية: سياسة ترامب تجاه إيران هي «الصبر الاستراتيجي»؛ فهل ستؤتي ثمارها؟",
-     "title_en": "CIA Director: Trump's Policy on Iran Is 'Strategic Patience'—Will It Bear Fruit?",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_8c8bea209e26ff2d",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-urges-trump-administration-show-courage-end-war",
-     "source_name": "CNN بالعربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:02+00:00",
-     "title": "إيران لترامب: إنهاء الحرب يتطلب \"شجاعة سياسية\".. ونتمسك بشروطنا للسلام",
-     "title_en": "",
-     "dataset": "osint"
-    }
-   ],
-   "contradictions": [],
-   "event_ids": [],
-   "created_at": "2026-12-07T12:43+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
-  },
-  {
    "id": "sig_24c7c29a11f8a3ab",
    "type": "watchlist-match",
    "title": "Watch term active: #السعودية",
    "title_en": "Watch term active: #Saudi",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
+   "observed_at": "2026-12-07T20:06+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -76,43 +29,23 @@
    ],
    "evidence": [
     {
+     "id": "ev_1ca643d6c23930b4",
+     "url": "https://www.aljazeera.net/ebusiness/2026/12/7/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%B4%D8%B1%D9%83%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%A7%D9%86%D8%A6",
+     "source_name": "الجزيرة نت",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T14:56+00:00",
+     "title": "السعودية تطلق شركة للموانئ باستثمارات تتجاوز 13 مليار دولار",
+     "title_en": "Saudi Arabia Launches Ports Company with Investments Exceeding $13 Billion",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_3d1e3e493dfd8223",
      "url": "https://www.bbc.com/persian/articles/cq5y1v8vn24lo?at_medium=RSS&at_campaign=rss",
      "source_name": "بي بي سي فارسي",
      "source_grade": "حسن",
      "observed_at": "2026-12-07T08:57+00:00",
      "title": "من مجتبى خامنئي ونفوذ الحرس الثوري إلى السجال الدبلوماسي مع السعودية؛ ماذا تقول وسائل الإعلام الأمريكية؟",
-     "title_en": "From Mojtaba Khamenei and IRGC Influence to Saudi Diplomatic Spat: What US Media Are Saying",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_46dec5f4d2cbcf5f",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/07/comparison-alhilal-alain-numbers-asia",
-     "source_name": "CNN بالعربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T11:57+00:00",
-     "title": "الهلال والعين.. مقارنة بين أرقام \"زعيمي\" السعودية والإمارات في آسيا",
-     "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_5182453881cb03a2",
-     "url": "https://www.alarabiya.net/aswaq/special-stories/2026/12/07/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D9%86%D8%A8-%D9%8A%D8%B6%D8%AE%D9%88%D9%86-526-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%B3%D8%A8%D9%88%D8%B9",
-     "source_name": "العربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T05:31+00:00",
-     "title": "المستثمرون الأجانب يضخون 52.6 مليون دولار في الأسهم السعودية خلال أسبوع",
-     "title_en": "Foreign Investors Inject $52.6M into Saudi Equities in One Week",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_7cf7b936901fe673",
-     "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxOQUFzSTI1RUtWS3pVREhFVVJnbGlFa0dubENIRUVqZTdxMVZ2MHhHQmlibVd4Q0k5T3pPRlVKdXJ2dzQ4RWw0cl8tdEw0QzJvZDM3TVREelM4djVMNU4xSkc0R2t1M3hFclh4aVhINWt1Z0ZySW1DZnZMNVJseEJaQVN3TTJCTHBqWTl3eV9jYTVQM09tUVBNbTFXSzdUVWRwMnZkQ3hNemJITFQ5dDg2QnRkZi1xb2tkVjJReXBiSkJZaENXSmw5dUMxMGdmbHlBWGxyc0VRNWJtYzBISkg0WklXU0VWbllQblFwU2UzT2pWQW95dS1VQ001RXZ4NGdlZVd5R3hPUEVqQlNEVF9kcnoxa1JBRVk5SnNVcEV1UXB3OWtQcldobk5ZamktVUV1MDUzXzBWeVpRRmJsWDdfZWN0RkJmOVY5LUxlWElJNVhYZHN4NVZSdFFlZDJFUlM3Wm0zTUsxTDZEY1A0R25EWUcwQ2E2UnN6VThOVHVGSUxRZDA0U3poQ2pBeXFGdzE3RVVDOC1IQXNFUThPcWYtTm0tQ0VmUF94QWRXR1JYa1JGczJXdFlteDcycGU0LUlOUHJhT0NuSDdIWjBEVElTclUzQ050RnJWYmJUcWwtUEY1Mi1tYnpSa1RKWmd3aVBNVzlXekNBdndfWm1ZOHlfRmEwamtidW83UjZ1U2gxUV9KM0prbUlvd29sdmNEeWZORTNlVdIBqgRBVV95cUxNcDA4S29SazhnOUhXenZULTFZZWMtcGwtamc5QTA2UFE2RUVtVHdHSzJLbmF2cVhZVE9CSU5xT01QTUdNNUhiamtGa0pPVWxPLVFUXy1RbmRYNktaMDNOTUNtRVJ4Tk9jbGlLNzd0YmpnbHFHVEJPWlEtNmpnNEY2bk9pcW1OUVR5eXpzeHVWRXp6UmVXcEdPNkp6QTBFM1B2RE90WGhEZUFPRVVWS1QxQjFVWlBhLWZwVlFnN0hPbUVUUi13NUdLQUM4TkhYSGozd3FyQXZPbTFkN2IwLUpTQzlpZDU3SExOVS1QOTBqbWZKTThJMnVLTTdxUzNod3RJNWNOWjltaTNwNmdyZExySzd2dEY5VGZjcUxjc1p0ZVlnbFU2N0FkTjVUdVBXYXc5YU5PUU9ZdHFELVF3M05iQUZJbGVCYU1JeVNienp4ZGRWRHlDTWcwMDZGNXprTFpFS0xSaFhPV1NJdHV5eHd1RVVXSzZQNEtINWtPMUEtVHRNY0NYSV8tRjZELUVOcVZKRHV5cXJRTTNIYzMteTM2MmVYY3RrRUN5ZEF1c1BRYWxJbVM3T29DMnRYZmFLeEZWa3RMQTNUX3J3R2hoSXBwcDN0emZQWGY1RXQ3bkh0d1BjZmpRbXVPMHpzWkZtSEh1NnlCeHlUeFdzLVFDSUpQQThyNEpzZHZsNmxVZUxWeE5mQUJVc0pwalU4djh1R2RWTUdHOEtLR2I3UQ?oc=5",
-     "source_name": "العربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T10:52+00:00",
-     "title": "\"ميرسك\" تعتزم إطلاق خدمة جديدة لتعزيز التجارة بين السعودية والهند",
-     "title_en": "Maersk to Launch New Service Boosting Saudi-India Trade",
+     "title_en": "From Mojtaba Khamenei and IRGC Influence to Diplomatic Spat with Saudi Arabia: What US Media Are Saying",
      "dataset": "osint"
     },
     {
@@ -126,6 +59,16 @@
      "dataset": "osint"
     },
     {
+     "id": "ev_b79cb3a363e0fe59",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-expresses-readiness-mediate-saudi-arabia-houthis",
+     "source_name": "CNN Arabic",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T10:44+00:00",
+     "title": "إيران تعرض الوساطة بين السعودية والحوثيين.. وعراقجي يكشف شرطاً",
+     "title_en": "Iran Offers to Mediate Between Saudi Arabia and Houthis as Araghchi Discloses Condition",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_be7f57bd33277a0a",
      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5349833-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A",
      "source_name": "الشرق الأوسط",
@@ -136,30 +79,40 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_c4198f1132d9318d",
-     "url": "https://www.bbc.com/arabic/articles/c6rmg148pdr7o",
-     "source_name": "BBC",
+     "id": "ev_e3b24e545d9e96a2",
+     "url": "https://www.alarabiya.net/aswaq/financial-markets/2026/12/07/%D9%85%D8%A4%D8%B4%D8%B1-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D8%BA%D9%84%D9%82-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7-%D8%B9%D9%86%D8%AF-10219-%D9%86%D9%82%D8%B7%D8%A9",
+     "source_name": "العربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T07:25+00:00",
-     "title": "الحوثيون يستهدفون برج الفيصلية ومحطة كهرباء في السعودية وسط تصاعد المواجهات",
-     "title_en": "Houthis Target Al Faisaliah Tower and Power Station in Saudi Arabia Amid Escalating Clashes",
+     "observed_at": "2026-12-07T14:10+00:00",
+     "title": "مؤشر سوق الأسهم السعودية يغلق مرتفعاً عند 10219 نقطة",
+     "title_en": "Saudi Stock Index Closes Higher at 10,219 Points",
      "dataset": "osint"
     },
     {
-     "id": "ev_e942c6e6ab089514",
-     "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxOZWlmbjJVT2N5Vi1admpOb3JnSGhxX0dBOVRYbGMtZy1mbkFYU3NubFVkUUZueHNFajlaWnZ2ZDBWR2llXzJGV2o0Z2M3MXdGXzR4THd3anlfRkVsWmx6WVN2d0xsRHZtLU1BVlIta1NPalViRlJUUzZsTHN6T2dXazUwSXZ5a1lfVjBIdmVibl9kT1VZODVQN3EtcHZBbDJmZ1NweE5GWTlrQndmOUVSdXdCVjVNTXhXbXRTRDJabzJtdFlJU1hqdVlMbGctSVhvaGtFdjlXQ1BlbV9YRnZ3dThlZHlsRG9KalFhRkoyT0RJdWNaQy1iSlNZT2hjR0JTQWNRaDVET0o5aTBoa0N1SDBGUGVPcGhPQW1rLXZZY3hkaWE4dVZZZjZYNHE2MDI2dmM0N3NYazdNOG44ZEVQYUFCVlBScHpScVRaYnBDbDViOGl2WlJjbGZlNlZSMmJVejdnbndqUmFnOHVDNzcwcGp2cWRDX3BSa0ptVGJtcjd2UlBZWGJWTjBUVGwtdTFtVk15YXZCR1o4eTRJaS1WZ1AwM2pfbjNRcXBfX2tqN3BhR2hlYTZTb0E0V3hlcWRNWVUwUm9TUTZtTmlKbm14UTRKZmxCTlpkOV9NLUdMWkJJNVZQSFd3dkVrMHpSbVQ4c0VXTHNUTy02NTNWZzZhYXhoS252TVo1ZzVXbnZFVUNHQktPMjJ5Wm1fWWhjOGZKcFhNWmdzT3VVTV9QOThDTFhrNkR3cWY3YlEwX2NoU3lPTGFWcDhoTnhmVWVYanN5TnJpLVRPZ1RHT2cxTF9CYkdNbHBibnF3MXpnbWJxRDVaNlQ0WGJVM1Z2X3NuWl9BN2hQbXpta3pNS3JlRmtUNnZqbGp6SGlxZ0hzbVpWbmI0NGxWUHBpTXVBS1hMS1Q0cXpYallZOHZVVUV4WE5wa2xUVXVYRGVEc3Zv0gHQBUFVX3lxTE5JOXNEbDl6bFJaMll2b1I1OWRCbUZieWQ5RG41UlFPUHVVUjlIMnk4SnM3SE5FZC1qbTRkXzc3dHNWRm9aQ3dZQ2lxSDdKLW9WQl9scy1YZWV3Y3hwT2RpekpnbWZVQkw2cVQxTTZyWEViVkc3SkZQTi1ESFRNM2NVdkJyeG9XOHFRR3ZtWlBmZFFUZTFpYk5sc015MURSeW9SV3NJbk4xUnd0dDlGcEZkQ1BxeHJHQ3dDM2trTUdwb2w2U21ld2lIRzhSakgwT0hEOGxGN0F4QmVPTC1kUF91TzUzRlZGaGdvdTZRU2FvTjJ2dTJtVVFpcGdwdXJZZVhDNXJxcmYzYVIwdWt2OU5OaVJEbkw5dzJ5X21HV3VaSG5INF9kWklmNC1OOEQwckV1Qk9tMXI3S05vY3hxRXV1V0JlM1lReUJCTGM1OWp2QlRhS1VWWmJfQ0VQVHhkenlFZUo2R1NYWDlQM05PVHlqeXNJaW51S1pNVVJ5Y2o5YjNSbEg1Y1diZEM3T1FZa0o0N3hkVU1LdDRINlczX1N3Q1MtX3hUZUxEZHF1OVNTcDBhSkpYVHBLa2owSlk0eURPd21WMlVyREFoS2NkVDJ0N01xeFZMRTFXQXNCTmhTTlVqYzY5OUdYeU5MOXEzblVPZnZJMXhCWFBpODdkOEFiNy1tY1ZqajQwY0ZENnJzY1JfTTZQSVJVQk1kRW1oWGpzVlZoOG56MDYxT1NBSjFlWld1SldwbjhpdnV6TU5ReGFwSi1LQ000UGs0MFZDUm5Dblhjby1yc3I4U0xmcjNuZlBrbUN6RkNaUXBIbjdHVGdYaDFPX3ljc3doSHhVX1dpVlFNRlZNQnhWS0F5WDNyNjBNNlhFQlNrSVJ5WXJFaDhWMWtpd3d2eXRhWjV1X19hN1ZERjNqLTQwaF9XS2VVREpUdkdDM2lWVG5DU3dkSQ?oc=5",
+     "id": "ev_fa23c60a620de131",
+     "url": "https://www.alarabiya.net/aswaq/special-stories/2026/12/07/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%BA%D8%B0%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%83%D9%81%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A%D8%A9-",
      "source_name": "العربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T09:54+00:00",
-     "title": "مصر تجدد إدانتها للاعتداءات التي تستهدف السعودية وتؤكد تضامنها الكامل مع المملكة",
-     "title_en": "Egypt Renews Condemnation of Attacks Targeting Saudi Arabia, Reaffirms Full Solidarity",
+     "observed_at": "2026-12-07T11:06+00:00",
+     "title": "شركات الأغذية السعودية تعزز استثماراتها التقنية لتحسين كفاءة العمليات التشغيلية",
+     "title_en": "Saudi Food Companies Boost Tech Investments to Improve Operational Efficiency",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_fc037d4922c7f20e",
+     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5350049-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B9%D9%85-%D9%83%D9%84-%D9%85%D8%A7-%D8%AA%D8%AA%D8%AE%D8%B0%D9%87-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D9%86-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D9%84%D9%84%D8%AD%D9%81%D8%A7%D8%B8-%D8%B9%D9%84%D9%89-%D8%A3%D9%85%D9%86%D9%87%D8%A7",
+     "source_name": "الشرق الأوسط",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T17:52+00:00",
+     "title": "مصر تدعم كل ما تتخذه السعودية من إجراءات للحفاظ على أمنها",
+     "title_en": "Egypt Backs All Saudi Measures Taken to Maintain Its Security",
      "dataset": "osint"
     }
    ],
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-08-29T23:02+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_25d4dc8c032b76c2",
@@ -167,7 +120,7 @@
    "title": "AI repository activity: Models / inference",
    "title_en": "AI repository activity: Models / inference",
    "summary": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
-   "observed_at": "2026-12-07T11:55:34Z",
+   "observed_at": "2026-12-07T19:48:24Z",
    "observed_facts": [
     "3 recently pushed, non-fork repositories share this SANAD radar classification."
    ],
@@ -201,7 +154,7 @@
      "url": "https://github.com/huggingface/transformers",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-07T11:55:34Z",
+     "observed_at": "2026-12-07T19:31:45Z",
      "title": "huggingface/transformers",
      "title_en": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
      "dataset": "repos"
@@ -211,7 +164,7 @@
      "url": "https://github.com/ollama/ollama",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-07T05:28:56Z",
+     "observed_at": "2026-12-07T19:48:24Z",
      "title": "ollama/ollama",
      "title_en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
      "dataset": "repos"
@@ -220,7 +173,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-11-25T21:58+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_32c738617239f618",
@@ -228,7 +181,7 @@
    "title": "AI repository activity: Agents / workflows",
    "title_en": "AI repository activity: Agents / workflows",
    "summary": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
-   "observed_at": "2026-12-07T12:43:32Z",
+   "observed_at": "2026-12-07T20:05:44Z",
    "observed_facts": [
     "5 recently pushed, non-fork repositories share this SANAD radar classification."
    ],
@@ -262,7 +215,7 @@
      "url": "https://github.com/Significant-Gravitas/AutoGPT",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-07T12:43:32Z",
+     "observed_at": "2026-12-07T20:04:09Z",
      "title": "Significant-Gravitas/AutoGPT",
      "title_en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
      "dataset": "repos"
@@ -282,7 +235,7 @@
      "url": "https://github.com/NousResearch/hermes-agent",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-07T12:42:40Z",
+     "observed_at": "2026-12-07T20:05:44Z",
      "title": "NousResearch/hermes-agent",
      "title_en": "The agent that grows with you",
      "dataset": "repos"
@@ -301,7 +254,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-11-25T21:58+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_3a5f5241ee6d9e3e",
@@ -309,9 +262,9 @@
    "title": "Watch term active: حزب الله",
    "title_en": "Watch term active: Hezbollah",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
+   "observed_at": "2026-12-07T20:06+00:00",
    "observed_facts": [
-    "7 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
+    "6 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 92."
    ],
    "assessment": "The configured public watch term met the minimum graded-hit and heat thresholds.",
    "inference": "Term matching indicates attention, not intent, coordination, or threat.",
@@ -335,6 +288,16 @@
      "dataset": "osint"
     },
     {
+     "id": "ev_4aa8c80106ed8b7d",
+     "url": "https://www.aljazeera.net/news/2026/12/7/%d9%84%d8%a8%d9%86%d8%a7%d9%86-141?traffic_source=rss",
+     "source_name": "الجزيرة نت",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T16:09+00:00",
+     "title": "لليوم السابع.. أنصار حزب الله يغلقون طرقا رئيسية ببيروت للضغط على الحكومة",
+     "title_en": "",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_53f0caae5531dd88",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/05/lebanon-israel-war-iran",
      "source_name": "CNN بالعربية",
@@ -342,26 +305,6 @@
      "observed_at": "2026-12-05T17:48+00:00",
      "title": "رئيس حكومة لبنان يهاجم حزب الله: \"هذا هو التهديد بالفتنة.. وهذه هي الخيانة العظمى\"",
      "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_6c7a8b5eb5a1a683",
-     "url": "https://www.bbc.com/arabic/articles/cqvg20mj1x2ro?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي عربي",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T11:03+00:00",
-     "title": "احتجاجات أنصار حزب الله تتواصل في لبنان وإيران تدعو إلى التعاون بين الدولة والجيش والحزب",
-     "title_en": "Hezbollah Loyalists Continue Protests in Lebanon as Iran Urges State-Army-Hezbollah Cooperation",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_c4c84999a34a0a54",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5349757-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B4%D8%AC%D9%91%D8%B9-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D9%8A%D9%86-%D8%A8%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-     "source_name": "الشرق الأوسط",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-06T21:50+00:00",
-     "title": "شارع «حزب الله» يشجّع المطالبين بعقد اجتماعي جديد في لبنان",
-     "title_en": "Hezbollah's Base Encourages Calls for a New Social Contract in Lebanon",
      "dataset": "osint"
     },
     {
@@ -398,7 +341,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-04T18:17+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_5ed86e4817d42ba7",
@@ -466,7 +409,7 @@
    "title": "Watch term active: #غزة",
    "title_en": "Watch term active: #Gaza",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
+   "observed_at": "2026-12-07T20:06+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -492,33 +435,33 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_26ca76f31f63bb09",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/gadi-eisenkot-little-known-israeli-politician-netanyahu-era",
-     "source_name": "CNN بالعربية",
+     "id": "ev_71a857505a2b47e1",
+     "url": "https://www.ajnet.me/news/2026/12/7/%D9%84%D8%A7-%D8%AA%D9%86%D8%B3%D9%88%D8%A7-%D8%A3%D9%87%D9%84-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%AA%D9%88%D8%AB%D9%82",
+     "source_name": "الجزيرة نت",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:16+00:00",
-     "title": "من إيران إلى غزة والضفة.. ماذا يعني وصول آيزنكوت للسلطة في إسرائيل للمنطقة والعالم؟",
+     "observed_at": "2026-12-07T19:57+00:00",
+     "title": "\"لا تنسوا أهل الخيام\".. فيديوهات توثق تطاير خيام النازحين في غزة بفعل الرياح والأمطار",
+     "title_en": "'Do Not Forget the Tent Dwellers': Videos Show Displaced Gazans' Tents Blown Away by Wind and Rain",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_78cbae95c7941884",
+     "url": "https://www.aljazeera.net/politics/2026/12/7/%D9%85%D9%86-%D8%B3%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A5%D9%84%D9%89-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D8%AD%D9%84%D8%A9",
+     "source_name": "الجزيرة نت",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T13:55+00:00",
+     "title": "من سرير المستشفى إلى المعبر.. رحلة مرضى غزة يبتلعها الانتظار",
+     "title_en": "From Hospital Bed to Crossing: Gaza Patients' Journey Swallowed by Waiting",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_861c486005a6b270",
+     "url": "https://www.aljazeera.net/politics/2026/12/5/%d8%a3%d8%b3%d8%b7%d9%88%d8%a7%d9%86%d8%a9-%d8%a8%d8%b9%d8%af-%d8%a3%d8%ae%d8%b1%d9%89-%d8%ad%d8%aa%d9%89-%d8%a7%d9%84%d8%a3%d9%86%d9%81%d8%a7%d8%b3-%d9%85%d9%83%d9%84%d9%81%d8%a9?traffic_source=rss",
+     "source_name": "الجزيرة نت",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-05T15:07+00:00",
+     "title": "أسطوانة بعد أخرى.. حتى الأنفاس مكلفة ومهددة بغزة؟",
      "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_2bab4a7a2bdb2cb9",
-     "url": "https://www.reuters.com/ar/world/UIUEQJ7HQZPPLOWNQDWMAK6GIM-2026-12-07/",
-     "source_name": "Reuters",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T11:13+00:00",
-     "title": "الأمطار تحول ألف موقع نزوح في غزة لمناطق منكوبة",
-     "title_en": "Rains Turn 1,000 Displacement Sites in Gaza into Disaster Zones",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_57ad7d03afc6f840",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5349406-%D8%AD%D9%85%D8%A7%D8%B3-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D9%87%D8%A7-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D9%82%D9%88%D8%A7%D8%AA-%D8%AD%D9%81%D8%B8-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
-     "source_name": "الشرق الأوسط",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-06T20:26+00:00",
-     "title": "«حماس» تعلن استعدادها للتعاون مع قوات حفظ السلام في غزة",
-     "title_en": "Hamas Expresses Readiness to Cooperate with Peacekeeping Forces in Gaza",
      "dataset": "osint"
     },
     {
@@ -526,38 +469,38 @@
      "url": "https://www.skynewsarabia.com/middle-east/1909364-%D9%85%D9%82%D8%AA%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%85%D9%86%D8%B2%D9%84%D8%A7-%D8%A8%D8%BA%D8%B2%D8%A9",
      "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-06T23:48+00:00",
+     "observed_at": "2026-12-06T23:51+00:00",
      "title": "إسرائيل تعلن قتل قائد عسكري في حركة حماس بقطاع غزة",
      "title_en": "Israel Announces Killing of Hamas Military Commander in Gaza Strip",
      "dataset": "osint"
     },
     {
-     "id": "ev_aeee91c7690fe7e7",
-     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPWlR0bTNQUXhuSkhOMVgxeUVaQndBSWFGLWlqazRhSmhiRUkzczN3WDBCa1AtaHR3RWVqaEFOUTBFSTRsSzRpY3ZpeEkxeXIzdDd0MVFxd3VzSi1zOVhLNVdBa1FPSEF0MXdoVFVKUnF3OGFGT2VtY1VYN3NGVHdGeGo1c2lLb3loQzhhQmo5Y0IxS1FnLWNkUEp5Ym14STJBUktiZXNVLTRkdVJvWDBjdDlKR2YwOEV3cXprSHFJRGNuTXBvVl8zS3lOcVI4WHN6M0h6UTdqbWhfeklSd3QxMmROTHBhb0I0ZTQwVERGQ0I4cDdOYXBNV3k0NUJUWXo4QXZxUFl0NnVnc28wT21Yc0hjTEdDdlZjQ0Z1S2V4TDMtTVZBTXRFYWxReUpkUXgzM01xLWdORlRtQ0lVck8tTUtBenNZYnZWNU5BUDFXTVVSUDV5MnJNT05DazZkUy1YcWtkNHRFZExfdkF4cy1ZSThEc0YwQW4tR3ZLTGp5Sk9rX2VSSDlZVlNTbmI2NndpN0tVajVBb3gyWDZRbm5OVm04NG9mdXlad3VTY2d6OFE4U3ZYakHSAbsDQVVfeXFMUFdzdTE1RWM2NkJXbU5OMDRIYlhWcTBicEJLS1B1M0pqanluWWlaYjNVcDJwcUZ1amdqMkNGWjhrQ2RDR3V5NThmV05LMnRBQ2xPZnlvSzRaVk1nUXkxX19sZFhWZG9CUHd2eTZqWEZRRmF2UUdjV3p2MENieURyM3A1anRtUnBCb0UtYjZBalpGWHNnTUQzRVZXR0NDbzdnbThyRTFRZGVFZjlRNWk3a250WElwTV9hUHNxSGRVRTNseElCaWU3d0xwZ2NJM204dE5oQmRNc0NpeGJXSXFjQXJ0eVd0OTIxVGItcFIxVlNNSlFxb3l3c0ZnT19vbnBzSDVuTkFwWUZiWlc2c2xwX21EdmdQcHRLQ2FFT3JuMjJDd2wyZzZURjRER0JkZGlDMTh1b0xHZXRjcnYxRFNRWnVfdk13UVVLVzlURnlDS3hDek1TZ0pkVVpmd29hRi1CVEFwblBObjRXWnNRQi1vZTJFMHBiRmhsd21aSkZBc29FSTl1UnRVNlJGVkxhYUhFVThnN2lFYzV0dmwtTVdTbGVkQjZuMXZVMHh1TkM5aXhfa2tJMDlJM2VtRmc?oc=5",
-     "source_name": "العربية",
+     "id": "ev_a58032c68c31cf6d",
+     "url": "https://www.skynewsarabia.com/middle-east/1909553-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B3%D8%AA%D8%AA%D8%BA%D9%8A%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%BA%D8%B2%D8%A9",
+     "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T08:46+00:00",
-     "title": "مصادر: مقتل قيادي في حماس في غارة إسرائيلية على غزة",
-     "title_en": "Sources: Hamas Commander Killed in Israeli Strike on Gaza",
+     "observed_at": "2026-12-07T13:26+00:00",
+     "title": "من نتنياهو إلى آيزنكوت.. كيف ستتغير سياسة إسرائيل في غزة؟",
+     "title_en": "From Netanyahu to Eisenkot: How Will Israeli Policy in Gaza Change?",
      "dataset": "osint"
     },
     {
-     "id": "ev_b79d3b79d888137e",
-     "url": "https://www.skynewsarabia.com/varieties/1909421-%D9%81%D9%8A%D9%84%D9%85-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%BA%D8%B6%D8%A8-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AD%D8%B1%D8%A8-%D8%BA%D8%B2%D8%A9-%D9%85%D8%AA%D8%A7%D8%AD-%D9%85%D8%AC%D8%A7%D9%86%D8%A7",
-     "source_name": "سكاي نيوز عربية",
+     "id": "ev_bddf259801ab6707",
+     "url": "https://www.bbc.com/arabic/articles/cmy86lz8zyypo",
+     "source_name": "BBC",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T05:42+00:00",
-     "title": "فيلم يثير غضب إسرائيل بشأن حرب غزة.. متاح الآن مجانا",
-     "title_en": "Film Sparking Israeli Outrage Over Gaza War Now Available for Free",
+     "observed_at": "2026-12-06T08:41+00:00",
+     "title": "المنخفض الجوي: الأمطار تغرق خيام النازحين في غزة، وأزمة المأوى تتفاقم",
+     "title_en": "Weather Low: Rains Submerge Displaced Persons' Tents in Gaza as Shelter Crisis Worsens",
      "dataset": "osint"
     },
     {
-     "id": "ev_f2d6f432bd070cfa",
-     "url": "https://www.skynewsarabia.com/varieties/1909405-%D9%81%D9%82%D8%AF%D8%AA-38-%D8%B9%D8%A7%D8%A6%D9%84%D8%AA%D9%87%D8%A7-%D9%85%D8%B1%D9%8A%D9%85-%D8%AA%D8%A4%D8%B3%D8%B3-%D8%AF%D8%A7%D8%B1%D8%A7-%D9%84%D8%A3%D9%8A%D8%AA%D8%A7%D9%85-%D8%BA%D8%B2%D8%A9",
-     "source_name": "سكاي نيوز عربية",
+     "id": "ev_c880b8e9edd2255e",
+     "url": "https://www.aljazeera.net/video/rest-of-the-story/2026/12/7/%d8%ba%d9%88%d8%aa%d9%8a%d8%b1%d9%8a%d8%b4-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d9%85%d9%84%d9%83-%d8%a3%d9%88%d8%b1%d8%a7%d9%82?traffic_source=rss",
+     "source_name": "الجزيرة نت",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T05:30+00:00",
-     "title": "فقدت 38 من عائلتها.. مريم تؤسس دارا لأيتام غزة",
+     "observed_at": "2026-12-07T16:13+00:00",
+     "title": "غوتيريش للجزيرة: واشنطن تملك أوراق الضغط على إسرائيل وعرقلة المساعدات تفاقم معاناة غزة",
      "title_en": "",
      "dataset": "osint"
     }
@@ -565,7 +508,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-08-29T23:02+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_7ce5e1ca05c1e737",
@@ -573,7 +516,7 @@
    "title": "Watch term active: الحوثي",
    "title_en": "Watch term active: Houthi",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
+   "observed_at": "2026-12-07T20:06+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -589,26 +532,6 @@
    ],
    "evidence": [
     {
-     "id": "ev_042be1ec71b8ea01",
-     "url": "https://aawsat.com/node/5350039",
-     "source_name": "الشرق الأوسط",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:26+00:00",
-     "title": "سكان قرية يمنية في المحويت تحت طائلة التهجير الحوثي",
-     "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_34cca50f01fd43ca",
-     "url": "https://www.bbc.com/arabic/articles/c6grelynejelo",
-     "source_name": "BBC",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-06T23:51+00:00",
-     "title": "الحوثيون يتبنون قصف برج الفيصلية في الرياض",
-     "title_en": "Houthis Claim Responsibility for Strike on Al Faisaliah Tower in Riyadh",
-     "dataset": "osint"
-    },
-    {
      "id": "ev_34cca50f01fd43ca",
      "url": "https://www.bbc.com/arabic/articles/c6grelynejelo?at_medium=RSS&at_campaign=rss",
      "source_name": "بي بي سي عربي",
@@ -619,23 +542,23 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_60422576840a76a3",
-     "url": "https://aawsat.com/node/5350041",
-     "source_name": "الشرق الأوسط",
+     "id": "ev_7b327ec7b7815379",
+     "url": "https://www.alarabiya.net/arab-and-world/yemen/2026/12/05/%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%AA%D8%AD%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA",
+     "source_name": "العربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:36+00:00",
-     "title": "«التحالف» والجيش اليمني يضربان الحوثيين في 7 محافظات",
-     "title_en": "",
+     "observed_at": "2026-12-05T16:29+00:00",
+     "title": "\"فجر اليمن\".. ميليشيا الحوثي تحت ضغط الضربات",
+     "title_en": "Yemen's Dawn: Houthi Militia Under Pressure from Strikes",
      "dataset": "osint"
     },
     {
-     "id": "ev_7f9ab5b442c25651",
-     "url": "https://www.aljazeera.net/politics/2026/12/7/%d8%b9%d9%84%d9%89-%d8%a8%d8%b9%d8%af-60-%d9%83%d9%8a%d9%84%d9%88%d9%85%d8%aa%d8%b1%d8%a7-%d9%85%d9%86-%d8%b9%d8%af%d9%86-%d9%87%d9%84-%d9%8a%d8%b9%d9%8a%d8%af-%d8%aa%d9%82%d8%af%d9%85?traffic_source=rss",
-     "source_name": "الجزيرة نت",
+     "id": "ev_8b3a7410d06cdc27",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/06/old-video-is-circulating-with-claims-houthi-attack-on-a-tower-in-riyadh",
+     "source_name": "CNN Arabic",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T02:18+00:00",
-     "title": "على بعد 60 كيلومترا من عدن.. هل يعيد تقدم الحوثيين \"الانتقالي\" إلى الواجهة؟",
-     "title_en": "",
+     "observed_at": "2026-12-06T19:29+00:00",
+     "title": "فيديو مزعوم لـ\"الهجوم الحوثي على برج في الرياض\".. ما حقيقته؟",
+     "title_en": "Purported Video of 'Houthi Attack on Riyadh Tower': What Is the Truth?",
      "dataset": "osint"
     },
     {
@@ -649,30 +572,40 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_c4198f1132d9318d",
-     "url": "https://www.bbc.com/arabic/articles/c6rmg148pdr7o",
-     "source_name": "BBC",
+     "id": "ev_a3a0cb1248813021",
+     "url": "https://www.alarabiya.net/arab-and-world/yemen/2026/12/07/%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%AA%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%B9%D8%AF%D8%A9-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA",
+     "source_name": "العربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T07:25+00:00",
-     "title": "الحوثيون يستهدفون برج الفيصلية ومحطة كهرباء في السعودية وسط تصاعد المواجهات",
-     "title_en": "Houthis Target Al Faisaliah Tower and Power Station in Saudi Arabia Amid Escalating Clashes",
+     "observed_at": "2026-12-07T18:12+00:00",
+     "title": "\"فجر اليمن\".. ملاحقة الحوثيين تتواصل على عدة جبهات",
+     "title_en": "'Dawn of Yemen': Pursuit of Houthis Continues Across Multiple Fronts",
      "dataset": "osint"
     },
     {
-     "id": "ev_f5d586129f3d777b",
-     "url": "https://www.bbc.com/persian/articles/cmvg242844y9o?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي فارسي",
+     "id": "ev_b79cb3a363e0fe59",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-expresses-readiness-mediate-saudi-arabia-houthis",
+     "source_name": "CNN Arabic",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T02:07+00:00",
-     "title": "كيف تحول الحوثيون من حركة محلية إلى قوة إقليمية؟",
-     "title_en": "How the Houthis Evolved from a Local Movement into a Regional Power",
+     "observed_at": "2026-12-07T10:44+00:00",
+     "title": "إيران تعرض الوساطة بين السعودية والحوثيين.. وعراقجي يكشف شرطاً",
+     "title_en": "Iran Offers to Mediate Between Saudi Arabia and Houthis as Araghchi Discloses Condition",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_c4198f1132d9318d",
+     "url": "https://www.bbc.com/arabic/articles/c6rmg148pdr7o?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي عربي",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T14:57+00:00",
+     "title": "تسعة قتلى في غارات سعودية على اليمن غداة استهداف الحوثيين برج الفيصلية في الرياض",
+     "title_en": "Nine Dead in Saudi Strikes on Yemen Following Houthi Attack on Al Faisaliah Tower in Riyadh",
      "dataset": "osint"
     }
    ],
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-11-17T11:03+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_87c20191a60886e2",
@@ -680,7 +613,7 @@
    "title": "AI repository activity: RAG / knowledge",
    "title_en": "AI repository activity: RAG / knowledge",
    "summary": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
-   "observed_at": "2026-12-07T12:36:39Z",
+   "observed_at": "2026-12-07T19:58:54Z",
    "observed_facts": [
     "2 recently pushed, non-fork repositories share this SANAD radar classification."
    ],
@@ -704,7 +637,7 @@
      "url": "https://github.com/langgenius/dify",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-07T12:36:39Z",
+     "observed_at": "2026-12-07T16:39:13Z",
      "title": "langgenius/dify",
      "title_en": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
      "dataset": "repos"
@@ -714,7 +647,7 @@
      "url": "https://github.com/firecrawl/firecrawl",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-06T23:37:49Z",
+     "observed_at": "2026-12-07T19:58:54Z",
      "title": "firecrawl/firecrawl",
      "title_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
      "dataset": "repos"
@@ -723,7 +656,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-11-25T21:58+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_9fafb493aca3836e",
@@ -786,65 +719,12 @@
    "updated_at": "2026-12-07T12:43+00:00"
   },
   {
-   "id": "sig_a1ab3e174c2ce764",
-   "type": "multi-source-event",
-   "title": "الإمارات تنسحب \"فوراً\" من المجموعة الرباعية المعنية بإنهاء الحرب في السودان",
-   "title_en": "UAE Withdraws from Quad Group Dedicated to Ending War in Sudan",
-   "summary": "2 named sources and 2 distinct evidence URLs cluster conservatively.",
-   "observed_at": "2026-12-02T09:59+00:00",
-   "observed_facts": [
-    "BBC published: الإمارات تنسحب \"فوراً\" من المجموعة الرباعية المعنية بإنهاء الحرب في السودان",
-    "Reuters published: الإمارات تنسحب من المجموعة الرباعية المعنية بإنهاء الحرب في السودان"
-   ],
-   "assessment": "2 named sources and 2 distinct evidence URLs cluster conservatively.",
-   "inference": "The sources may be reporting the same underlying event.",
-   "uncertainty": "Headline-level deterministic clustering only; evidence links should be read before operational use.",
-   "confidence": 0.95,
-   "severity": "info",
-   "countries": [
-    "ae",
-    "sd"
-   ],
-   "sectors": [],
-   "topics": [
-    "conflict"
-   ],
-   "evidence": [
-    {
-     "id": "ev_0030af4c6a6f7360",
-     "url": "https://www.reuters.com/ar/world/HGXO3X6WANIJFCN6P7XNJK6L7E-2026-12-02/",
-     "source_name": "Reuters",
-     "source_grade": "صحيح",
-     "observed_at": "2026-12-02T09:38+00:00",
-     "title": "الإمارات تنسحب من المجموعة الرباعية المعنية بإنهاء الحرب في السودان",
-     "title_en": "UAE Withdraws from Quad Group Dedicated to Ending War in Sudan",
-     "dataset": "map"
-    },
-    {
-     "id": "ev_fea2c7eadb9611c1",
-     "url": "https://www.bbc.com/arabic/articles/ck8685v3jl89o",
-     "source_name": "BBC",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-02T09:59+00:00",
-     "title": "الإمارات تنسحب \"فوراً\" من المجموعة الرباعية المعنية بإنهاء الحرب في السودان",
-     "title_en": "UAE Withdraws \"Immediately\" from Quad Tasked with Ending Sudan War",
-     "dataset": "map"
-    }
-   ],
-   "contradictions": [],
-   "event_ids": [
-    "evt_37e470191d3294ed"
-   ],
-   "created_at": "2026-12-03T16:49+00:00",
-   "updated_at": "2026-12-03T16:49+00:00"
-  },
-  {
    "id": "sig_b74f715cc66b0048",
    "type": "watchlist-match",
    "title": "Watch term active: #إيران",
    "title_en": "Watch term active: #Iran",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
+   "observed_at": "2026-12-07T20:06+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -860,43 +740,13 @@
    ],
    "evidence": [
     {
-     "id": "ev_1c61f04ab7d1d081",
-     "url": "https://www.bbc.com/persian/articles/crvg203nlp4vo?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي فارسي",
+     "id": "ev_24c3fdec9df17f88",
+     "url": "https://www.skynewsarabia.com/world/1909556-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%82-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9",
+     "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T06:36+00:00",
-     "title": "استئناف عمليات البحث عن الطائرة المفقودة في الرحلة «إم إتش 370»",
-     "title_en": "Search Operations Resume for Missing Flight MH370",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_26ca76f31f63bb09",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/gadi-eisenkot-little-known-israeli-politician-netanyahu-era",
-     "source_name": "CNN بالعربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:16+00:00",
-     "title": "من إيران إلى غزة والضفة.. ماذا يعني وصول آيزنكوت للسلطة في إسرائيل للمنطقة والعالم؟",
-     "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_280ca9e0246f5eaf",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-responds-to-a-syrian-minister-debts",
-     "source_name": "CNN بالعربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T11:55+00:00",
-     "title": "إيران ترد على وزير سوري: ديون دمشق لنا لا تسقط بتغير الأنظمة والحكومات",
-     "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_3a51ba303392b792",
-     "url": "https://www.bbc.com/persian/articles/cw99ejegdn2ko?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي فارسي",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T08:25+00:00",
-     "title": "الإعدام رمياً بالرصاص في أمريكا؛ ماذا يقول الشهود عن لحظة إطلاق النار؟",
-     "title_en": "Execution by Firing Squad in the US: What Witnesses Say About the Moment Shots Were Fired",
+     "observed_at": "2026-12-07T13:10+00:00",
+     "title": "بعد إعلان آيزنكوت.. طهران تعلق على تشكيل الحكومة المرتقبة",
+     "title_en": "Following Eisenkot's Announcement, Tehran Weighs in on Upcoming Government Formation",
      "dataset": "osint"
     },
     {
@@ -904,46 +754,76 @@
      "url": "https://www.skynewsarabia.com/world/1909539-%D8%AA%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%AD%D8%B2%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%88%D9%82%D9%81%D9%87-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
      "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T11:37+00:00",
-     "title": "حزب آيزنكوت يرد على كاتس: ندعم هجوما مشتركا على إيران",
-     "title_en": "Eisenkot's Party Responds to Katz: We Support a Joint Strike on Iran",
+     "observed_at": "2026-12-07T11:58+00:00",
+     "title": "قبل تولي السلطة.. حزب آيزنكوت يعلن موقفه من ضرب إيران",
+     "title_en": "Ahead of Taking Power, Eisenkot's Party Announces Stance on Striking Iran",
      "dataset": "osint"
     },
     {
-     "id": "ev_6c7a8b5eb5a1a683",
-     "url": "https://www.bbc.com/arabic/articles/cqvg20mj1x2ro?at_medium=RSS&at_campaign=rss",
+     "id": "ev_82fdb02dfd24e8ae",
+     "url": "https://www.bbc.com/arabic/articles/cwlym0pgn290o?at_medium=RSS&at_campaign=rss",
      "source_name": "بي بي سي عربي",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T11:03+00:00",
-     "title": "احتجاجات أنصار حزب الله تتواصل في لبنان وإيران تدعو إلى التعاون بين الدولة والجيش والحزب",
-     "title_en": "Hezbollah Loyalists Continue Protests in Lebanon as Iran Urges State-Army-Hezbollah Cooperation",
+     "observed_at": "2026-12-07T18:46+00:00",
+     "title": "إيران تعلن احتراق أربع ناقلات نفط في هرمز وتجدّد شروطها لإعادة فتح المضيق",
+     "title_en": "Iran Reports Four Oil Tankers on Fire in Hormuz, Renews Conditions to Reopen Strait",
      "dataset": "osint"
     },
     {
-     "id": "ev_8c8bea209e26ff2d",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-urges-trump-administration-show-courage-end-war",
-     "source_name": "CNN بالعربية",
+     "id": "ev_850f196930c0f39b",
+     "url": "https://www.bbc.com/persian/articles/c6eq4wwreyqyo?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي فارسي",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:02+00:00",
-     "title": "إيران لترامب: إنهاء الحرب يتطلب \"شجاعة سياسية\".. ونتمسك بشروطنا للسلام",
+     "observed_at": "2026-12-07T17:22+00:00",
+     "title": "الحكم بالسجن على رجل إيراني-ألماني في هامبورغ بتهمة التحرش بالأطفال عبر الإنترنت والضلوع في وفاة مراهق",
+     "title_en": "Iranian-German Man Sentenced to Prison in Hamburg for Online Child Harassment and Involvement in Teen's Death",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_91e942c3ad4d2f8d",
+     "url": "https://www.skynewsarabia.com/world/1909633-%D9%81%D8%A7%D9%86%D8%B3-%D9%8A%D8%B9%D9%84%D9%82-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D9%82%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+     "source_name": "سكاي نيوز عربية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T19:43+00:00",
+     "title": "فانس يعلق على سقوط مقاتلة \"إف-16\" قرب مضيق هرمز",
      "title_en": "",
      "dataset": "osint"
     },
     {
-     "id": "ev_f35a2929c0cce3bd",
-     "url": "https://www.iranintl.com/ar/liveblog/iran-conflict-december06",
-     "source_name": "Iran International",
-     "source_grade": "صحيح",
-     "observed_at": "2026-12-06T20:10+00:00",
-     "title": "تغطية مباشرة - سنتكوم: المقاتلة الأميركية F-16 سقطت بنيران مقاتلة أمريكية أخرى",
-     "title_en": "",
+     "id": "ev_bd8a58401a0c8d4a",
+     "url": "https://www.iranintl.com/202612078556",
+     "source_name": "إيران إنترناشونال",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T19:33+00:00",
+     "title": "تراكتور يخسر بنتيجة 3-0 أيضاً بقرار انضباطي في قضية ملوان بدوري تحت 21 عاماً",
+     "title_en": "Tractor Handed Another 3-0 Forfeit Loss by Disciplinary Ruling in Malavan U-21 League Case",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_ccb7f8d2d4e4a77d",
+     "url": "https://www.bbc.com/persian/articles/cm04wxvwn19ro?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي فارسي",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T14:58+00:00",
+     "title": "فيوري وجوشوا، نهاية سنوات من الانتظار؛ ما تحتاج لمعرفته عن نزال العملاقين البريطانيين",
+     "title_en": "Fury and Joshua, the End of Years of Waiting: What You Need to Know About the Clash of British Giants",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_f1feba9793b52e87",
+     "url": "https://www.iranintl.com/202612079110",
+     "source_name": "إيران إنترناشونال",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T18:28+00:00",
+     "title": "الوصل 4-2 الاتحاد؛ تألق مستمر لمهدي طارمي بهدف وتمريرة حاسمة",
+     "title_en": "Al Wasl 4-2 Al Ittihad: Mehdi Taremi Continues to Shine with Goal and Assist",
      "dataset": "osint"
     }
    ],
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-08-29T23:02+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_bf1265daa6cefcac",
@@ -1051,7 +931,7 @@
    "title": "Watch term active: #هرمز",
    "title_en": "Watch term active: #Hormuz",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
+   "observed_at": "2026-12-07T20:06+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -1066,16 +946,6 @@
     "ملاحة"
    ],
    "evidence": [
-    {
-     "id": "ev_36ed1bb4b431ebb4",
-     "url": "https://www.alkhaleej.ae/2026-12-05/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AD%D9%82%D9%82-%D9%81%D9%8A-%D8%AA%D8%AD%D8%B7%D9%85-%D8%A7%D9%84%D8%A5%D9%81-16-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D9%85%D9%84-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%D8%A9",
-     "source_name": "صحيفة الخليج",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-05T21:45+00:00",
-     "title": "«توتر هرمز» يسقط مقاتلة أمريكية",
-     "title_en": "",
-     "dataset": "osint"
-    },
     {
      "id": "ev_3aeb00573c424132",
      "url": "https://www.aljazeera.net/news/2026/12/7/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d8%b1%d9%83%d9%8a-%d9%8a%d9%82%d8%b1-%d8%a8%d8%a5%d8%b3%d9%82%d8%a7%d8%b7-%d9%85%d9%82%d8%a7%d8%aa%d9%84%d8%aa%d9%87-%d8%a5%d9%81?traffic_source=rss",
@@ -1097,6 +967,26 @@
      "dataset": "osint"
     },
     {
+     "id": "ev_82fdb02dfd24e8ae",
+     "url": "https://www.bbc.com/arabic/articles/cwlym0pgn290o?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي عربي",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T18:46+00:00",
+     "title": "إيران تعلن احتراق أربع ناقلات نفط في هرمز وتجدّد شروطها لإعادة فتح المضيق",
+     "title_en": "Iran Reports Four Oil Tankers on Fire in Hormuz, Renews Conditions to Reopen Strait",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_91e942c3ad4d2f8d",
+     "url": "https://www.skynewsarabia.com/world/1909633-%D9%81%D8%A7%D9%86%D8%B3-%D9%8A%D8%B9%D9%84%D9%82-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D9%82%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+     "source_name": "سكاي نيوز عربية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T19:43+00:00",
+     "title": "فانس يعلق على سقوط مقاتلة \"إف-16\" قرب مضيق هرمز",
+     "title_en": "",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_9325d6f81339d731",
      "url": "https://www.ajnet.me/news/2026/12/5/%D9%82%D8%B7%D8%B1-28",
      "source_name": "الجزيرة نت",
@@ -1113,7 +1003,7 @@
      "source_grade": "حسن",
      "observed_at": "2026-12-06T22:58+00:00",
      "title": "مسيّرة حوثية تصيب برج الفيصلية في الرياض والجيش الأمريكي يرجح إسقاط مقاتلة إف-16 بالخطأ قرب هرمز",
-     "title_en": "",
+     "title_en": "Houthi Drone Hits Riyadh Tower; US Military Probes Possible F-16 Friendly Fire in Hormuz",
      "dataset": "osint"
     },
     {
@@ -1123,16 +1013,6 @@
      "source_grade": "حسن",
      "observed_at": "2026-12-04T23:17+00:00",
      "title": "سقوط \"إف 16\" أميركية قرب مضيق هرمز",
-     "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_eec8a47c5e799cdf",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/fighter-jet-strait-of-hormuz-downed-friendly-fire",
-     "source_name": "CNN بالعربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T05:40+00:00",
-     "title": "الجيش الأمريكي يكشف سبب إسقاط مقاتلة \"إف-16\" بمضيق هرمز",
      "title_en": "",
      "dataset": "osint"
     },
@@ -1150,7 +1030,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-11-30T11:09+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   },
   {
    "id": "sig_f28d27c3c609459d",
@@ -1158,9 +1038,9 @@
    "title": "Watch term active: مضيق هرمز",
    "title_en": "Watch term active: Strait of Hormuz",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-07T12:43+00:00",
+   "observed_at": "2026-12-07T20:06+00:00",
    "observed_facts": [
-    "6 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 92."
+    "7 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
    "assessment": "The configured public watch term met the minimum graded-hit and heat thresholds.",
    "inference": "Term matching indicates attention, not intent, coordination, or threat.",
@@ -1184,11 +1064,31 @@
      "dataset": "osint"
     },
     {
+     "id": "ev_82fdb02dfd24e8ae",
+     "url": "https://www.bbc.com/arabic/articles/cwlym0pgn290o?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي عربي",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T18:46+00:00",
+     "title": "إيران تعلن احتراق أربع ناقلات نفط في هرمز وتجدّد شروطها لإعادة فتح المضيق",
+     "title_en": "Iran Reports Four Oil Tankers on Fire in Hormuz, Renews Conditions to Reopen Strait",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_91e942c3ad4d2f8d",
+     "url": "https://www.skynewsarabia.com/world/1909633-%D9%81%D8%A7%D9%86%D8%B3-%D9%8A%D8%B9%D9%84%D9%82-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D9%82%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+     "source_name": "سكاي نيوز عربية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-07T19:43+00:00",
+     "title": "فانس يعلق على سقوط مقاتلة \"إف-16\" قرب مضيق هرمز",
+     "title_en": "",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_a757ae1c15d47590",
      "url": "https://www.bbc.co.uk/persian/live/cq5y16vl6g7xt?at_medium=RSS&at_campaign=rss",
      "source_name": "بي بي سي فارسي",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:43+00:00",
+     "observed_at": "2026-12-07T20:06+00:00",
      "title": "سنتكوم تؤكد سقوط مقاتلة إف-16 أمريكية في مضيق هرمز جراء «نيران صديقة»",
      "title_en": "CENTCOM Confirms US F-16 Downed in Strait of Hormuz by Friendly Fire",
      "dataset": "osint"
@@ -1198,7 +1098,7 @@
      "url": "https://www.bbc.co.uk/persian/live/cw772exp0n42t?at_medium=RSS&at_campaign=rss",
      "source_name": "بي بي سي فارسي",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T12:43+00:00",
+     "observed_at": "2026-12-07T20:06+00:00",
      "title": "\"عجز\" في الغاز بإيران يبلغ 130 مليون متر مكعب؛ و\"خسائر بالمليارات\" لقطر جراء إغلاق مضيق هرمز",
      "title_en": "Iran Faces 130 mcm Gas Deficit; Qatar Suffers Billions in Losses Over Hormuz Closure",
      "dataset": "osint"
@@ -1210,16 +1110,6 @@
      "source_grade": "حسن",
      "observed_at": "2026-12-04T23:17+00:00",
      "title": "سقوط \"إف 16\" أميركية قرب مضيق هرمز",
-     "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_eec8a47c5e799cdf",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/fighter-jet-strait-of-hormuz-downed-friendly-fire",
-     "source_name": "CNN بالعربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T05:40+00:00",
-     "title": "الجيش الأمريكي يكشف سبب إسقاط مقاتلة \"إف-16\" بمضيق هرمز",
      "title_en": "",
      "dataset": "osint"
     },
@@ -1237,7 +1127,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-04T18:17+00:00",
-   "updated_at": "2026-12-07T12:43+00:00"
+   "updated_at": "2026-12-07T20:06+00:00"
   }
  ]
 }
