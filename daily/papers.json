@@ -1,108 +1,104 @@
 {
- "updated": "2026-12-06T23:59+00:00",
+ "updated": "2026-12-07T12:43+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.04936",
-   "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-   "abstract": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce",
+   "id": "2612.06851",
+   "title": "Asynchronous Agentic Poisoning",
+   "abstract": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider",
    "authors": [
-    "Xiaohe Bo",
-    "Ruifeng Hu",
-    "Jianxun Lian",
-    "Haotian Li"
+    "Guangnian Wan",
+    "Shizun Wang",
+    "Qi Li",
+    "Xinchao Wang"
    ],
-   "link": "https://huggingface.co/papers/2612.04936",
+   "link": "https://huggingface.co/papers/2612.06851",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-04T00:00",
+   "title_ar": "التسميم الوكيل غير المتزامن",
+   "summary_ar": "تُدرَس وكلاء النماذج اللغوية الكبيرة بصفتها أنظمة قادرة على التطور الذاتي أثناء النشر، وتُعد آلية تطور الذاكرة -حيث تحتفظ بسجلات متطورة من مهام سابقة لضبط الاستدلال المستقبلي- تمثيلاً بارزاً لذلك."
+  },
+  {
+   "id": "2612.04585",
+   "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+   "abstract": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretraining already gives these models broad visual knowledge, and that all we need is a better method to bring it out. In this research, we find that a good probing method can be as simple as modulating layer feature outputs while keeping all pretrained weights frozen. With guidance from even a single visual demonstration pair at test time, pretrained generators can be steered toward the desired outpu",
+   "authors": [
+    "Tiange Xiang",
+    "Kristine Lu",
+    "Ehsan Adeli",
+    "Li Fei-Fei"
+   ],
+   "link": "https://huggingface.co/papers/2612.04585",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-02T00:00",
+   "title_ar": "سبر مولدات الصور المدربة مسبقاً لمهام الرؤية الشاملة",
+   "summary_ar": "تُدرَّب مولدات الصور الحديثة على اتباع التعليمات النصية، غير أن النص وحده يواجه صعوبة في مهام الرؤية التي تتطلب تخطيطات دقيقة للبكسلات وتنسيقات محددة للمخرجات. ونفترض أن هذا التدريب المسبق واسع النطاق يمنح النماذج بالفعل معرفة بصرية واسعة، وأن كل ما نحتاجه هو طريقة أفضل للاستفادة منها."
+  },
+  {
+   "id": "2612.05419",
+   "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+   "abstract": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising remedy, but existing simulation-grounded pipelines are rigid: they are tailored to specific scenarios, often require privileged inputs such as forces or material parameters, and can only depict phenomena that the simulator itself models. We present InterPlay, a training-free framework that bridges the gap between physical accuracy and generative flexibility by letting an agent balance the dynamics bet",
+   "authors": [
+    "León Begiristain",
+    "Adam Kortylewski"
+   ],
+   "link": "https://huggingface.co/papers/2612.05419",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-03T00:00",
-   "title_ar": "كوبانيون: نحو وكيل بحثي مستقل وجدير بالثقة",
-   "summary_ar": "يجذب البحث المستقل اهتمامًا متزايدًا مع تقدم واعد نحو تسريع الاكتشاف العلمي وأبحاث الذكاء الاصطناعي وتطويره. ومع ذلك، يمكن للأنظمة الحالية أن تركد في الاستكشاف المحلي وتنتج نتائج مضللة أو غير مُتحقَّق منها بشكل كافٍ."
+   "title_ar": "إنتربلاي (InterPlay): سد الفجوة بين المحاكاة الفيزيائية وتوليد الفيديو المرن",
+   "summary_ar": "تُنتج نماذج تحويل الصور إلى فيديو مقاطع مقنعة بصرياً، إلا أن التفاعلات الفيزيائية فيها غالباً ما تنتهك مبادئ الفيزياء الأساسية. ورغم أن إسناد التوليد إلى محاكي فيزياء يعد حلاً واعداً، إلا أن مسارات العمل الحالية المعتمدة على المحاكاة تتسم بالجمود وتقتصر على سيناريوهات محددة."
   },
   {
-   "id": "2610.10703",
-   "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-   "abstract": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We introduce OcuBench, a multi-source benchmark comprising 10,280 controllable synthetic pairs, 732 real-i",
+   "id": "2612.00541",
+   "title": "A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement",
+   "abstract": "Let B denote the simply connected minimal symplectic closed 4-manifold homeomorphic to CP^2#2mathbb{CP}^2 constructed in arXiv:2608.21997. We show that B contains a square-zero genus-two symplectic surface Σ with trivial normal bundle and simply connected complement.",
    "authors": [
-    "Tao Liu",
-    "Youwei Pang",
-    "Kailai Zhou",
-    "Jiaming Zuo"
+    "Scott Baldridge",
+    "Paul Kirk"
    ],
-   "link": "https://huggingface.co/papers/2610.10703",
+   "link": "https://huggingface.co/papers/2612.00541",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-21T00:00",
-   "title_ar": "الرؤية عبر الوهج: معيار متعدد المصادر ومتوسط تدفق البكسل المتكيف بصريًا لإزالة انعكاسات النظارات",
-   "summary_ar": "تُعد إزالة انعكاسات النظارات مهمة في تصوير الهواتف الذكية ومؤتمرات الفيديو وتطبيقات بصرية أخرى تركز على الوجه. وتكمن صعوبة المهمة في تفاوت الانعكاسات بين تلوث ضوئي طفيف وانسداد بصري شديد، مما يتطلب تصحيحًا انتقائيًا وإعادة بناء مقبولة."
+   "published": "2026-11-30T00:00",
+   "title_ar": "سطح تماسي ذو جنس 2 في متبدل غريب CP^2#2mathbb{CP}^2 مع متممة مترابطة ببساطة",
+   "summary_ar": "لتكن B المتشعب الرباعي المغلق التماسي الأصغري والمترابط ببساطة المتماثل طوبولوجياً مع CP^2#2mathbb{CP}^2 المنشأ في arXiv:2608.21997. نبيّن أن B يحتوي على سطح تماسي Σ ذي جنس 2 وصفر تربيع، مع حزمة ناظمية تافهة ومتممة مترابطة ببساطة."
   },
   {
-   "id": "2612.02599",
-   "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-   "abstract": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a toolkit of predefined tools and a parametric scene representation, in which each object is described",
+   "id": "2612.06456",
+   "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+   "abstract": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution can improve the factual consistency of large language models (LLMs). We propose Evidential Graph Reasoning, a Dempster-Shafer reasoner over knowledge-",
    "authors": [
-    "Nicolás Ugrinovic",
-    "Xiaoxuan Ma",
-    "Takaaki Shiratori",
-    "Kris Kitani"
+    "Afshin Sadeghi",
+    "Sebastian Schmidt",
+    "Sujan Sai Gannamaneni",
+    "Michael Mock"
    ],
-   "link": "https://huggingface.co/papers/2612.02599",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-01T00:00",
-   "title_ar": "ARC3D: إعادة بناء وكيلية لبيئات ثلاثية الأبعاد كاملة وقابلة للتفكيك",
-   "summary_ar": "تتطلب إعادة بناء مشهد قيادة خارجي تجميع المباني والمركبات وعناصر الشارع المرصودة جزئيًا في عالم متماسك ثلاثي الأبعاد. ونقترح ARC3D، حيث يقوم وكيل نموذج لغوي كبير بإعادة بناء هذه المشاهد من فيديو متعدد الزوايا وLiDAR كنماذج مشهد كاملة تمتد هندستها."
-  },
-  {
-   "id": "2612.06280",
-   "title": "IPE: Inverse Physics Engine for Video",
-   "abstract": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure ",
-   "authors": [
-    "Nuo Chen",
-    "Bangya Liu",
-    "Jian Zhang",
-    "Guandao Yang"
-   ],
-   "link": "https://huggingface.co/papers/2612.06280",
+   "link": "https://huggingface.co/papers/2612.06456",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-03T00:00",
-   "title_ar": "IPE: محرك فيزياء عكسي للفيديو",
-   "summary_ar": "نقدم IPE (محرك الفيزياء العكسي)، وهو شبكة تغذية أمامية تسترجع خرائط كثيفة ومحاذية للبكسل للخصائص الفيزيائية الحاكمة للحركة مباشرة من مقاطع فيديو حقيقية دون ملاءمة محاكي لكل مشهد. فبينما تحصر الإشارات البصرية الثابتة السمةَ داخل مجال معقول فقط، فإن تحديدها بدقة يتطلب ذلك."
+   "title_ar": "الاستدلال البياني القائم على الأدلة لواقعية النماذج اللغوية الكبيرة: دمج ثلاثيات مسترجعة بدوال الاعتقاد",
+   "summary_ar": "يقلل التوليد المعزز بالاسترجاع من الهلوسة في التحقق من الادعاءات بتوفير سياق خارجي، لكن دمج الأدلة المسترجعة ضمن توليد النموذج يحجب أثر كل حقيقة على الحكم النهائي. كما يؤدي ذلك إلى إصدار حكم حتى في حال ضعف الأدلة."
   },
   {
-   "id": "2612.06207",
-   "title": "Diffusion-Based View Synthesis Revisited",
-   "abstract": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control",
+   "id": "2612.07985",
+   "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+   "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision",
    "authors": [
-    "Jian Zhang",
-    "Bangya Liu",
-    "Nuo Chen",
-    "Hao Wang"
+    "Dingxi Zhang",
+    "Alexey Gavryushin",
+    "Bernt Schiele",
+    "Marc Pollefeys"
    ],
-   "link": "https://huggingface.co/papers/2612.06207",
+   "link": "https://huggingface.co/papers/2612.07985",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-03T00:00",
-   "title_ar": "إعادة النظر في توليف المشاهد القائم على الانتشار",
-   "summary_ar": "توفر نماذج انتشار الفيديو المدربة مسبقًا افتراضات أولية قوية لتوليف المشاهد الجديدة (NVS)، إلا أن التعديلات الحالية تعتمد إما على هندسة ثلاثية الأبعاد صريحة أو تطبق تكييفًا تداخليًا يغير التمثيلات الأصلية للعمود الفقري. وفي هذا العمل، نعيد النظر في كيفية تكييف نماذج انتشار الفيديو لـ NVS."
-  },
-  {
-   "id": "2612.04874",
-   "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-   "abstract": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of",
-   "authors": [
-    "Zaid Khan",
-    "Joykirat Singh",
-    "Runchu Tian",
-    "Justin Chih-Yao Chen"
-   ],
-   "link": "https://huggingface.co/papers/2612.04874",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-03T00:00",
-   "title_ar": "TMin: التدريب اللاحق الفعال لوكلاء الطرفية يتيح دراسة التحايل على المكافأة بحوسبة أكاديمية",
-   "summary_ar": "يُدرَّب وكلاء الطرفية لاحقًا عادةً بالتعلم التعزيزي (RL)، باستخدام اختبارات آلية لمكافأة إتمام المهمة. ومع ذلك، يمكن للوكلاء تعلم اجتياز أدوات التحقق هذه دون إكمال المهمة المقصودة، وهو نمط فشل يُعرف بالتحايل على المكافأة ويمكن أن يسبب مشكلات خطيرة في البرمجيات الحقيقية."
+   "published": "2026-12-04T00:00",
+   "title_ar": "ستيريو فيت (StereoViT): محول الرؤية المجسمة للتلاعب الروبوتي القوي",
+   "summary_ar": "توفر الكاميرات المجسمة للروبوتات هندسة مترية عبر مستشعرات سلبية ورخيصة، وأثبتت المدخلات المجسمة قدرتها على تحسين سياسات التلاعب مقارنة بصور RGB أحادية العين. ومع ذلك، تفتقر الرؤية المجسمة إلى عمود فقري ميزاتي معتمد على نطاق واسع لتعلم الروبوت بخلاف الرؤية أحادية العين، إذ تعتمد النماذج المجسمة الرائدة على أحجام التكلفة."
   }
  ],
  "n": 6
