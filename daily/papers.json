@@ -1,104 +1,105 @@
 {
- "updated": "2026-12-08T06:54+00:00",
+ "updated": "2026-12-08T19:20+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.11222",
-   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-   "abstract": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurement",
+   "id": "2612.10113",
+   "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
+   "abstract": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicians often read several of these images together. However, existing generative models handle one modality or dimensionality at a time, and none generates a volume together with its en-face image. We present SynOphsis, a unified ophthalmic generative model built on a joint token space for 2D images and 3D volumes. Shape-specific patch embedders place the latents of one frozen autoencoder on a common token grid, so a single stochastic-interpolant transformer denoises a volume and ",
    "authors": [
-    "Hyunwook Choi",
-    "Jungho Lee",
-    "Hyunsung Kim",
-    "Dahyun Chung"
+    "Yuekai Xu",
+    "Zixuan Liu",
+    "Aaron Honjaya",
+    "Yue Wu"
    ],
-   "link": "https://huggingface.co/papers/2612.11222",
+   "link": "https://huggingface.co/papers/2612.10113",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-06T00:00",
+   "title_ar": "سينوفسيس (SynOphsis): توليد موحد للصور والأحجام العينية عبر مختلف الأنماط والأبعاد",
+   "summary_ar": "يسجل الفحص العيني عدة أنماط ثنائية الأبعاد، وحجم تصوير مقطعي بصري (OCT) مع الصورة السطحية المواجهة المرتبطة به، وغالبًا ما يقرأ الأطباء عدة صور من هذه معًا. ومع ذلك، تتعامل النماذج التوليدية الحالية مع نمط أو بُعد واحد فقط في كل مرة، ولا يولد أي منها حجمًا ثلاثي الأبعاد بالتزامن مع صورته السطحية."
+  },
+  {
+   "id": "2612.10511",
+   "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+   "abstract": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulti",
+   "authors": [
+    "Han Wu",
+    "Lu Zhang",
+    "Jihao Gu",
+    "Xiaoxu He"
+   ],
+   "link": "https://huggingface.co/papers/2612.10511",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-07T00:00",
-   "title_ar": "نموذج سول للقيادة: تحويل شوارع العالم الحقيقي إلى عوالم قيادة قابلة للبرمجة",
-   "summary_ar": "اقتصر ترسيخ نماذج العالم للمدن الحقيقية حتى الآن على المظهر فقط، وذلك عبر تكييف توليد الفيديو بناءً على صور التجول الافتراضي. ولكن بما أن تغيرات الإشارات والتدفقات المرورية وردود أفعال السائقين لا تظهر في الصور الثابتة، فإن هذه النماذج تلتقط مظهر المدينة دون حركتها الواقعية."
+   "title_ar": "الاختبار الأخير في المالية: هل تستطيع الوكلاء الرائدة النجاة من مراجعة كبار الخبراء في أعمال مالية بناها الممارسون؟",
+   "summary_ar": "يظل الحفاظ على مجال للتقييم مع البقاء متصلًا بالعمل الاقتصادي الواقعي تحديًا رئيسيًا مع تقدم وكلاء الذكاء الاصطناعي الرائدة في الإجابة عن الأسئلة المالية ومهام دفاتر العمل المنظمة. ونبين أن البناء الأمامي المعتمد على المبادئ الأولى، عبر إعادة إنتاج المهام المؤسسية الأساسية بأمانة، يمثل مسارًا لذلك."
   },
   {
-   "id": "2612.11034",
-   "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
-   "abstract": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in isolation distorts appearance. To resolve this, we present VibeShaping, a new framework that achieves both visual fidelity and physical plausibility through in-scene geometric shaping. Our pipeline comprises four synergistic modules: a causal scene anchoring module to determine structural dependencies, a coarse-to-fine shape refinement module for collision-free spatial shaping,",
+   "id": "2612.11484",
+   "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+   "abstract": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax S",
    "authors": [
-    "Tianyi Zhang",
-    "Jinxi Li",
-    "Jianing Chen",
-    "Yafei Yang"
+    "MiniMax",
+    "Alan Shen",
+    "An Chen",
+    "Aonian Li"
    ],
-   "link": "https://huggingface.co/papers/2612.11034",
+   "link": "https://huggingface.co/papers/2612.11484",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-07T00:00",
-   "title_ar": "VibeShaping: إعادة بناء المشاهد ثلاثية الأبعاد بصريًا وفيزيائيًا من صورة واحدة",
-   "summary_ar": "تواجه إعادة بناء المشاهد التركيبية ثلاثية الأبعاد من صورة أحادية معضلة أساسية؛ إذ يؤدي تقديم المحاذاة البصرية إلى تداخلات فيزيائية شديدة وعدم استقرار، بينما يؤدي فرض القيود الفيزيائية وحدها إلى تشويه المظهر. ولحل ذلك، نقدم VibeShaping كإطار عمل جديد يعالج هذه المشكلة."
+   "title_ar": "ميني ماكس-إم 4 (MiniMax-M4): توسيع نطاق ذكاء النماذج في ظل قيود الحوسبة",
+   "summary_ar": "نقدم \"MiniMax-M4\"، وهو نموذج مفتوح الأوزان ومتعدد الأنماط أصليًا يعتمد على بنية خليط الخبراء (MoE)، بإجمالي 2.74 تريليون معلمة، و66 مليار معلمة نشطة لكل رمز، ونافذة سياق تبلغ مليون رمز. ولمواصلة توسيع ذكاء النموذج، قمنا بزيادة كفاءة الحوسبة إلى أقصى حد عبر التصميم المشترك والعميق بين النموذج والنظام."
   },
   {
-   "id": "2612.10531",
-   "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
-   "abstract": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop, against 0.23,s in the real videos. Five open-source models show three further failures: Inertia, ignoring opposite prompts; Confabulation, inventing hands or objects; and Entanglement, coupling camera and object motion. We attribute all four to one missing decision: no component explicitly decides which object moves and w",
+   "id": "2612.10013",
+   "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
+   "abstract": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations. However, existing training datasets contain limited failure examples, often labeled only by their final outcomes rather than when execution goes wrong. Moreover, reward models can overlook subtle but task-critical object-state differences in complex scenes, confusing successful subtask completion with incomplete or failed execution. To address these limitations, we introduce RoboProgress, a vision-language robot reward model with coarse-to-fine visual grounding. It firs",
    "authors": [
-    "Ruoliu Yang",
-    "Baiang Li",
-    "Xin Lin",
-    "Wei Xiong"
+    "Paul Pacaud",
+    "Moritz Bohle",
+    "Juliette Marrie",
+    "Javier Alejandro Lopetegui Gonzalez"
    ],
-   "link": "https://huggingface.co/papers/2612.10531",
+   "link": "https://huggingface.co/papers/2612.10013",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-06T00:00",
+   "title_ar": "روبوبروغرس (RoboProgress): التنبؤ بالمكافآت الكثيفة باستخدام الاستدلال المكاني والزماني",
+   "summary_ar": "تقدم نماذج المكافآت الروبوتية تغذية راجعة دقيقة لتعلم السياسات من خلال تقدير تقدم المهمة عبر الملاحظات البصرية. ومع ذلك، تحتوي مجموعات بيانات التدريب الحالية على أمثلة فشل محدودة، وغالبًا ما تُصنف فقط بنتائجها النهائية بدلاً من وقت حدوث الخلل في التنفيذ."
+  },
+  {
+   "id": "2612.10781",
+   "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
+   "abstract": "Task success is the standard filter for keeping robot demonstrations. Yet successful demonstrations can still make strong visuomotor policies freeze in place or fail under new camera views. Our key insight is that task success verifies only open-loop action completion and leaves closed-loop visual observations unchecked. In this paper, we move beyond outcome-only filtering to formalize closed-loop reliability, revealing why outcome-valid demonstrations still break visuomotor policies and establishing principled criteria to prevent these failures. In time, a pause reaching one action-chunk exec",
+   "authors": [
+    "Hanyun Cui",
+    "Lingwei Cao",
+    "Kangye Ji",
+    "Yuan Meng"
+   ],
+   "link": "https://huggingface.co/papers/2612.10781",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-07T00:00",
-   "title_ar": "تحديد الحركة قبل البكسلات: تخطيط حركة الأجسام لتوليد الفيديو من الصور",
-   "summary_ar": "يتنبأ توليد الفيديو من الصور بكيفية تطور المشهد انطلاقًا من صورة ومطالبة نصية، إلا أن النماذج الحالية غالبًا ما تولد حركة غير صحيحة رغم واقعية الإطارات. فعلى سبيل المثال، تستغرق الأجسام المولدة بنموذج Wan2.2-I2V-A14B في اختبار PisaBench وسيطًا قدره 1.60 ثانية لتقطع نصف مسافة السقوط الحقيقي مقارنة بـ 0.23 ثانية في الواقع."
+   "title_ar": "وهم النجاح: لماذا تكسر العروض التوضيحية الصالحة السياسات البصرية الحركية",
+   "summary_ar": "يُعد نجاح المهمة هو المعيار الشائع للاحتفاظ بالعروض التوضيحية للروبوت، إلا أن العروض الناجحة قد تظل تتسبب في تجمد السياسات البصرية الحركية القوية في مكانها أو فشلها تحت زوايا كاميرا جديدة. وتتمثل رؤيتنا الأساسية في أن نجاح المهمة يتحقق فقط من إكمال الإجراء في حلقة مفتوحة، ويتجاهل المتطلبات البصرية للحلقة المغلقة."
   },
   {
-   "id": "2612.09018",
-   "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning",
-   "abstract": "As vision-language models (VLMs) become increasingly capable of using tools, VLM-based agents can solve spatial reasoning problems by invoking 3D reconstruction systems, perception models, and other tools. Most existing agents, however, interleave planning and execution within one long chain of tool calls, leaving intermediate results undeclared and unchecked and allowing early errors to propagate to the answer. We introduce SpaDAG, a structured planner-executor agent for spatial reasoning that first translates each question into a checkable task graph and then executes it node by node. In the",
+   "id": "2612.08354",
+   "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
+   "abstract": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality. The debate has focused on how similar two representations are, leaving open which content the similarity comes from. This study formalizes that question with the channel theory of Barwise and Seligman. Models are defined as components connected by infomorphisms to a common core that represents the world. In this framework, the content that two models can share is shown to be bounded by the content visible in both observation",
    "authors": [
-    "Yuxin Wang",
-    "Zhenxing Mi",
-    "Tianyuan Qu",
-    "Dan Xu"
+    "Fatih Kutlu"
    ],
-   "link": "https://huggingface.co/papers/2612.09018",
+   "link": "https://huggingface.co/papers/2612.08354",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-05T00:00",
-   "title_ar": "SpaDAG: التخطيط والتعلم باستخدام رسوم بيانية للمهام قابلة للفحص من أجل الاستدلال المكاني",
-   "summary_ar": "مع تزايد قدرة نماذج الرؤية واللغة على استخدام الأدوات، بات بإمكان الوكلاء المعتمدين عليها حل مشكلات الاستدلال المكاني عبر استدعاء أنظمة إعادة البناء ثلاثية الأبعاد ونماذج الإدراك. ومع ذلك، فإن معظم الوكلاء الحاليين يدمجون بين التخطيط والتنفيذ داخل سلسلة واحدة طويلة من استدعاءات الأدوات."
-  },
-  {
-   "id": "2611.28836",
-   "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration",
-   "abstract": "Off-the-shelf unified image models such as 33B MiniMax-H3-Image, FLUX.1-Kontext, and Qwen-Image-Edit-2511 synthesize crisp textures yet collapse to 11.33-16.74 dB PSNR across 429 degraded public restoration scenes due to spatial drift, chromatic hallucination, and semantic fabrication. We present Omni-H3-Image (Omni-H3), an approximate three-stage constrained posterior projection framework over unmodified MiniMax-H3-Image and Qwen3-VL-32B using only a 0.92M-parameter auxiliary weather pre-conditioner (<0.003% of backbone weights). Omni-H3 unifies blind physics-VLM sensing with exact-32 px latt",
-   "authors": [
-    "Zihao He",
-    "Songhua Liu"
-   ],
-   "link": "https://huggingface.co/papers/2611.28836",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-21T00:00",
-   "title_ar": "Omni-H3-Image: قيود النماذج التأسيسية المسبقة تفتح عصرًا جديدًا لترميم الصور الشامل دون شروط مسبقة",
-   "summary_ar": "تُنتج النماذج الموحدة الجاهزة أنسجة واضحة، لكنها تتراجع بشدة إلى مدى يتراوح بين 11.33 و16.74 ديسيبل في مقياس PSNR عبر 429 مشهد ترميم عام متدهور، وذلك بسبب الانحراف المكاني والهلوسة اللونية والتلفيق الدلالي. ولمعالجة هذه المشكلات، نقدم نموذج Omni-H3-Image."
-  },
-  {
-   "id": "2612.10365",
-   "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
-   "abstract": "Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival cinema suffers chunk-boundary color flashes and speech enhancers that erase musical accompaniment. Naive unification breaks because text classifier-free guidance drifts chromatically, long bidirectional attention exhausts accelerator memory, and unconstrained acoustic denoising treats violin or singing as structured noise. We present Omni-H3-AV, built on Open-H3 with decoupled visual and acoustic trajectories: a daylig",
-   "authors": [
-    "Zihao He",
-    "Songhua Liu"
-   ],
-   "link": "https://huggingface.co/papers/2612.10365",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-07T00:00",
-   "title_ar": "Omni-H3-AV: توسيع نطاق الترميم الشامل للصوت والفيديو إلى آفاق غير محدودة",
-   "summary_ar": "يواجه الترميم الموحد للصوت والفيديو أنماط فشل متضاربة؛ إذ تعاني التسجيلات الحديثة متعددة التدهور من تشوش الخطوط واللون الأبيض المائل للدفء الزائد، بينما يعاني الأرشيف السينمائي القديم من ومضات لونية عند حدود المقاطع ومحسنات كلام تمحو المرافقة الموسيقية. ويؤدي التوحيد الساذج إلى تعطل هذه المعالجات."
+   "published": "2026-12-04T00:00",
+   "title_ar": "ما الذي تشترك فيه التمثيلات المتقاربة؟ تفكيك محتوى المحاذاة عبر الأنماط بنظرية القنوات",
+   "summary_ar": "تنص فرضية التمثيل الأفلاطوني على أن تمثيلات النماذج المدربة على أنماط مختلفة تتقارب مع زيادة الحجم نحو نموذج مشترك للواقع. وقد ركز النقاش على مدى تشابه تمثيلين، تاركًا الباب مفتوحًا حول ماهية المحتوى الذي ينبع منه هذا التشابه."
   }
  ],
  "n": 6
