@@ -1,105 +1,107 @@
 {
- "updated": "2026-12-08T19:20+00:00",
+ "updated": "2026-12-09T16:02+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.10113",
-   "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
-   "abstract": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicians often read several of these images together. However, existing generative models handle one modality or dimensionality at a time, and none generates a volume together with its en-face image. We present SynOphsis, a unified ophthalmic generative model built on a joint token space for 2D images and 3D volumes. Shape-specific patch embedders place the latents of one frozen autoencoder on a common token grid, so a single stochastic-interpolant transformer denoises a volume and ",
+   "id": "2612.11879",
+   "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+   "abstract": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of different pre-training settings, we find that task vector transfer can equip pre-training checkpoints wi",
    "authors": [
-    "Yuekai Xu",
-    "Zixuan Liu",
-    "Aaron Honjaya",
-    "Yue Wu"
+    "Haoran Que",
+    "Kai-Xuan Ding",
+    "Cheng Li",
+    "Xiaoqiang Xia"
    ],
-   "link": "https://huggingface.co/papers/2612.10113",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-06T00:00",
-   "title_ar": "سينوفسيس (SynOphsis): توليد موحد للصور والأحجام العينية عبر مختلف الأنماط والأبعاد",
-   "summary_ar": "يسجل الفحص العيني عدة أنماط ثنائية الأبعاد، وحجم تصوير مقطعي بصري (OCT) مع الصورة السطحية المواجهة المرتبطة به، وغالبًا ما يقرأ الأطباء عدة صور من هذه معًا. ومع ذلك، تتعامل النماذج التوليدية الحالية مع نمط أو بُعد واحد فقط في كل مرة، ولا يولد أي منها حجمًا ثلاثي الأبعاد بالتزامن مع صورته السطحية."
-  },
-  {
-   "id": "2612.10511",
-   "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
-   "abstract": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulti",
-   "authors": [
-    "Han Wu",
-    "Lu Zhang",
-    "Jihao Gu",
-    "Xiaoxu He"
-   ],
-   "link": "https://huggingface.co/papers/2612.10511",
+   "link": "https://huggingface.co/papers/2612.11879",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-07T00:00",
-   "title_ar": "الاختبار الأخير في المالية: هل تستطيع الوكلاء الرائدة النجاة من مراجعة كبار الخبراء في أعمال مالية بناها الممارسون؟",
-   "summary_ar": "يظل الحفاظ على مجال للتقييم مع البقاء متصلًا بالعمل الاقتصادي الواقعي تحديًا رئيسيًا مع تقدم وكلاء الذكاء الاصطناعي الرائدة في الإجابة عن الأسئلة المالية ومهام دفاتر العمل المنظمة. ونبين أن البناء الأمامي المعتمد على المبادئ الأولى، عبر إعادة إنتاج المهام المؤسسية الأساسية بأمانة، يمثل مسارًا لذلك."
+   "title_ar": "إعادة استخدام موجه المهمة عبر مسارات ما قبل التدريب: التنبؤ بتقييم ما بعد التدريب وتسريعه",
+   "summary_ar": "قد يتطلب تقييم إمكانات ما بعد التدريب لنقاط الفحص عبر مسار ما قبل التدريب إجراء ضبط دقيق خاضع للإشراف لكل نقطة فحص يليه تقييم لاحق. نطلق على هذا الإجراء اسم \"الضبط الدقيق ثم التقييم\"، ويمكن أن يكون مكلفاً عند أخذ العديد من نقاط الفحص في الاعتبار."
   },
   {
-   "id": "2612.11484",
-   "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-   "abstract": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax S",
+   "id": "2612.11416",
+   "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+   "abstract": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation. We train 2B and 27B models using recursive",
    "authors": [
-    "MiniMax",
-    "Alan Shen",
-    "An Chen",
-    "Aonian Li"
+    "Tiancheng Zhao",
+    "Peng Liu",
+    "Yibo Ma",
+    "Chunxin Fang"
    ],
-   "link": "https://huggingface.co/papers/2612.11484",
+   "link": "https://huggingface.co/papers/2612.11416",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-07T00:00",
-   "title_ar": "ميني ماكس-إم 4 (MiniMax-M4): توسيع نطاق ذكاء النماذج في ظل قيود الحوسبة",
-   "summary_ar": "نقدم \"MiniMax-M4\"، وهو نموذج مفتوح الأوزان ومتعدد الأنماط أصليًا يعتمد على بنية خليط الخبراء (MoE)، بإجمالي 2.74 تريليون معلمة، و66 مليار معلمة نشطة لكل رمز، ونافذة سياق تبلغ مليون رمز. ولمواصلة توسيع ذكاء النموذج، قمنا بزيادة كفاءة الحوسبة إلى أقصى حد عبر التصميم المشترك والعميق بين النموذج والنظام."
+   "title_ar": "VLX-Decide: نموذج \"النظام الأول\" للوكلاء متعددي الوسائط عبر البيئات الرقمية والمادية",
+   "summary_ar": "يجب على الوكلاء متعددي الوسائط العاملين في البيئات الرقمية والمادية الاختيار مراراً وتكراراً بين بدائل تستند إلى الملاحظة الحالية، بدءاً من عناصر الواجهة على الشاشة وحتى مسارات الروبوت الممكنة. نقدم VLX-Decide، وهو نموذج اتخاذ قرار من نوع \"النظام 1\" يربط بين التعليمات والمدخلات متعددة الوسائط."
   },
   {
-   "id": "2612.10013",
-   "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
-   "abstract": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations. However, existing training datasets contain limited failure examples, often labeled only by their final outcomes rather than when execution goes wrong. Moreover, reward models can overlook subtle but task-critical object-state differences in complex scenes, confusing successful subtask completion with incomplete or failed execution. To address these limitations, we introduce RoboProgress, a vision-language robot reward model with coarse-to-fine visual grounding. It firs",
+   "id": "2612.13358",
+   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+   "abstract": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challenges: target video frames depend on future video frames, preventing streaming, and attention cost grows quadratically with video length, slowing down editing. To address these challenges, we propose F^2Edit, a framework toward real-time streaming video editing. Unlike prior methods that typically add ",
    "authors": [
-    "Paul Pacaud",
-    "Moritz Bohle",
-    "Juliette Marrie",
-    "Javier Alejandro Lopetegui Gonzalez"
+    "Zhonghao Dai",
+    "Yunfeng Wu",
+    "Songhua Liu"
    ],
-   "link": "https://huggingface.co/papers/2612.10013",
+   "link": "https://huggingface.co/papers/2612.13358",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-06T00:00",
-   "title_ar": "روبوبروغرس (RoboProgress): التنبؤ بالمكافآت الكثيفة باستخدام الاستدلال المكاني والزماني",
-   "summary_ar": "تقدم نماذج المكافآت الروبوتية تغذية راجعة دقيقة لتعلم السياسات من خلال تقدير تقدم المهمة عبر الملاحظات البصرية. ومع ذلك، تحتوي مجموعات بيانات التدريب الحالية على أمثلة فشل محدودة، وغالبًا ما تُصنف فقط بنتائجها النهائية بدلاً من وقت حدوث الخلل في التنفيذ."
+   "published": "2026-12-08T00:00",
+   "title_ar": "التناثر للبث الحي: نحو تحرير الفيديو في الوقت الفعلي على Minimax-H3",
+   "summary_ar": "تعتمد مولدات الفيديو الحديثة المبنية على محولات الانتشار متعددة الوسائط، مثل H3، على الانتباه متعدد الوسائط للتعامل بمرونة مع التوليد من نص إلى فيديو، ومن صورة إلى فيديو، ومن فيديو إلى فيديو ضمن نموذج واحد. ومع ذلك، يفرض هذا الانتباه ثنائي الاتجاه بالكامل تحديين في تحرير الفيديو."
   },
   {
-   "id": "2612.10781",
-   "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
-   "abstract": "Task success is the standard filter for keeping robot demonstrations. Yet successful demonstrations can still make strong visuomotor policies freeze in place or fail under new camera views. Our key insight is that task success verifies only open-loop action completion and leaves closed-loop visual observations unchecked. In this paper, we move beyond outcome-only filtering to formalize closed-loop reliability, revealing why outcome-valid demonstrations still break visuomotor policies and establishing principled criteria to prevent these failures. In time, a pause reaching one action-chunk exec",
+   "id": "2612.13564",
+   "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+   "abstract": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural language, find where it happened in an archive of image sequences, when, and both. We contribute two datasets annotated from scratch: FCEarth, 1,529 satellite sequences from around the world, and FCPrague, 1,178 new aerial sequences that cover Prague over twenty years. We also introduce ChangeScan, a training-free method that works with any vision-language model (VLM): it scores ever",
    "authors": [
-    "Hanyun Cui",
-    "Lingwei Cao",
-    "Kangye Ji",
-    "Yuan Meng"
+    "Dionysis Christopoulos",
+    "Bill Psomas",
+    "Sotirios Spanos",
+    "Valerio Marsocci"
    ],
-   "link": "https://huggingface.co/papers/2612.10781",
+   "link": "https://huggingface.co/papers/2612.13564",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-08T00:00",
+   "title_ar": "العثور على التغيرات على الأرض: تحديد مواقع التغير بمفردات مفتوحة في رصد الأرض",
+   "summary_ar": "تحتوي أرشيفات رصد الأرض على عقود من الصور، ومع ذلك يظل تحديد مكان وزمان حدوث تغير موصوف مشكلة مفتوحة. نقوم بصياغة مسألة تحديد مواقع التغير بمفردات مفتوحة: العثور على مكان حدوث التغير وزمانه أو كليهما في أرشيف لتتابعات الصور بناءً على استعلام باللغة الطبيعية."
+  },
+  {
+   "id": "2612.11873",
+   "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+   "abstract": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evid",
+   "authors": [
+    "Adrian Mircea Nenu",
+    "Satya Prakash Dash",
+    "Victor M. Yeom-Song",
+    "Yingxiao Huo"
+   ],
+   "link": "https://huggingface.co/papers/2612.11873",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-07T00:00",
-   "title_ar": "وهم النجاح: لماذا تكسر العروض التوضيحية الصالحة السياسات البصرية الحركية",
-   "summary_ar": "يُعد نجاح المهمة هو المعيار الشائع للاحتفاظ بالعروض التوضيحية للروبوت، إلا أن العروض الناجحة قد تظل تتسبب في تجمد السياسات البصرية الحركية القوية في مكانها أو فشلها تحت زوايا كاميرا جديدة. وتتمثل رؤيتنا الأساسية في أن نجاح المهمة يتحقق فقط من إكمال الإجراء في حلقة مفتوحة، ويتجاهل المتطلبات البصرية للحلقة المغلقة."
+   "title_ar": "مسح لطرق تعظيم القيمة المتوقعة لتحسين السياسات في التعلم المعزز العميق",
+   "summary_ar": "يُعد تحسين السياسات مشكلة مركزية في التعلم المعزز، وقد تم تطوير العديد من الأساليب للتعامل مع التقارب والاستقرار وكفاءة العينات. تقدم طريقة تعظيم القيمة المتوقعة منظوراً احتمائياً لتحسين السياسات، حيث تنظر إليها على أنها تقدير للاحتمالية القصوى."
   },
   {
-   "id": "2612.08354",
-   "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
-   "abstract": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality. The debate has focused on how similar two representations are, leaving open which content the similarity comes from. This study formalizes that question with the channel theory of Barwise and Seligman. Models are defined as components connected by infomorphisms to a common core that represents the world. In this framework, the content that two models can share is shown to be bounded by the content visible in both observation",
+   "id": "2610.37599",
+   "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+   "abstract": "Developing on-device image models requires considering practical user needs, task types and device resource constraints. However, existing benchmarks provide limited guidance on identifying capability gaps between on-device models and server-side models. We introduce MoI-Bench, a benchmark grounded in mobile user needs, comprising 64 subtasks and 1150 samples. It defines 16 operations, such as removal and replacement, and eight visual target categories covering content such as portraits and text. These form two orthogonal axes whose applicable combinations define specific tasks, such as removi",
    "authors": [
-    "Fatih Kutlu"
+    "Kailai Feng",
+    "Haoxiang Rao",
+    "Yuxiang Wei",
+    "Bo Chen"
    ],
-   "link": "https://huggingface.co/papers/2612.08354",
+   "link": "https://huggingface.co/papers/2610.37599",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-04T00:00",
-   "title_ar": "ما الذي تشترك فيه التمثيلات المتقاربة؟ تفكيك محتوى المحاذاة عبر الأنماط بنظرية القنوات",
-   "summary_ar": "تنص فرضية التمثيل الأفلاطوني على أن تمثيلات النماذج المدربة على أنماط مختلفة تتقارب مع زيادة الحجم نحو نموذج مشترك للواقع. وقد ركز النقاش على مدى تشابه تمثيلين، تاركًا الباب مفتوحًا حول ماهية المحتوى الذي ينبع منه هذا التشابه."
+   "published": "2026-11-30T00:00",
+   "title_ar": "MoI-Bench: معيار لتوليد الصور وتحريرها على الأجهزة المحمولة",
+   "summary_ar": "يتطلب تطوير نماذج الصور المخصصة للعمل على الأجهزة مراعاة احتياجات المستخدم العملية وأنواع المهام وقيود موارد الجهاز. ومع ذلك، تقدم المعايير الحالية إرشادات محدودة لتحديد فجوات القدرة بين النماذج العاملة على الأجهزة وتلك العاملة على الخوادم، ولذا نقدم MoI-Bench كمعيار مخصص لذلك."
   }
  ],
  "n": 6
