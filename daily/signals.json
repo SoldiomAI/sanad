@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated": "2026-12-09T18:15+00:00",
+ "updated": "2026-12-10T07:53+00:00",
  "thresholds": {
   "country_risk_score": 60,
   "watch_heat": 50,
@@ -8,12 +8,69 @@
  },
  "signals": [
   {
+   "id": "sig_00dd66c9d2c5c619",
+   "type": "watchlist-match",
+   "title": "Watch term active: ترامب إيران",
+   "title_en": "Watch term active: Trump Iran",
+   "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
+   "observed_at": "2026-12-10T07:53+00:00",
+   "observed_facts": [
+    "3 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 62."
+   ],
+   "assessment": "The configured public watch term met the minimum graded-hit and heat thresholds.",
+   "inference": "Term matching indicates attention, not intent, coordination, or threat.",
+   "uncertainty": "Keyword matching can include unrelated uses of the same term.",
+   "confidence": 0.7,
+   "severity": "info",
+   "countries": [],
+   "sectors": [],
+   "topics": [
+    "إيران"
+   ],
+   "evidence": [
+    {
+     "id": "ev_32f38ff91b216e93",
+     "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQMTJxVm01bnNHSFNqZExDSmhzYUFKV2dQdWdMUmFfWm5pS25qOFU3b2tCSG5TTmVVSExiNVlkNm9QcmhGRk5yTW5xNmx6WVlrRl9pOWRmYjNQQmo4anVSYU1JRG93MS1fdml6T1Z1Y0ZsNGgycW9ZbGoxeUgyNVRNNnRrMlBWTUVaRkZ0WV9zM052cG84NWpDNHVaSkVxd21tQzZFRjZuQ0FNOUw0SkJLVWp6ZGdKQWNPRjlFbDNDZkQ3ZXluSnUtdEJOMWpiMzRZak5fa2FlR0UxVHNiUHRobE9pOFNWZjk2emhzb083RmkwTnRlbXcyNmF4a19zQ2xNVVYxOTdUeDlpb2FLckx3TVNfZVVqOWpRY0hJS1o0cVdDQlRmZXZNWTN5MnJUUjJVdWxwbElQaWVXSVpFX25OVmhZQUlkMmI4WVZsX2FpekR1WEF5LW9jOFFNWnU3M3l2QWtEQUo3bGQ0VHllaGtWQTFvQXdTUVEyY0HSAf8CQVVfeXFMTkY3ZUhKa0pRNXFjLUVtVTNLYmpmeHRuZGwwbmJRVUQteE9KSElyRl9OOWZzNkFrWFF5WGV6NkdkbWpKbkY4eUtCUXJhbW8xQ2VVV002Ukw4M3RWOFNvbkpvVXNpVW91OWVMTzVYZHBfYTUwQWJOY1pKRmtVMlQteFpUSHNHOXRCMXVSQXlpQ1UzRTJaVXdkMEpORUVuOTZwTWV0bWlrOG80Y185X1I4V0dpUjc1ejlXWjh2MTExMEZ4LXZMU2RzSzg0N3lKRmIwVFB4NFZWNm8teG1IcXFaaVYxeGtjUjlDSm1mck1FS2FFS3d5bHVTSkR2X29saEVIZ0JJRXlnOUVhN1REazRSQ0ZWbnNzRFIydmRFamJON3VTZTFrbXVsMDJOMEVoYmJQNnQzM1FwX19ZS0tYRVNRU2V4MU90ZUZYNEU0c1R2WEppQnlla3RpV050NVRmZTFTNm44RVI3UTZTd01iN1hRNHhmSmFoRml1eGVLX3JsNkk?oc=5",
+     "source_name": "سكاي نيوز عربية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T07:19+00:00",
+     "title": "من غزة إلى إيران.. 5 ملفات تنتظر آيزنكوت على طاولة ترامب",
+     "title_en": "From Gaza to Iran: 5 Key Files Await Eisenkot on Trump's Desk",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_3c95e6a2fdf234ba",
+     "url": "https://www.skynewsarabia.com/world/1909756-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-%D9%82%D8%A7%D9%84-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+     "source_name": "سكاي نيوز عربية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-08T10:35+00:00",
+     "title": "أسلحة إيران الكيماوية.. ماذا قال آيزنكوت لترامب؟",
+     "title_en": "Iran's Chemical Weapons: What Eisenkot Told Trump",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_a29075dd6f44e98f",
+     "url": "https://www.bbc.com/persian/articles/cwdr1p116nmko?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي فارسي",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-09T22:55+00:00",
+     "title": "روبيو يصف زيلينسكي بـ«ناكر الجميل» لتشكيكه في دعم ترامب",
+     "title_en": "Rubio Calls Zelenskyy 'Ungrateful' for Questioning Trump's Support",
+     "dataset": "osint"
+    }
+   ],
+   "contradictions": [],
+   "event_ids": [],
+   "created_at": "2026-12-10T07:53+00:00",
+   "updated_at": "2026-12-10T07:53+00:00"
+  },
+  {
    "id": "sig_24c7c29a11f8a3ab",
    "type": "watchlist-match",
    "title": "Watch term active: #السعودية",
    "title_en": "Watch term active: #Saudi",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
+   "observed_at": "2026-12-10T07:53+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -29,6 +86,16 @@
    ],
    "evidence": [
     {
+     "id": "ev_221d41460597b691",
+     "url": "https://www.alarabiya.net/aswaq/special-stories/2026/12/10/46-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B9%D9%82%D9%88%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%B1%D8%B3%D9%8A%D8%A9-158-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D9%86%D8%B0-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-2026",
+     "source_name": "العربية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T05:28+00:00",
+     "title": "46 مليار دولار عقود جديدة.. ترسية 158 مشروعاً للمقاولات في السعودية منذ بداية 2026",
+     "title_en": "$46 Billion in New Contracts: 158 Contracting Projects Awarded in Saudi Arabia Since Early 2026",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_28985059261aff8b",
      "url": "https://www.alarabiya.net/technology/ai/2026/12/09/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AA%D9%88-%D8%AC-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7-%D9%81%D9%8A-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-waicy-2026-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
      "source_name": "العربية",
@@ -39,43 +106,13 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_53886d3dd33cd63f",
-     "url": "https://www.alarabiya.net/saudi-today/2026/12/08/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%BA%D8%A7%D8%B2-%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-",
-     "source_name": "العربية",
+     "id": "ev_4b7574fbc7955ca1",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D8%AE%D8%B1-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1",
+     "source_name": "فرانس ٢٤ عربي",
      "source_grade": "حسن",
-     "observed_at": "2026-12-08T14:01+00:00",
-     "title": "السعودية تدين وتستنكر بشدة استهداف ناقلة غاز قطرية",
-     "title_en": "Saudi Arabia Strongly Condemns Attack on Qatari Gas Tanker",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_54c7155e91cbd6f7",
-     "url": "https://www.alarabiya.net/aswaq/oil-and-gas/2026/12/08/%D8%A8%D9%84%D9%88%D9%85%D8%A8%D8%B1%D8%BA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AA%D8%AD%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%B9%D8%A8%D8%B1-%D8%B3%D9%8A%D8%AF%D9%8A-%D9%83%D8%B1%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
-     "source_name": "العربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-08T14:05+00:00",
-     "title": "\"بلومبرغ\": السعودية تستعد لاستئناف تحميل النفط عبر \"سيدي كرير\" المصري",
-     "title_en": "Bloomberg: Saudi Arabia Prepares to Resume Oil Loadings via Egypt's Sidi Kerir",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_73644bb2d6c1fe5e",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5301851-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A",
-     "source_name": "الشرق الأوسط",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-09T00:07+00:00",
-     "title": "السعودية تطلق «التحالف البحري الدفاعي»",
+     "observed_at": "2026-12-10T05:57+00:00",
+     "title": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض",
      "title_en": "",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_76380e36cd57f035",
-     "url": "https://www.alarabiya.net/saudi-today/2026/12/08/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B9%D8%B1%D8%B6-%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-",
-     "source_name": "العربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-08T14:13+00:00",
-     "title": "السعودية تكشف عن قدراتها الصناعية العسكرية في معرض دولي بكوريا",
-     "title_en": "Saudi Arabia Showcases Defense Industry Capabilities at International Expo in South Korea",
      "dataset": "osint"
     },
     {
@@ -86,6 +123,26 @@
      "observed_at": "2026-12-09T02:09+00:00",
      "title": "بعد تعرض \"برج في الرياض\" لهجوم.. السعودية تعلن حصيلة الضحايا وجنسياتهم",
      "title_en": "Following Attack on Riyadh Tower, Saudi Arabia Announces Casualties and Nationalities",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_9b563eb08755e73e",
+     "url": "https://www.bbc.com/arabic/articles/cm9q827yq25go",
+     "source_name": "BBC",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T06:44+00:00",
+     "title": "أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض",
+     "title_en": "Reports of Saudi Strikes on Yemen Following Attack on Riyadh's Kingdom Tower",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_a768c6d9aabb3bbf",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/10/saudi-yaqeen-page-corrects-rumors-and-misinformation-in-circulation",
+     "source_name": "CNN Arabic",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T05:07+00:00",
+     "title": "السعودية تطلق \"يقين\" لتصحيح الشائعات والمعلومات المضللة",
+     "title_en": "Saudi Arabia Launches 'Yaqeen' to Counter Rumors and Misinformation",
      "dataset": "osint"
     },
     {
@@ -112,7 +169,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-08-29T23:02+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_25d4dc8c032b76c2",
@@ -120,7 +177,7 @@
    "title": "AI repository activity: Models / inference",
    "title_en": "AI repository activity: Models / inference",
    "summary": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
-   "observed_at": "2026-12-09T17:57:07Z",
+   "observed_at": "2026-12-10T07:46:32Z",
    "observed_facts": [
     "3 recently pushed, non-fork repositories share this SANAD radar classification."
    ],
@@ -144,7 +201,7 @@
      "url": "https://github.com/f/prompts.chat",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-09T15:54:56Z",
+     "observed_at": "2026-12-10T07:06:46Z",
      "title": "f/prompts.chat",
      "title_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
      "dataset": "repos"
@@ -154,7 +211,7 @@
      "url": "https://github.com/huggingface/transformers",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-09T17:40:09Z",
+     "observed_at": "2026-12-10T07:46:32Z",
      "title": "huggingface/transformers",
      "title_en": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
      "dataset": "repos"
@@ -164,7 +221,7 @@
      "url": "https://github.com/ollama/ollama",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-09T17:57:07Z",
+     "observed_at": "2026-12-10T04:16:02Z",
      "title": "ollama/ollama",
      "title_en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
      "dataset": "repos"
@@ -173,7 +230,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-09T16:02+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_32c738617239f618",
@@ -181,9 +238,9 @@
    "title": "AI repository activity: Agents / workflows",
    "title_en": "AI repository activity: Agents / workflows",
    "summary": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
-   "observed_at": "2026-12-09T18:14:03Z",
+   "observed_at": "2026-12-10T07:39:40Z",
    "observed_facts": [
-    "4 recently pushed, non-fork repositories share this SANAD radar classification."
+    "5 recently pushed, non-fork repositories share this SANAD radar classification."
    ],
    "assessment": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
    "inference": "Repository activity and stars indicate attention, not code quality, safety, or suitability.",
@@ -205,7 +262,7 @@
      "url": "https://github.com/DietrichGebert/ponytail",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-11-22T02:31:58Z",
+     "observed_at": "2026-12-10T03:49:39Z",
      "title": "DietrichGebert/ponytail",
      "title_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
      "dataset": "repos"
@@ -215,9 +272,19 @@
      "url": "https://github.com/Significant-Gravitas/AutoGPT",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-09T18:14:03Z",
+     "observed_at": "2026-12-10T05:52:17Z",
      "title": "Significant-Gravitas/AutoGPT",
      "title_en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+     "dataset": "repos"
+    },
+    {
+     "id": "ev_890a56b0d2aff0c9",
+     "url": "https://github.com/deepseek-ai/deepseek-harness",
+     "source_name": "GitHub Search API",
+     "source_grade": "",
+     "observed_at": "2026-12-05T14:05:59Z",
+     "title": "deepseek-ai/deepseek-harness",
+     "title_en": "DeepSeek Harness: Everything is a Plugin.",
      "dataset": "repos"
     },
     {
@@ -225,7 +292,7 @@
      "url": "https://github.com/NousResearch/hermes-agent",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-09T18:01:58Z",
+     "observed_at": "2026-12-10T07:39:40Z",
      "title": "NousResearch/hermes-agent",
      "title_en": "The agent that grows with you",
      "dataset": "repos"
@@ -235,7 +302,7 @@
      "url": "https://github.com/affaan-m/ECC",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-07T20:54:38Z",
+     "observed_at": "2026-12-10T04:25:46Z",
      "title": "affaan-m/ECC",
      "title_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
      "dataset": "repos"
@@ -244,7 +311,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-09T16:02+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_34a63e60e757a938",
@@ -252,9 +319,9 @@
    "title": "Watch term active: #الكويت",
    "title_en": "Watch term active: #Kuwait",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
+   "observed_at": "2026-12-10T07:53+00:00",
    "observed_facts": [
-    "3 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 62."
+    "5 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 82."
    ],
    "assessment": "The configured public watch term met the minimum graded-hit and heat thresholds.",
    "inference": "Term matching indicates attention, not intent, coordination, or threat.",
@@ -267,6 +334,16 @@
     "الخليج"
    ],
    "evidence": [
+    {
+     "id": "ev_4ddc69307a5bf719",
+     "url": "https://www.aljarida.com/article/153046",
+     "source_name": "جريدة الجريدة الكويتية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-09T23:28+00:00",
+     "title": "سلطنة عمان تدشن مشروع «وسط مسقط» بقيمة 4.27 مليار دولار",
+     "title_en": "",
+     "dataset": "osint"
+    },
     {
      "id": "ev_8fc3d91c40ee8490",
      "url": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/08/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%AC%D8%B1%D9%8A%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%A7%D9%85%D9%86%D9%8A%D8%A9-",
@@ -288,6 +365,16 @@
      "dataset": "osint"
     },
     {
+     "id": "ev_9a1e0bbe54eaa6df",
+     "url": "https://www.reuters.com/ar/business/PZQFFSOWF5M4DL3JI5AKF6NVSI-2026-12-10/",
+     "source_name": "Reuters",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T03:54+00:00",
+     "title": "وثيقة: الكويت تخفض أسعار الخام لآسيا في يناير",
+     "title_en": "Document: Kuwait Cuts January Crude Prices for Asia",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_f050d6e47e7275b3",
      "url": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/09/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A%D8%A9",
      "source_name": "العربية",
@@ -301,7 +388,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-09T18:15+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_3a5f5241ee6d9e3e",
@@ -309,7 +396,7 @@
    "title": "Watch term active: حزب الله",
    "title_en": "Watch term active: Hezbollah",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
+   "observed_at": "2026-12-10T07:53+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -345,13 +432,13 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_4aa8c80106ed8b7d",
-     "url": "https://www.aljazeera.net/news/2026/12/7/%d9%84%d8%a8%d9%86%d8%a7%d9%86-141?traffic_source=rss",
-     "source_name": "الجزيرة نت",
+     "id": "ev_53db656646d2cde5",
+     "url": "https://www.bbc.co.uk/persian/live/c60qj9xdnlzwt?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي فارسي",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T16:09+00:00",
-     "title": "لليوم السابع.. أنصار حزب الله يغلقون طرقا رئيسية ببيروت للضغط على الحكومة",
-     "title_en": "",
+     "observed_at": "2026-12-10T07:53+00:00",
+     "title": "رئيس جمهورية لبنان يوقع مرسوم إحالة ملف متفجرات حزب الله إلى المجلس العدلي",
+     "title_en": "Lebanese President Signs Decree Referring Hezbollah Explosives Case to Judicial Council",
      "dataset": "osint"
     },
     {
@@ -389,9 +476,9 @@
      "url": "https://www.skynewsarabia.com/middle-east/1910156-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D8%B4%D8%BA%D8%A8",
      "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-09T15:34+00:00",
+     "observed_at": "2026-12-09T15:39+00:00",
      "title": "احتجاجات أنصار حزب الله.. الجيش يحذر من الشغب",
-     "title_en": "",
+     "title_en": "Hezbollah Supporters Protest as Army Warns Against Rioting",
      "dataset": "osint"
     },
     {
@@ -408,67 +495,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-04T18:17+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
-  },
-  {
-   "id": "sig_5ed86e4817d42ba7",
-   "type": "ai-research-trend",
-   "title": "AI research concentration: language-models",
-   "title_en": "AI research concentration: language-models",
-   "summary": "A repeated research topic is present in recent attributed paper records.",
-   "observed_at": "2026-12-08T00:00",
-   "observed_facts": [
-    "3 recent papers in the SANAD paper feed match the deterministic topic vocabulary."
-   ],
-   "assessment": "A repeated research topic is present in recent attributed paper records.",
-   "inference": "This is a publication-feed concentration, not a claim of field-wide consensus or impact.",
-   "uncertainty": "Topic assignment is keyword-based and the feed is not an exhaustive literature review.",
-   "confidence": 0.65,
-   "severity": "info",
-   "countries": [],
-   "sectors": [
-    "technology"
-   ],
-   "topics": [
-    "artificial-intelligence",
-    "language-models"
-   ],
-   "evidence": [
-    {
-     "id": "ev_0a764a089e0962d4",
-     "url": "https://huggingface.co/papers/2612.13564",
-     "source_name": "Hugging Face Papers",
-     "source_grade": "",
-     "observed_at": "2026-12-08T00:00",
-     "title": "العثور على التغيرات على الأرض: تحديد مواقع التغير بمفردات مفتوحة في رصد الأرض",
-     "title_en": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
-     "dataset": "papers"
-    },
-    {
-     "id": "ev_27aae2f652d94063",
-     "url": "https://huggingface.co/papers/2612.13358",
-     "source_name": "Hugging Face Papers",
-     "source_grade": "",
-     "observed_at": "2026-12-08T00:00",
-     "title": "التناثر للبث الحي: نحو تحرير الفيديو في الوقت الفعلي على Minimax-H3",
-     "title_en": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-     "dataset": "papers"
-    },
-    {
-     "id": "ev_d2a12a58edf8bf35",
-     "url": "https://huggingface.co/papers/2612.11873",
-     "source_name": "Hugging Face Papers",
-     "source_grade": "",
-     "observed_at": "2026-12-07T00:00",
-     "title": "مسح لطرق تعظيم القيمة المتوقعة لتحسين السياسات في التعلم المعزز العميق",
-     "title_en": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
-     "dataset": "papers"
-    }
-   ],
-   "contradictions": [],
-   "event_ids": [],
-   "created_at": "2026-12-08T19:20+00:00",
-   "updated_at": "2026-12-09T16:02+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_6fbc90c289184252",
@@ -476,7 +503,7 @@
    "title": "Watch term active: #غزة",
    "title_en": "Watch term active: #Gaza",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
+   "observed_at": "2026-12-10T07:53+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -492,33 +519,13 @@
    ],
    "evidence": [
     {
-     "id": "ev_090772f445207692",
-     "url": "https://www.ajnet.me/news/2026/12/8/%D8%AD%D9%85%D9%84%D8%A9-100-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B5%D9%88%D8%AA-%D9%86%D8%AF%D8%A7%D8%A1-%D8%B1%D9%82%D9%85%D9%8A-%D9%84%D8%A5%D8%AF%D8%AE%D8%A7%D9%84",
-     "source_name": "الجزيرة نت",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-08T18:00+00:00",
-     "title": "حملة \"100 مليون صوت\".. نداء رقمي لإدخال الكرفانات إلى قطاع غزة",
-     "title_en": "'100 Million Voices' Campaign: Digital Appeal to Bring Caravans into Gaza Strip",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_0a427d9cec4568c4",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5350531-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA-%D8%A5%D9%8A%D9%88%D8%A7%D8%A1-%D9%83%D8%A7%D9%81%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%BA%D8%B2%D8%A9",
+     "id": "ev_0b9a4e14f004e528",
+     "url": "https://aawsat.com/node/5351145",
      "source_name": "الشرق الأوسط",
      "source_grade": "حسن",
-     "observed_at": "2026-12-08T16:30+00:00",
-     "title": "مصر تدعو لإدخال مستلزمات إيواء كافية إلى غزة",
-     "title_en": "Egypt Calls for Delivery of Adequate Shelter Supplies to Gaza",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_1c4a66ea346efec8",
-     "url": "https://www.tasnimnews.ir/ar/news/2026/12/08/3768594/%D8%AA%D8%B3%D9%86%DB%8C%D9%85-%D9%81%D9%84%D8%B3%D8%B7%DB%8C%D9%86-%D8%BA%D8%B2%D8%A9-%D8%AD%D8%B5%D8%A7%D8%B1-%DB%8C%D8%B3%D8%B1%D9%82-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%DA%A9%D8%A7%D9%86-%D8%A3%D8%A8%D8%B3%D8%B7-%D9%85%D9%82%D9%88%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%DB%8C%D8%A7%D8%A9",
-     "source_name": "Tasnim",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-08T15:25+00:00",
-     "title": "تسنيم فلسطين | غزة.. حصار يسرق من السكان أبسط مقومات الحياة",
-     "title_en": "Tasnim Palestine: Gaza Siege Deprives Residents of Basic Necessities",
+     "observed_at": "2026-12-10T07:20+00:00",
+     "title": "منها حروب إيران وغزة ولبنان... 7 تحديات أمام آيزنكوت",
+     "title_en": "",
      "dataset": "osint"
     },
     {
@@ -526,19 +533,29 @@
      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5350961-%D9%85%D8%A7-%D8%AE%D8%B7%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%88%D8%BA%D8%B2%D8%A9-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D8%9F",
      "source_name": "الشرق الأوسط",
      "source_grade": "حسن",
-     "observed_at": "2026-12-09T17:58+00:00",
+     "observed_at": "2026-12-10T00:34+00:00",
      "title": "ما خطة آيزنكوت للتعامل مع السلطة الفلسطينية وغزة وإيران؟",
-     "title_en": "What Is Eisenkot's Plan for Palestinian Authority, Gaza, and Iran?",
+     "title_en": "What Is Eisenkot's Plan for Dealing with the Palestinian Authority, Gaza, and Iran?",
      "dataset": "osint"
     },
     {
-     "id": "ev_361ce62bbbf40daa",
-     "url": "https://www.aljazeera.net/news/2026/12/8/%D9%8A%D8%B1%D8%B9%D9%89-%D8%B4%D9%82%D9%8A%D9%82%D8%AA%D9%8A%D9%87-%D8%A5%D8%AD%D8%AF%D8%A7%D9%87%D9%85%D8%A7-%D9%85%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D9%84%D9%84-%D9%82%D8%B5%D8%A9",
-     "source_name": "الجزيرة نت",
+     "id": "ev_32f38ff91b216e93",
+     "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQMTJxVm01bnNHSFNqZExDSmhzYUFKV2dQdWdMUmFfWm5pS25qOFU3b2tCSG5TTmVVSExiNVlkNm9QcmhGRk5yTW5xNmx6WVlrRl9pOWRmYjNQQmo4anVSYU1JRG93MS1fdml6T1Z1Y0ZsNGgycW9ZbGoxeUgyNVRNNnRrMlBWTUVaRkZ0WV9zM052cG84NWpDNHVaSkVxd21tQzZFRjZuQ0FNOUw0SkJLVWp6ZGdKQWNPRjlFbDNDZkQ3ZXluSnUtdEJOMWpiMzRZak5fa2FlR0UxVHNiUHRobE9pOFNWZjk2emhzb083RmkwTnRlbXcyNmF4a19zQ2xNVVYxOTdUeDlpb2FLckx3TVNfZVVqOWpRY0hJS1o0cVdDQlRmZXZNWTN5MnJUUjJVdWxwbElQaWVXSVpFX25OVmhZQUlkMmI4WVZsX2FpekR1WEF5LW9jOFFNWnU3M3l2QWtEQUo3bGQ0VHllaGtWQTFvQXdTUVEyY0HSAf8CQVVfeXFMTkY3ZUhKa0pRNXFjLUVtVTNLYmpmeHRuZGwwbmJRVUQteE9KSElyRl9OOWZzNkFrWFF5WGV6NkdkbWpKbkY4eUtCUXJhbW8xQ2VVV002Ukw4M3RWOFNvbkpvVXNpVW91OWVMTzVYZHBfYTUwQWJOY1pKRmtVMlQteFpUSHNHOXRCMXVSQXlpQ1UzRTJaVXdkMEpORUVuOTZwTWV0bWlrOG80Y185X1I4V0dpUjc1ejlXWjh2MTExMEZ4LXZMU2RzSzg0N3lKRmIwVFB4NFZWNm8teG1IcXFaaVYxeGtjUjlDSm1mck1FS2FFS3d5bHVTSkR2X29saEVIZ0JJRXlnOUVhN1REazRSQ0ZWbnNzRFIydmRFamJON3VTZTFrbXVsMDJOMEVoYmJQNnQzM1FwX19ZS0tYRVNRU2V4MU90ZUZYNEU0c1R2WEppQnlla3RpV050NVRmZTFTNm44RVI3UTZTd01iN1hRNHhmSmFoRml1eGVLX3JsNkk?oc=5",
+     "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-08T15:30+00:00",
-     "title": "يرعى شقيقتيه إحداهما مصابة بالشلل.. قصة الطفل \"معاذ\" في غزة تعيد أزمة 75 ألف يتيم للواجهة",
-     "title_en": "Caring for Two Sisters, One Paralyzed: Child's Story in Gaza Highlights Plight of 75,000 Orphans",
+     "observed_at": "2026-12-10T07:19+00:00",
+     "title": "من غزة إلى إيران.. 5 ملفات تنتظر آيزنكوت على طاولة ترامب",
+     "title_en": "From Gaza to Iran: 5 Key Files Await Eisenkot on Trump's Desk",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_33cc4e40679816fd",
+     "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOQWtRMlN1cXRVYUd3ZmY2U2ZCeVYxQm1jNFlUNWdPMVFScEpvd3VpMzlJc1lZdm9fekVGOU04bm5ydHpxcUVZX2prcVBtaUU1Nm9HWExON3VyNG9zb3BnVWVRZy1QQ0hDbVU1RWlIbjJCNU9sVUJKSlh6bG12Wlk3Q05lc3FLUEUwSU9GSV9tVXhVMHNUc2cyaTdMNndrNG4xd3Z2OVhQZWFJMXAyQy1EQk4xbE8wNnVSd3VwUDJLSnJrMzJBbnlUTnhZOFljWWZyakZIVWhPUVEzWk1KNFp5c1ItblhfWWdhZy1ZX1diUnpRSEpTaHdyNXdxajZmR1EtdWxlNlBXS0xIelhuT0g4TWg1OU1iYjVpcjVybFY0a0FaZUdpWnF5Q0lRczA2NWg2RG1KRkNONklEeF9STEkwMUptR3FGZDJkOXJHVU4ydEd0ZjRhdVQzbmNnUkJub3FLVEVUOUZXcUQ2eFE4VkN4QjRiZzJoWEV5cHp3Sm9WdW9oSWhVbmthaXpZd1poNEpHZmcwNDBqMTI5WFRBSllnY1k2bzZIWkpkQ05HOXUySFZwanM4THplYnR2dkRnOGk4cFluUXVXSXowQ05VOHZybERFN2N0MFdLOG5HQll5ZHc?oc=5",
+     "source_name": "صحيفة الخليج",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T01:28+00:00",
+     "title": "«الصحة العالمية»: التهاب السحايا يتفشى في غزة",
+     "title_en": "WHO: Meningitis Outbreak Spreading in Gaza",
      "dataset": "osint"
     },
     {
@@ -552,6 +569,16 @@
      "dataset": "osint"
     },
     {
+     "id": "ev_af9ba0eab9e3e566",
+     "url": "https://www.aljazeera.net/news/2026/12/10/%d8%a7%d9%84%d8%a8%d8%b1%d8%af-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%b5-%d9%8a%d9%81%d8%aa%d9%83-%d8%a8%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%ba%d8%b2%d8%a9?traffic_source=rss",
+     "source_name": "الجزيرة نت",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T04:43+00:00",
+     "title": "البرد القارص يفتك بأطفال غزة والبلديات عاجزة عن إنقاذ النازحين",
+     "title_en": "",
+     "dataset": "osint"
+    },
+    {
      "id": "ev_c4220d2e3898281d",
      "url": "https://www.alarabiya.net/arab-and-world/2026/12/09/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%AD%D9%85%D8%A7%D8%B3-%D8%A8%D8%BA%D8%A7%D8%B1%D8%AA%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9",
      "source_name": "العربية",
@@ -562,20 +589,20 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_ec2ec59a4b0b5436",
-     "url": "https://www.aljazeera.net/news/2026/12/8/%d8%ad%d9%85%d9%84%d8%a9-100-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b5%d9%88%d8%aa-%d9%86%d8%af%d8%a7%d8%a1-%d8%b1%d9%82%d9%85%d9%8a-%d9%84%d8%a5%d8%af%d8%ae%d8%a7%d9%84?traffic_source=rss",
-     "source_name": "الجزيرة نت",
+     "id": "ev_cee11ca9081a24bb",
+     "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNOEw5VUZMVGhORXh4U3FGdkpINlNQTm9STmRWTXNObG1YOEFFMU1Ia0oxeENFdkY1X3hYVDJlREZPc0F6RjZxcjF1cjd6UEpwUmdwWDhCNHVCR3RCVmNVcmlrRnZIUmhjMDJHd2owMkoyeHZTaUZYQmpVZXo3VmhKSlhLZEx0T3l3c203bUlkcDB6Wk85Mnc5c3JiZDRjaE1UdHVHZmd4elZqeXhzeWJRbEJORk1JTExDY3U4ZGYweERKaTJMd05IUzA2VkN1WXprRF95N0JvZXU3NVg3eVRZc2JSUUdhR25QQjZkZk9BbHhCVDVHVUxJUGNwUkd1RXBXcWNDVHdFMlI5dHNSUGd4RW80OGZzMGxiZ08xc2x0dUMyTWxUMEpXYmF4TktaQWp6V2dyV0p6dXFfcXB3V0YwRE5yTk5aSlk2VXZmVDRia3dleEhnU1doY1hzaEJ3UGlFWlExRlM3aV9vbElGaFJfeVluVGM1LXhKSHlHWHd1dk5ubXdXc1VDdkpxdjlDSXJST2lseXRadFJXby1TVzd2amNKWk5PNDhjVTJwbEMxTm1OTnI4ZXZRZE02d3lPSGlpQ1dDS1A5UWJVWnF6dG9LRHVTb0JCVE4xY29lb3N3dmpORXo2dV81OGFxRlRlQTBXaEZRa3ppakc4NnNMVk84bGtDbk9LTVXSAYwEQVVfeXFMTWloWlJtRy1XSlZNRTJKb0g3VXhtZkpWQ0V2UWowdWFXZUZRb1lROGcyeXA5NEpnSEVYdGlvT21kbzFEQVI3bnFxeVF1ZW5vZzlYSkI4S3JzcmlTRTI2NWZlelZNWVNjajNfSWpjRHhVZWNMVk1kN05uMk5OWGRNcmRQWEpPX19lbExLdHhnRUxBV0F4emhmV3FOR1F4S2Fvd0ptb2RvekhyeFVVM2k5b0xlOXJ3N3hvTDZDZHI3LWhHOUt4YTJudFoxQmdvbXNkM3piNjY2bGN2S29Vb1VEc2ZhS1FKS3YwYm0zLUVyQ2h1Y0hHQWVuQ2JJZzV5ZWMyem5sVjRvSnF0YVVMZ1Z5dnFsTXN2QXJWTkNzdXFtbUVXRWU1Y3VsbjVMMXg3dU94dWQzU0VLMEN3QzNkT2hGQkVMb1JFakJ6WU43b1BEamZVb3VDZVhaSWN0TGQzVk1xYmEwMDZudS1BMmRBeE1FdVhZOE5USlRkY0V1NFJyTzZ6dkprM1Jqb3V0SERZU3BfcGFwWFBzdFVOdF9rTnM3N0NDMW5hV0NNajhEbkY2U2ZfWWlvM2JTQ2IybkVNa3F6UlJDLWllWndrd3Z6dE9LQkNvamowQ1VKTzZvNlptSmtORy1HTGV0NmFGaGxMS2gyTG4zVEdjTm9TS0NXalo2WVQ2Rnp6bjVaNC0yb0U?oc=5",
+     "source_name": "العربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-08T15:00+00:00",
-     "title": "حملة \"100 مليون صوت\".. نداء رقمي لإدخال الكرفانات إلى قطاع غزة",
-     "title_en": "",
+     "observed_at": "2026-12-10T05:52+00:00",
+     "title": "انهيار مبانٍ وغرق خيام.. المنخفض الجوي يرفع حصيلة الضحايا في غزة",
+     "title_en": "Collapsing Buildings and Flooded Tents: Winter Storm Raises Death Toll in Gaza",
      "dataset": "osint"
     }
    ],
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-08-29T23:02+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_7ce5e1ca05c1e737",
@@ -583,9 +610,9 @@
    "title": "Watch term active: الحوثي",
    "title_en": "Watch term active: Houthi",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
+   "observed_at": "2026-12-10T07:53+00:00",
    "observed_facts": [
-    "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
+    "5 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 82."
    ],
    "assessment": "The configured public watch term met the minimum graded-hit and heat thresholds.",
    "inference": "Term matching indicates attention, not intent, coordination, or threat.",
@@ -619,43 +646,23 @@
      "dataset": "osint"
     },
     {
-     "id": "ev_8b3a7410d06cdc27",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/06/old-video-is-circulating-with-claims-houthi-attack-on-a-tower-in-riyadh",
-     "source_name": "CNN Arabic",
+     "id": "ev_74ae981fcacf01e9",
+     "url": "https://www.bbc.com/arabic/articles/c6m2lp7mn4kro",
+     "source_name": "BBC",
      "source_grade": "حسن",
-     "observed_at": "2026-12-06T19:29+00:00",
-     "title": "فيديو مزعوم لـ\"الهجوم الحوثي على برج في الرياض\".. ما حقيقته؟",
-     "title_en": "Purported Video of 'Houthi Attack on Riyadh Tower': What Is the Truth?",
+     "observed_at": "2026-12-09T19:57+00:00",
+     "title": "ماذا يعني انتقال هجمات الحوثيين إلى الأبراج التجارية في الرياض؟",
+     "title_en": "What Shift in Houthi Attacks to Commercial Towers in Riyadh Signifies",
      "dataset": "osint"
     },
     {
-     "id": "ev_a3a0cb1248813021",
-     "url": "https://www.alarabiya.net/arab-and-world/yemen/2026/12/07/%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%AA%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%B9%D8%AF%D8%A9-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA",
-     "source_name": "العربية",
+     "id": "ev_95d22c278a907eb0",
+     "url": "https://www.skynewsarabia.com/middle-east/1910182-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+     "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-07T18:12+00:00",
-     "title": "\"فجر اليمن\".. ملاحقة الحوثيين تتواصل على عدة جبهات",
-     "title_en": "'Dawn of Yemen': Pursuit of Houthis Continues Across Multiple Fronts",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_b79cb3a363e0fe59",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-expresses-readiness-mediate-saudi-arabia-houthis",
-     "source_name": "CNN Arabic",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T10:44+00:00",
-     "title": "إيران تعرض الوساطة بين السعودية والحوثيين.. وعراقجي يكشف شرطاً",
-     "title_en": "Iran Offers to Mediate Between Saudi Arabia and Houthis as Araghchi Discloses Condition",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_c4198f1132d9318d",
-     "url": "https://www.bbc.com/arabic/articles/c6rmg148pdr7o?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي عربي",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T14:57+00:00",
-     "title": "تسعة قتلى في غارات سعودية على اليمن غداة استهداف الحوثيين برج الفيصلية في الرياض",
-     "title_en": "Nine Dead in Saudi Strikes on Yemen Following Houthi Attack on Al Faisaliah Tower in Riyadh",
+     "observed_at": "2026-12-09T20:40+00:00",
+     "title": "الإمارات تدين بشدة استهداف جماعة الحوثي مدينة الرياض",
+     "title_en": "UAE Strongly Condemns Houthi Attack on Riyadh",
      "dataset": "osint"
     },
     {
@@ -667,22 +674,12 @@
      "title": "السعودية.. ماذا نعلم عن برج المملكة بعد استهداف الحوثي وتعليق الأمير الوليد بن طلال؟",
      "title_en": "Saudi Arabia: What We Know About Kingdom Tower Following Houthi Strike and Prince Alwaleed bin Talal's Comments",
      "dataset": "osint"
-    },
-    {
-     "id": "ev_f922ab84ea08f40e",
-     "url": "https://www.alarabiya.net/arab-and-world/yemen/2026/12/09/%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%AA%D8%AC%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D9%81%D9%8A-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B2",
-     "source_name": "العربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-09T14:59+00:00",
-     "title": "\"فجر اليمن\".. ضربات ضد تجمعات الحوثي في جبهات تعز",
-     "title_en": "'Dawn of Yemen': Strikes Target Houthi Gatherings on Taiz Fronts",
-     "dataset": "osint"
     }
    ],
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-11-17T11:03+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_87c20191a60886e2",
@@ -690,9 +687,9 @@
    "title": "AI repository activity: RAG / knowledge",
    "title_en": "AI repository activity: RAG / knowledge",
    "summary": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
-   "observed_at": "2026-12-09T18:15:19Z",
+   "observed_at": "2026-12-10T07:53:07Z",
    "observed_facts": [
-    "3 recently pushed, non-fork repositories share this SANAD radar classification."
+    "2 recently pushed, non-fork repositories share this SANAD radar classification."
    ],
    "assessment": "The live GitHub radar contains a repeated repository class after deterministic ranking and deduplication.",
    "inference": "Repository activity and stars indicate attention, not code quality, safety, or suitability.",
@@ -710,21 +707,11 @@
    ],
    "evidence": [
     {
-     "id": "ev_7c94eb734f17ebfc",
-     "url": "https://github.com/open-webui/open-webui",
-     "source_name": "GitHub Search API",
-     "source_grade": "",
-     "observed_at": "2026-12-09T15:02:00Z",
-     "title": "open-webui/open-webui",
-     "title_en": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-     "dataset": "repos"
-    },
-    {
      "id": "ev_97dcab4759c83fdb",
      "url": "https://github.com/langgenius/dify",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-09T15:30:26Z",
+     "observed_at": "2026-12-10T07:53:07Z",
      "title": "langgenius/dify",
      "title_en": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
      "dataset": "repos"
@@ -734,7 +721,7 @@
      "url": "https://github.com/firecrawl/firecrawl",
      "source_name": "GitHub Search API",
      "source_grade": "",
-     "observed_at": "2026-12-09T18:15:19Z",
+     "observed_at": "2026-12-10T03:52:36Z",
      "title": "firecrawl/firecrawl",
      "title_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
      "dataset": "repos"
@@ -743,7 +730,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-09T16:02+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_9fafb493aca3836e",
@@ -751,9 +738,9 @@
    "title": "AI research concentration: computer-vision",
    "title_en": "AI research concentration: computer-vision",
    "summary": "A repeated research topic is present in recent attributed paper records.",
-   "observed_at": "2026-12-08T00:00",
+   "observed_at": "2026-12-09T00:00",
    "observed_facts": [
-    "3 recent papers in the SANAD paper feed match the deterministic topic vocabulary."
+    "4 recent papers in the SANAD paper feed match the deterministic topic vocabulary."
    ],
    "assessment": "A repeated research topic is present in recent attributed paper records.",
    "inference": "This is a publication-feed concentration, not a claim of field-wide consensus or impact.",
@@ -770,40 +757,50 @@
    ],
    "evidence": [
     {
-     "id": "ev_01e0210f6b0e1566",
-     "url": "https://huggingface.co/papers/2610.37599",
+     "id": "ev_249e321632282aad",
+     "url": "https://huggingface.co/papers/2611.41415",
      "source_name": "Hugging Face Papers",
      "source_grade": "",
      "observed_at": "2026-11-30T00:00",
-     "title": "MoI-Bench: معيار لتوليد الصور وتحريرها على الأجهزة المحمولة",
-     "title_en": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+     "title": "StreamTAP3D: تتبع النقاط ثلاثية الأبعاد المتدفق بذاكرة هجينة",
+     "title_en": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
      "dataset": "papers"
     },
     {
-     "id": "ev_0a764a089e0962d4",
-     "url": "https://huggingface.co/papers/2612.13564",
+     "id": "ev_5d0dba67328388c5",
+     "url": "https://huggingface.co/papers/2612.03679",
      "source_name": "Hugging Face Papers",
      "source_grade": "",
-     "observed_at": "2026-12-08T00:00",
-     "title": "العثور على التغيرات على الأرض: تحديد مواقع التغير بمفردات مفتوحة في رصد الأرض",
-     "title_en": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+     "observed_at": "2026-12-02T00:00",
+     "title": "LEAN: استخراج خفيف الوزن للأدلة لضغط السياق المتقدم عبر التدريب المتوافق مع الهدف",
+     "title_en": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
      "dataset": "papers"
     },
     {
-     "id": "ev_27aae2f652d94063",
-     "url": "https://huggingface.co/papers/2612.13358",
+     "id": "ev_d5591890e2555886",
+     "url": "https://huggingface.co/papers/2612.15485",
+     "source_name": "Hugging Face Papers",
+     "source_grade": "",
+     "observed_at": "2026-12-09T00:00",
+     "title": "DiFF3R: إعادة بناء ثلاثية الأبعاد بتغذية أمامية وخالية من المشتتات عبر استكمال الميزات بين المشاهد",
+     "title_en": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+     "dataset": "papers"
+    },
+    {
+     "id": "ev_fb1554aa435887ea",
+     "url": "https://huggingface.co/papers/2612.12549",
      "source_name": "Hugging Face Papers",
      "source_grade": "",
      "observed_at": "2026-12-08T00:00",
-     "title": "التناثر للبث الحي: نحو تحرير الفيديو في الوقت الفعلي على Minimax-H3",
-     "title_en": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+     "title": "WaDi: التقطير المدرك لاتجاه الأوزان للتوليد البصري قليل الخطوات",
+     "title_en": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
      "dataset": "papers"
     }
    ],
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-02T14:07+00:00",
-   "updated_at": "2026-12-09T16:02+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_b74f715cc66b0048",
@@ -811,7 +808,7 @@
    "title": "Watch term active: #إيران",
    "title_en": "Watch term active: #Iran",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
+   "observed_at": "2026-12-10T07:53+00:00",
    "observed_facts": [
     "8 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 100."
    ],
@@ -827,82 +824,82 @@
    ],
    "evidence": [
     {
-     "id": "ev_287aebf26b267f86",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5350961-%D9%85%D8%A7-%D8%AE%D8%B7%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%88%D8%BA%D8%B2%D8%A9-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D8%9F",
+     "id": "ev_0b9a4e14f004e528",
+     "url": "https://aawsat.com/node/5351145",
      "source_name": "الشرق الأوسط",
      "source_grade": "حسن",
-     "observed_at": "2026-12-09T17:58+00:00",
-     "title": "ما خطة آيزنكوت للتعامل مع السلطة الفلسطينية وغزة وإيران؟",
-     "title_en": "What Is Eisenkot's Plan for Palestinian Authority, Gaza, and Iran?",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_44338121fb9f0078",
-     "url": "https://www.aljazeera.net/politics/2026/12/9/%d9%81%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d8%b9%d8%b1%d8%a7%d9%82%d8%ac%d9%8a-%d9%81%d9%8a-%d8%a3%d8%b1%d8%a8%d9%8a%d9%84-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%aa%d8%ad%d8%b1%d9%83?traffic_source=rss",
-     "source_name": "الجزيرة نت",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-09T14:23+00:00",
-     "title": "فيدان وعراقجي في أربيل.. لماذا يتحرك الجاران على خط بغداد والإقليم؟",
+     "observed_at": "2026-12-10T07:20+00:00",
+     "title": "منها حروب إيران وغزة ولبنان... 7 تحديات أمام آيزنكوت",
      "title_en": "",
      "dataset": "osint"
     },
     {
-     "id": "ev_50d298779ec547c5",
-     "url": "https://www.bbc.com/persian/articles/cqj6lpp037wxo?at_medium=RSS&at_campaign=rss",
+     "id": "ev_10619c515c09814f",
+     "url": "https://www.bbc.com/persian/articles/c84gn55xl1eko?at_medium=RSS&at_campaign=rss",
      "source_name": "بي بي سي فارسي",
      "source_grade": "حسن",
-     "observed_at": "2026-12-09T17:13+00:00",
-     "title": "أزمة الطاقة في إيران؛ إغلاق عام لتوفير استهلاك الوقود",
-     "title_en": "Energy Crisis in Iran: Nationwide Shutdown to Conserve Fuel",
+     "observed_at": "2026-12-10T06:24+00:00",
+     "title": "اضطراب حسابات الانتخابات الفرنسية؛ من هو عمدة كان اليميني ولماذا يشعر مارين لوبان وميلانشون بالقلق بشأنه؟",
+     "title_en": "French Election Calculations Upended: Who Is Cannes' Right-Wing Mayor and Why Are Le Pen and Mélenchon Concerned?",
      "dataset": "osint"
     },
     {
-     "id": "ev_512104746015ca3a",
-     "url": "https://www.iranintl.com/202612099946",
+     "id": "ev_11f65ac16764f31c",
+     "url": "https://www.iranintl.com/202612109226",
      "source_name": "إيران إنترناشونال",
      "source_grade": "حسن",
-     "observed_at": "2026-12-09T15:50+00:00",
-     "title": "غول غهر 0-0 المحرق البحريني؛ بلا فوز وبلا أهداف.. نهاية مشوار رحمتي في آسيا",
-     "title_en": "Gol Gohar 0-0 Al-Muharraq: Winless and Goal-Free, Rahmati's Asian Campaign Ends",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_615b0ac390f81734",
-     "url": "https://www.iranintl.com/202612090660",
-     "source_name": "إيران إنترناشونال",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-09T17:45+00:00",
-     "title": "مع اتساع احتجاجات المؤيدين، الرئيس والجيش اللبناني يحذران حزب الله",
-     "title_en": "As Pro-Hezbollah Protests Spread, Lebanese President and Military Issue Warnings to Group",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_6f7777c3e2f5ac6e",
-     "url": "https://www.bbc.com/arabic/articles/c60qj24l24pzo?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي عربي",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-09T14:12+00:00",
-     "title": "إيران تعلن إغلاقاً عامّاً بسبب تفشي الإنفلونزا ونقص الوقود",
+     "observed_at": "2026-12-10T04:05+00:00",
+     "title": "قائد سنتكوم كان يرى الانتفاضة الشعبية السيناريو الأقل احتمالاً قبل الحرب مع إيران",
      "title_en": "",
      "dataset": "osint"
     },
     {
-     "id": "ev_f400e89b4d9f2389",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/09/iran-public-sector-shutdown",
-     "source_name": "CNN بالعربية",
+     "id": "ev_2508a9c95ad680ae",
+     "url": "https://www.aljazeera.net/news/2026/12/10/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%b3%d8%b1%d9%8a%d8%a9-%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%83%d9%88%d8%a8%d8%b1-%d8%ad%d8%b0%d8%b1-%d9%81%d8%b1%d9%8a%d9%82?traffic_source=rss",
+     "source_name": "الجزيرة نت",
      "source_grade": "حسن",
-     "observed_at": "2026-12-09T15:20+00:00",
-     "title": "إيران تفرض إغلاقاً عاماً وسط نقص الطاقة وتصاعد ضغوط أمريكا الاقتصادية",
+     "observed_at": "2026-12-10T04:27+00:00",
+     "title": "رسالة سرية قبل الحرب.. كوبر حذر فريق ترمب من \"موقف سيئ\" في إيران",
      "title_en": "",
      "dataset": "osint"
     },
     {
-     "id": "ev_ffdff3eedb8a9005",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/20261209-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B9%D8%A7%D9%85-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D8%B2%D9%85%D8%A9-%D8%B7%D8%A7%D9%82%D8%A9-%D8%BA%D8%A7%D8%B2-%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D9%88%D9%82%D9%88%D8%AF-%D9%86%D9%81%D8%B7-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
-     "source_name": "فرانس ٢٤ عربي",
+     "id": "ev_32f38ff91b216e93",
+     "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQMTJxVm01bnNHSFNqZExDSmhzYUFKV2dQdWdMUmFfWm5pS25qOFU3b2tCSG5TTmVVSExiNVlkNm9QcmhGRk5yTW5xNmx6WVlrRl9pOWRmYjNQQmo4anVSYU1JRG93MS1fdml6T1Z1Y0ZsNGgycW9ZbGoxeUgyNVRNNnRrMlBWTUVaRkZ0WV9zM052cG84NWpDNHVaSkVxd21tQzZFRjZuQ0FNOUw0SkJLVWp6ZGdKQWNPRjlFbDNDZkQ3ZXluSnUtdEJOMWpiMzRZak5fa2FlR0UxVHNiUHRobE9pOFNWZjk2emhzb083RmkwTnRlbXcyNmF4a19zQ2xNVVYxOTdUeDlpb2FLckx3TVNfZVVqOWpRY0hJS1o0cVdDQlRmZXZNWTN5MnJUUjJVdWxwbElQaWVXSVpFX25OVmhZQUlkMmI4WVZsX2FpekR1WEF5LW9jOFFNWnU3M3l2QWtEQUo3bGQ0VHllaGtWQTFvQXdTUVEyY0HSAf8CQVVfeXFMTkY3ZUhKa0pRNXFjLUVtVTNLYmpmeHRuZGwwbmJRVUQteE9KSElyRl9OOWZzNkFrWFF5WGV6NkdkbWpKbkY4eUtCUXJhbW8xQ2VVV002Ukw4M3RWOFNvbkpvVXNpVW91OWVMTzVYZHBfYTUwQWJOY1pKRmtVMlQteFpUSHNHOXRCMXVSQXlpQ1UzRTJaVXdkMEpORUVuOTZwTWV0bWlrOG80Y185X1I4V0dpUjc1ejlXWjh2MTExMEZ4LXZMU2RzSzg0N3lKRmIwVFB4NFZWNm8teG1IcXFaaVYxeGtjUjlDSm1mck1FS2FFS3d5bHVTSkR2X29saEVIZ0JJRXlnOUVhN1REazRSQ0ZWbnNzRFIydmRFamJON3VTZTFrbXVsMDJOMEVoYmJQNnQzM1FwX19ZS0tYRVNRU2V4MU90ZUZYNEU0c1R2WEppQnlla3RpV050NVRmZTFTNm44RVI3UTZTd01iN1hRNHhmSmFoRml1eGVLX3JsNkk?oc=5",
+     "source_name": "سكاي نيوز عربية",
      "source_grade": "حسن",
-     "observed_at": "2026-12-09T17:06+00:00",
-     "title": "إغلاق عام في إيران بسبب أزمة الطاقة... هل يحقق الحصار الاقتصادي ضد طهران ما فشلت فيه الحرب؟",
+     "observed_at": "2026-12-10T07:19+00:00",
+     "title": "من غزة إلى إيران.. 5 ملفات تنتظر آيزنكوت على طاولة ترامب",
+     "title_en": "From Gaza to Iran: 5 Key Files Await Eisenkot on Trump's Desk",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_7db9e4f81ea34336",
+     "url": "https://www.skynewsarabia.com/world/1910264-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B5%D9%88%D9%85%D8%A7-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1",
+     "source_name": "سكاي نيوز عربية",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T07:20+00:00",
+     "title": "إيران تحت ضغط الطاقة والعقوبات.. صوما يرجح الانهيار",
+     "title_en": "",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_98773f2879be5b39",
+     "url": "https://www.bbc.com/persian/articles/c6wyrzkkzeygo?at_medium=RSS&at_campaign=rss",
+     "source_name": "بي بي سي فارسي",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T05:21+00:00",
+     "title": "لماذا نخاف من قطار الموت ونركبه مجدداً؟",
+     "title_en": "Why Do We Fear Roller Coasters Yet Ride Them Again?",
+     "dataset": "osint"
+    },
+    {
+     "id": "ev_9efd0ddf775ce5d2",
+     "url": "https://www.iranintl.com/202612106185",
+     "source_name": "إيران إنترناشونال",
+     "source_grade": "حسن",
+     "observed_at": "2026-12-10T03:29+00:00",
+     "title": "هجمات سيبرانية بالذكاء الاصطناعي تستهدف أنظمة تأمين البطالة في 17 ولاية أمريكية",
      "title_en": "",
      "dataset": "osint"
     }
@@ -910,57 +907,7 @@
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-08-29T23:02+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
-  },
-  {
-   "id": "sig_c2b2530e95cae4b8",
-   "type": "ai-research-trend",
-   "title": "AI research concentration: robotics",
-   "title_en": "AI research concentration: robotics",
-   "summary": "A repeated research topic is present in recent attributed paper records.",
-   "observed_at": "2026-12-07T00:00",
-   "observed_facts": [
-    "2 recent papers in the SANAD paper feed match the deterministic topic vocabulary."
-   ],
-   "assessment": "A repeated research topic is present in recent attributed paper records.",
-   "inference": "This is a publication-feed concentration, not a claim of field-wide consensus or impact.",
-   "uncertainty": "Topic assignment is keyword-based and the feed is not an exhaustive literature review.",
-   "confidence": 0.65,
-   "severity": "info",
-   "countries": [],
-   "sectors": [
-    "technology"
-   ],
-   "topics": [
-    "artificial-intelligence",
-    "robotics"
-   ],
-   "evidence": [
-    {
-     "id": "ev_6b75e74de07c78ff",
-     "url": "https://huggingface.co/papers/2612.11416",
-     "source_name": "Hugging Face Papers",
-     "source_grade": "",
-     "observed_at": "2026-12-07T00:00",
-     "title": "VLX-Decide: نموذج \"النظام الأول\" للوكلاء متعددي الوسائط عبر البيئات الرقمية والمادية",
-     "title_en": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
-     "dataset": "papers"
-    },
-    {
-     "id": "ev_d2a12a58edf8bf35",
-     "url": "https://huggingface.co/papers/2612.11873",
-     "source_name": "Hugging Face Papers",
-     "source_grade": "",
-     "observed_at": "2026-12-07T00:00",
-     "title": "مسح لطرق تعظيم القيمة المتوقعة لتحسين السياسات في التعلم المعزز العميق",
-     "title_en": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
-     "dataset": "papers"
-    }
-   ],
-   "contradictions": [],
-   "event_ids": [],
-   "created_at": "2026-12-08T19:20+00:00",
-   "updated_at": "2026-12-09T16:02+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   },
   {
    "id": "sig_c4aa304287325e90",
@@ -968,7 +915,7 @@
    "title": "Watch term active: ناقلة",
    "title_en": "Watch term active: tanker",
    "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
+   "observed_at": "2026-12-10T07:53+00:00",
    "observed_facts": [
     "3 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 62."
    ],
@@ -1002,69 +949,12 @@
      "title": "قطر تدين استهداف ناقلة غاز طبيعي تابعة لها، و طهران تعلن احتراق أربع ناقلات نفط في هرمز",
      "title_en": "Qatar Condemns Attack on LNG Tanker; Tehran Reports Four Oil Tankers Aflame in Hormuz",
      "dataset": "osint"
-    },
-    {
-     "id": "ev_f4ddc115558d4f65",
-     "url": "https://www.skynewsarabia.com/middle-east/1909375-%D8%B3%D9%86%D8%AA%D9%83%D9%88%D9%85-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AD%D8%A7%D9%88%D9%84%D8%AA-%D8%AE%D8%B1%D9%82-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-     "source_name": "سكاي نيوز عربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T01:40+00:00",
-     "title": "سنتكوم تعلن استهداف ناقلة تجارية حاولت خرق حصار إيران",
-     "title_en": "",
-     "dataset": "osint"
     }
    ],
    "contradictions": [],
    "event_ids": [],
    "created_at": "2026-12-09T18:15+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
-  },
-  {
-   "id": "sig_d16a97b1c2740ac8",
-   "type": "watchlist-match",
-   "title": "Watch term active: #هرمز",
-   "title_en": "Watch term active: #Hormuz",
-   "summary": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "observed_at": "2026-12-09T18:15+00:00",
-   "observed_facts": [
-    "2 graded SANAD hit(s) and 8 attributable open-news hit(s); heat 52."
-   ],
-   "assessment": "The configured public watch term met the minimum graded-hit and heat thresholds.",
-   "inference": "Term matching indicates attention, not intent, coordination, or threat.",
-   "uncertainty": "Keyword matching can include unrelated uses of the same term.",
-   "confidence": 0.7,
-   "severity": "info",
-   "countries": [],
-   "sectors": [],
-   "topics": [
-    "ملاحة"
-   ],
-   "evidence": [
-    {
-     "id": "ev_82fdb02dfd24e8ae",
-     "url": "https://www.bbc.com/arabic/articles/cwlym0pgn290o?at_medium=RSS&at_campaign=rss",
-     "source_name": "بي بي سي عربي",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-08T08:00+00:00",
-     "title": "قطر تدين استهداف ناقلة غاز طبيعي تابعة لها، و طهران تعلن احتراق أربع ناقلات نفط في هرمز",
-     "title_en": "Qatar Condemns Attack on LNG Tanker; Tehran Reports Four Oil Tankers Aflame in Hormuz",
-     "dataset": "osint"
-    },
-    {
-     "id": "ev_91e942c3ad4d2f8d",
-     "url": "https://www.skynewsarabia.com/world/1909633-%D9%81%D8%A7%D9%86%D8%B3-%D9%8A%D8%B9%D9%84%D9%82-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D9%82%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
-     "source_name": "سكاي نيوز عربية",
-     "source_grade": "حسن",
-     "observed_at": "2026-12-07T19:43+00:00",
-     "title": "فانس يعلق على سقوط مقاتلة \"إف-16\" قرب مضيق هرمز",
-     "title_en": "",
-     "dataset": "osint"
-    }
-   ],
-   "contradictions": [],
-   "event_ids": [],
-   "created_at": "2026-11-30T11:09+00:00",
-   "updated_at": "2026-12-09T18:15+00:00"
+   "updated_at": "2026-12-10T07:53+00:00"
   }
  ]
 }
