@@ -1,105 +1,104 @@
 {
- "updated": "2026-12-10T07:53+00:00",
+ "updated": "2026-12-11T01:08+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.07627",
-   "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
-   "abstract": "A key question in visual world modeling is how to represent objects to predict their motion and interactions. Many object-centric world models encode geometry implicitly in learned slots or estimate explicit geometric attributes with learned encoders. We introduce MaskWM, an object-centric world model that constructs one state for each tracked object from the masks of a frozen segmentation model. Each state combines explicit 5D geometry computed from the moments of the object's mask, capturing center, size, orientation, and elongation, with appearance features pooled within the same mask from ",
+   "id": "2612.15016",
+   "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+   "abstract": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. ",
    "authors": [
-    "Kyungrae Kang",
-    "Hyunuk Shin",
-    "Dongwon Kim",
-    "Suha Kwak"
+    "Nemo Lv",
+    "Rio Yang",
+    "Nolan Ho",
+    "Steven Chiang"
    ],
-   "link": "https://huggingface.co/papers/2612.07627",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-04T00:00",
-   "title_ar": "MaskWM: نمذجة العالم المتمحورة حول الكائنات عبر هندسة مشتقة من الأقنعة",
-   "summary_ar": "يتمثل أحد الأسئلة الأساسية في نمذجة العالم البصري في كيفية تمثيل الكائنات للتنبؤ بحركتها وتفاعلاتها، حيث تُشفّر نماذج عديدة الهندسة ضمنيًا في خانات مُتعلَّمة أو تُقدّر سمات هندسية صريحة بمشفرات مُتعلَّمة. نُقدّم MaskWM، وهو نموذج عالم متمحور حول الكائنات."
-  },
-  {
-   "id": "2612.12549",
-   "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
-   "abstract": "Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step diffusion into one- or few-step generators. To better understand the distillation mechanism, we analyze U-Net/DiT weight changes between one-step image generators and their multi-step teacher counterparts. Our analysis reveals that changes in weight direction far exceed those in weight norm and exhibit a low-rank structure, suggesting that direction is a key factor in distillation. We further observe s",
-   "authors": [
-    "Lei Wang",
-    "Dong Xiang",
-    "Senmao Li",
-    "Yunlong Xi"
-   ],
-   "link": "https://huggingface.co/papers/2612.12549",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-08T00:00",
-   "title_ar": "WaDi: التقطير المدرك لاتجاه الأوزان للتوليد البصري قليل الخطوات",
-   "summary_ar": "على الرغم من الأداء المبهر لنماذج الانتشار في توليد الصور والفيديو، إلا أن الاستدلال البطيء يحد من نشرها العملي. تُسرّع الأعمال الحديثة الاستدلال عبر تقطير الانتشار متعدد الخطوات إلى مُولّدات ذات خطوة واحدة أو خطوات قليلة، ولفهم آلية التقطير بشكل أفضل نقوم بتحليل U."
-  },
-  {
-   "id": "2612.08720",
-   "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
-   "abstract": "Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that fluency does not guarantee faithfulness. We evaluate an inherited write-back channel as a causal check by encoding contrasting English descriptions through the NLA reconstructor, injecting their difference, and testing refusal against matched controls. On Qwen2.5-7B-Instruct, two human-authored sentences move refusal at layer 20 (median ρ= +0.612) and layer 21 (+0.412, zero degenerate outputs), whereas placebos and ActAdd read +0.000. Writing back a direction built from the NLA's",
-   "authors": [
-    "Ruqiya Bin Safi"
-   ],
-   "link": "https://huggingface.co/papers/2612.08720",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-05T00:00",
-   "title_ar": "القراءة والكتابة: اختبار اللغة الطبيعية كقناة سببية للرفض",
-   "summary_ar": "تُترجم المشفرات التلقائية للغة الطبيعية (NLAs) التنشيطات الداخلية إلى لغة إنجليزية فصيحة، إلا أن عمليات التدقيق السابقة تُظهر أن الفصاحة لا تضمن الأمانة. نُقيّم قناة إعادة كتابة موروثة كفحص سببي من خلال ترميز أوصاف إنجليزية متباينة عبر مُعيد بناء NLA، وحقنها."
-  },
-  {
-   "id": "2612.03679",
-   "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
-   "abstract": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, existing approaches struggle to harmonize these aspects, relying either on heuristic supervision or on large language models (LLMs), which fail to serve sufficient compression and incur considerable latency overhead. In this paper, we introduce LEAN, a lightweight, goal-aligned context compression frame",
-   "authors": [
-    "Seungyoon Lee",
-    "Seongtae Hong",
-    "Sungbin Han",
-    "Jungseob Lee"
-   ],
-   "link": "https://huggingface.co/papers/2612.03679",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-02T00:00",
-   "title_ar": "LEAN: استخراج خفيف الوزن للأدلة لضغط السياق المتقدم عبر التدريب المتوافق مع الهدف",
-   "summary_ar": "يتطلب الضغط الفعال للسياق في التوليد المعزز بالاسترجاع (RAG) موازنة دقيقة بين ثلاثة أهداف متنافسة: الحفاظ على الأدلة لتوليد إجابات دقيقة، وتحقيق خفض كبير في السياق، وتقليل زمن الانتقال الناتج عن عملية الضغط. ومع ذلك، فإن النماذج الحالية."
-  },
-  {
-   "id": "2612.15485",
-   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
-   "abstract": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, pe",
-   "authors": [
-    "Yeji Choi",
-    "Paul Hyunbin Cho",
-    "Claire Kim",
-    "Jaewon Min"
-   ],
-   "link": "https://huggingface.co/papers/2612.15485",
+   "link": "https://huggingface.co/papers/2612.15016",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-09T00:00",
-   "title_ar": "DiFF3R: إعادة بناء ثلاثية الأبعاد بتغذية أمامية وخالية من المشتتات عبر استكمال الميزات بين المشاهد",
-   "summary_ar": "تهدف إعادة البناء ثلاثية الأبعاد الخالية من المشتتات إلى استعادة المشاهد الثابتة من صور ملتقطة عفوياً حيث تتسبب الكائنات العابرة، أو المشتتات، في حدوث انسدادات. تُرشّح الأساليب الحالية المشتتات، إما كقيم شاذة أثناء التحسين لكل مشهد مما يتطلب التقاطات كثيفة، أو كثقة منخفضة."
+   "title_ar": "تدريب Multi-LoRA: المزامنة هي كل ما لا تحتاجه الأجهزة",
+   "summary_ar": "يقوم الضبط الدقيق المتزامن عبر تقنية LoRA بتجميع جلسات المستأجرين المستقلة عبر نموذج مشترك، ومع ذلك تتوقف أنظمة multi-LoRA الحالية عبر وحدات معالجة الرسومات عند أعباء العمل المتصلة بالإنترنت. يترك توازي خطوط الأنابيب فقاعات بسبب إسقاط المفردات الثقيل في المرحلة النهائية واختلاف أطوال التسلسلات، في حين أن توازي البيانات المجزأة يعاني بدوره."
   },
   {
-   "id": "2611.41415",
-   "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
-   "abstract": "Perceiving 3D motion in live video calls for point tracking that responds to each frame as it arrives, without waiting for future observations. Many existing methods rely on offline full-video processing or multi-frame sliding windows, incurring lookahead latency or memory costs that grow with video length. We present StreamTAP3D, a streaming framework that tracks 3D query points from monocular RGB video strictly causally under a bounded memory budget. To capture temporal context, we introduce a hybrid long-short-term streaming memory that compresses long-term trajectory history into constant-",
+   "id": "2611.40627",
+   "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+   "abstract": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from ",
    "authors": [
-    "Zhuoyuan Li",
-    "Jiahao Lu",
-    "Andrea Emir Sevincel",
-    "Yanzhe Liang"
+    "Tianjun Gu",
+    "Shao Zeng",
+    "Ruixin Zhang",
+    "Chenghua Gong"
    ],
-   "link": "https://huggingface.co/papers/2611.41415",
+   "link": "https://huggingface.co/papers/2611.40627",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-11-30T00:00",
-   "title_ar": "StreamTAP3D: تتبع النقاط ثلاثية الأبعاد المتدفق بذاكرة هجينة",
-   "summary_ar": "يتطلب إدراك الحركة ثلاثية الأبعاد في الفيديو المباشر تتبعًا للنقاط يستجيب لكل إطار فور وصوله، دون انتظار الملاحظات المستقبلية. تعتمد العديد من الطرق الحالية على معالجة الفيديو الكامل دون اتصال بالإنترنت أو نوافذ منزلقة متعددة الإطارات، مما يُحمّل زمن انتقال للاستشراف المسبق أو تكاليف ذاكرة تتزايد مع الفيديو."
+   "title_ar": "باليمبسيست: تحسين الاعتقاد المكاني من خلال وكلاء ذاتيي التطور",
+   "summary_ar": "يتطلب الاستدلال المكاني من الفيديو دمج الملاحظات الجزئية عبر الزمن وزوايا الرؤية المختلفة؛ إذ يمكن أن تؤثر الكائنات المفقودة والتسميات غير الصحيحة في العالم الأولي على إجابات متعددة حول المشهد نفسه. نقدم \"باليمبسيست\"، وهو وكيل يبني عالمًا مكانيًا قابلاً للتنفيذ قبل تلقي أي مدخلات."
+  },
+  {
+   "id": "2612.04135",
+   "title": "Behavioral Hijacking of World Models",
+   "abstract": "Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet they can generate visually coherent futures that deviate from the conditioning instructions or control actions. We study targeted behavioral hijacking, in which an attacker exploits this vulnerability by altering only the initial observation with an imperceptible perturbation to induce an attacker-specified behavior, while the model weights and the original instruction or action sequence remain unchanged. We propose SPiCA (Semantic-Pixel Cascaded Attack), a two",
+   "authors": [
+    "Shaoyang Zhang",
+    "Haoran Dai",
+    "Zhixin Liu",
+    "Boming Zhang"
+   ],
+   "link": "https://huggingface.co/papers/2612.04135",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-02T00:00",
+   "title_ar": "الاختطاف السلوكي لنماذج العالم",
+   "summary_ar": "أظهرت نماذج العالم التوليدية للفيديو قدرات ملحوظة في توليف مقاطع فيديو واقعية ومعقولة فيزيائيًا، ومع ذلك يمكنها توليد سيناريوهات مستقبلية متماسكة بصريًا ولكنها تنحرف عن تعليمات التكييف أو إجراءات التحكم. نحن ندرس الاختطاف السلوكي المستهدف الذي يقوم فيه طرف ما بالتأثير على النموذج."
+  },
+  {
+   "id": "2612.14093",
+   "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+   "abstract": "Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time Signals store unbounded latent direct and propagated accumulators with exact half-life decay, bounded tanh readout, bi-temporal and hub-safe ripples, ",
+   "authors": [
+    "Chandan Rajah"
+   ],
+   "link": "https://huggingface.co/papers/2612.14093",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-08T00:00",
+   "title_ar": "ذاكرة حية ومحكومة للوكلاء في PostgreSQL (ما بعد Graph-RAG) - إشارات متلاشية في الوقت المستمر، وتراكبات المفاهيم، وأنطولوجيات ذاتية التدقيق",
+   "summary_ar": "تفشل ذاكرة الوكيل طويلة الأمد بعد الفهرسة وليس فقط أثناء الاسترداد؛ حيث تصبح المصادر قديمة أو تُسحب، وتربط الكيانات المشتركة بين حقب متضاربة، وتفقد الرسوم البيانية المسطحة للكيانات البنية الموضوعية، وتنجرف المخططات دون رادع. تمحو عمليات الكتابة الفوقية التدميرية الاستدعاء التاريخي، بينما تكسر عمليات الحذف عبر SQL مبادئ الوصول."
+  },
+  {
+   "id": "2612.12407",
+   "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+   "abstract": "Given an input X, a large language model (LLM) outputs the probability P(Y mid X) that an output Y will follow. An LLM uses such probabilities to generate text, and a user may interpret a high probability as confidence that the output is correct. Yet P(Y mid X) can be high even when X is not relevant to the truth of Y. Confirmation theory treats probability and relevance as two dimensions of argument strength. We adapt a relevance measure for LLMs and ask two questions: (1) Does the relevance score R(Y, X) distinguish sound arguments from unsound ones better than probability P(Y mid X)? Sound ",
+   "authors": [
+    "Germans Savcisens",
+    "Branden Fitelson",
+    "Tina Eliassi-Rad"
+   ],
+   "link": "https://huggingface.co/papers/2612.12407",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-08T00:00",
+   "title_ar": "قوة الحجة على نطاق واسع: الملاءمة البايزية مقابل الاحتمال الشرطي في النماذج اللغوية الكبيرة",
+   "summary_ar": "عند إعطاء مدخل X، يُخرج النموذج اللغوي الكبير الاحتمال P(Y|X) بأن يتبعه المخرج Y، ويستخدم النموذج مثل هذه الاحتمالات لتوليد النص، وقد يفسر المستخدم الاحتمال العالي كدليل على صحة المخرج. ومع ذلك، يمكن أن يكون P(Y|X) مرتفعًا حتى عندما لا يكون المدخل X ذا صلة بالموضوع."
+  },
+  {
+   "id": "2612.08438",
+   "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+   "abstract": "Sparse-view 3D Gaussian splatting (3DGS) renders often suffer from floaters, blur, and missing geometry. Diffusion models adapted to refine 3DGS renders can mitigate such artifacts. However, refiners built on single-view or video diffusion models lack explicit geometric supervision and can hallucinate content inconsistent with the training views. We introduce GeoFix, which instead refines renders in the latent space of a geometric foundation model trained on multi-view 3D reconstruction tasks. This provides a geometry-aware representation for relating the degraded render to the training views.",
+   "authors": [
+    "Tanushree Banerjee",
+    "Inbum Park",
+    "Pranav Asthana",
+    "Abhinav Shrivastava"
+   ],
+   "link": "https://huggingface.co/papers/2612.08438",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-08T00:00",
+   "title_ar": "GeoFix: إصلاح تصييرات التوزيع الغاوسي ثلاثي الأبعاد متناثر المشاهد باستخدام الانتشار الهندسي متعدد المشاهد",
+   "summary_ar": "غالبًا ما تعاني تصييرات التوزيع الغاوسي ثلاثي الأبعاد (3DGS) من المشاهد المتناثرة من عوائق بصرية، وتشويش، وهندسة مفقودة، ويمكن لنماذج الانتشار المعدلة لتحسين هذه التصييرات التخفيف من هذه العيوب. ومع ذلك، تفتقر أدوات التحسين المبنية على نماذج انتشار المشهد الفردي أو الفيديو إلى الإشراف الهندسي الصريح ويمكن أن تولد هلوسات."
   }
  ],
  "n": 6
