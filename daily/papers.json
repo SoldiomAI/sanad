@@ -1,104 +1,108 @@
 {
- "updated": "2026-12-11T01:08+00:00",
+ "updated": "2026-12-11T16:58+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.15016",
-   "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
-   "abstract": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. ",
+   "id": "2612.17284",
+   "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+   "abstract": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectati",
    "authors": [
-    "Nemo Lv",
-    "Rio Yang",
-    "Nolan Ho",
-    "Steven Chiang"
+    "Jessica Bader",
+    "Mateusz Pach",
+    "Serge Belongie",
+    "Bartosz Zieliński"
    ],
-   "link": "https://huggingface.co/papers/2612.15016",
+   "link": "https://huggingface.co/papers/2612.17284",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-09T00:00",
-   "title_ar": "تدريب Multi-LoRA: المزامنة هي كل ما لا تحتاجه الأجهزة",
-   "summary_ar": "يقوم الضبط الدقيق المتزامن عبر تقنية LoRA بتجميع جلسات المستأجرين المستقلة عبر نموذج مشترك، ومع ذلك تتوقف أنظمة multi-LoRA الحالية عبر وحدات معالجة الرسومات عند أعباء العمل المتصلة بالإنترنت. يترك توازي خطوط الأنابيب فقاعات بسبب إسقاط المفردات الثقيل في المرحلة النهائية واختلاف أطوال التسلسلات، في حين أن توازي البيانات المجزأة يعاني بدوره."
+   "published": "2026-12-10T00:00",
+   "title_ar": "ينبغي لنماذج الفيديو والعالم أن تفهم سهم الزمن، لكن يمكنها الغش سرًا باستخدام تشوهات الضغط بدلاً من ذلك",
+   "summary_ar": "يُعد تحديد ما إذا كان الفيديو يعمل للأمام أو للخلف (سهم الزمن) اختبارًا طبيعيًا للفهم الزمني في نماذج الفيديو ونماذج العالم. نعيد النظر في تقييمات سهم الزمن ونكشف أن تشوهات ترميز الفيديو غير المتماثلة تظل باقية في مقاطع الفيديو وتضميناتها، مما يوفر طرقًا مختصرة للحل."
   },
   {
-   "id": "2611.40627",
-   "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
-   "abstract": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from ",
+   "id": "2611.38678",
+   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+   "abstract": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself",
    "authors": [
-    "Tianjun Gu",
-    "Shao Zeng",
-    "Ruixin Zhang",
-    "Chenghua Gong"
+    "Jingyang Ou",
+    "Ziheng Chen",
+    "Hongzhou Zhu",
+    "Liangyu Yuan"
    ],
-   "link": "https://huggingface.co/papers/2611.40627",
+   "link": "https://huggingface.co/papers/2611.38678",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-30T00:00",
-   "title_ar": "باليمبسيست: تحسين الاعتقاد المكاني من خلال وكلاء ذاتيي التطور",
-   "summary_ar": "يتطلب الاستدلال المكاني من الفيديو دمج الملاحظات الجزئية عبر الزمن وزوايا الرؤية المختلفة؛ إذ يمكن أن تؤثر الكائنات المفقودة والتسميات غير الصحيحة في العالم الأولي على إجابات متعددة حول المشهد نفسه. نقدم \"باليمبسيست\"، وهو وكيل يبني عالمًا مكانيًا قابلاً للتنفيذ قبل تلقي أي مدخلات."
+   "published": "2026-11-28T00:00",
+   "title_ar": "الإجبار الذاتي السببي: المعلمون السببيون يتفوقون على المعلمين ثنائيي الاتجاه في تقطير نماذج الفيديو التفاعلية",
+   "summary_ar": "تُقطَّر نماذج العالم التوليدية التراجعية للفيديو ذات الخطوات القليلة الحالية غالبًا باستخدام تقطير مطابقة التوزيع من معلمين ثنائيي الاتجاه، والذين لا يتطابقون معماريًا مع طلابهم السببيين. يتجنب المعلمون السببيون عدم التطابق هذا، ومع ذلك فقد أنتجوا حتى الآن طلابًا أضعف."
   },
   {
-   "id": "2612.04135",
-   "title": "Behavioral Hijacking of World Models",
-   "abstract": "Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet they can generate visually coherent futures that deviate from the conditioning instructions or control actions. We study targeted behavioral hijacking, in which an attacker exploits this vulnerability by altering only the initial observation with an imperceptible perturbation to induce an attacker-specified behavior, while the model weights and the original instruction or action sequence remain unchanged. We propose SPiCA (Semantic-Pixel Cascaded Attack), a two",
+   "id": "2612.15931",
+   "title": "How to Train a Frontier LLM-based ASR Model",
+   "abstract": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of",
    "authors": [
-    "Shaoyang Zhang",
-    "Haoran Dai",
-    "Zhixin Liu",
-    "Boming Zhang"
+    "Shiladitya Dutta",
+    "Zakaria Aldeneh",
+    "Shaoen Qin",
+    "Loren Lugosch"
    ],
-   "link": "https://huggingface.co/papers/2612.04135",
+   "link": "https://huggingface.co/papers/2612.15931",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-02T00:00",
-   "title_ar": "الاختطاف السلوكي لنماذج العالم",
-   "summary_ar": "أظهرت نماذج العالم التوليدية للفيديو قدرات ملحوظة في توليف مقاطع فيديو واقعية ومعقولة فيزيائيًا، ومع ذلك يمكنها توليد سيناريوهات مستقبلية متماسكة بصريًا ولكنها تنحرف عن تعليمات التكييف أو إجراءات التحكم. نحن ندرس الاختطاف السلوكي المستهدف الذي يقوم فيه طرف ما بالتأثير على النموذج."
+   "published": "2026-12-10T00:00",
+   "title_ar": "كيفية تدريب نموذج رائد للتعرف الآلي على الكلام قائم على النماذج اللغوية الكبيرة",
+   "summary_ar": "تهيمن على لوحات الصدارة العامة للتعرف الآلي على الكلام أنظمةٌ تربط مشفرًا صوتيًا بنموذج لغوي كبير مدرب مسبقًا. وتعكس مراحل تدريب هذه النماذج مراحل تدريب النماذج اللغوية الكبيرة: التدريب المسبق، والضبط الدقيق الخاضع للإشراف، والتعلم المعزز."
   },
   {
-   "id": "2612.14093",
-   "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
-   "abstract": "Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time Signals store unbounded latent direct and propagated accumulators with exact half-life decay, bounded tanh readout, bi-temporal and hub-safe ripples, ",
+   "id": "2612.16508",
+   "title": "Flow Model Post-Training as Representation Distribution Matching",
+   "abstract": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients. In embodied control, it compares actions sampled at the same visited state. Across diverse tasks and base models in visual generation and e",
    "authors": [
-    "Chandan Rajah"
+    "Lan Feng",
+    "Peter Karkus",
+    "Maximilian Igl",
+    "Yuxiao Chen"
    ],
-   "link": "https://huggingface.co/papers/2612.14093",
+   "link": "https://huggingface.co/papers/2612.16508",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-10T00:00",
+   "title_ar": "ما بعد تدريب نماذج التدفق كمطابقة لتوزيع التمثيل",
+   "summary_ar": "غالبًا ما تُدرَّب نماذج التدفق في مرحلة ما بعد التدريب باستخدام مكافآت غير قابلة للاشتقاق، وتتجاهل معظم الطرق العلاقات بين العينات عبر وزنها بشكل مستقل أو تحريك مجموعة في اتجاه متوسط واحد. نقترح FlowRDM، وهو إطار عمل موحد يصيغ مرحلة ما بعد تدريب نماذج التدفق كمطابقة لتوزيع التمثيل."
+  },
+  {
+   "id": "2612.13194",
+   "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+   "abstract": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene optimization, and therefore retexture the input rather than redraw it in the style. We present TokenBrush, a feed-forward model that redraws a 3D Gaussian avatar in a chosen artistic style in a single pass. To restyle an avatar without losing its identity, it uses token modulation: a pretrained 3D Gaus",
+   "authors": [
+    "Wangze Xu",
+    "Yifan Zhan",
+    "Yifei Liu",
+    "Junfeng Lyu"
+   ],
+   "link": "https://huggingface.co/papers/2612.13194",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-08T00:00",
-   "title_ar": "ذاكرة حية ومحكومة للوكلاء في PostgreSQL (ما بعد Graph-RAG) - إشارات متلاشية في الوقت المستمر، وتراكبات المفاهيم، وأنطولوجيات ذاتية التدقيق",
-   "summary_ar": "تفشل ذاكرة الوكيل طويلة الأمد بعد الفهرسة وليس فقط أثناء الاسترداد؛ حيث تصبح المصادر قديمة أو تُسحب، وتربط الكيانات المشتركة بين حقب متضاربة، وتفقد الرسوم البيانية المسطحة للكيانات البنية الموضوعية، وتنجرف المخططات دون رادع. تمحو عمليات الكتابة الفوقية التدميرية الاستدعاء التاريخي، بينما تكسر عمليات الحذف عبر SQL مبادئ الوصول."
+   "title_ar": "TokenBrush: إضفاء الأسلوب على الصور الرمزية الغوسية بالتغذية الأمامية عبر تعديل الرموز",
+   "summary_ar": "مع سهولة الحصول على صور رمزية غوسية ثلاثية الأبعاد واقعية، يتزايد الطلب على تقديمها بأساليب فنية متنوعة للألعاب والأفلام والحضور عن بعد. تطابق معظم طرق نقل الأسلوب ثلاثية الأبعاد الحالية الميزات منخفضة المستوى لصورة أسلوب واحدة، وغالبًا ما يتم ذلك عبر تحسين مستهلك للوقت لكل مشهد."
   },
   {
-   "id": "2612.12407",
-   "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
-   "abstract": "Given an input X, a large language model (LLM) outputs the probability P(Y mid X) that an output Y will follow. An LLM uses such probabilities to generate text, and a user may interpret a high probability as confidence that the output is correct. Yet P(Y mid X) can be high even when X is not relevant to the truth of Y. Confirmation theory treats probability and relevance as two dimensions of argument strength. We adapt a relevance measure for LLMs and ask two questions: (1) Does the relevance score R(Y, X) distinguish sound arguments from unsound ones better than probability P(Y mid X)? Sound ",
+   "id": "2612.16694",
+   "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+   "abstract": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the predicted velocity with the velocity that would exactly reconstruct the source image, then discounting differences that would occur without an edit or are not spatially consistent. Since",
    "authors": [
-    "Germans Savcisens",
-    "Branden Fitelson",
-    "Tina Eliassi-Rad"
+    "Daneul Kim",
+    "Masato Ishii",
+    "Akio Hayakawa",
+    "Takashi Shibuya"
    ],
-   "link": "https://huggingface.co/papers/2612.12407",
+   "link": "https://huggingface.co/papers/2612.16694",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-08T00:00",
-   "title_ar": "قوة الحجة على نطاق واسع: الملاءمة البايزية مقابل الاحتمال الشرطي في النماذج اللغوية الكبيرة",
-   "summary_ar": "عند إعطاء مدخل X، يُخرج النموذج اللغوي الكبير الاحتمال P(Y|X) بأن يتبعه المخرج Y، ويستخدم النموذج مثل هذه الاحتمالات لتوليد النص، وقد يفسر المستخدم الاحتمال العالي كدليل على صحة المخرج. ومع ذلك، يمكن أن يكون P(Y|X) مرتفعًا حتى عندما لا يكون المدخل X ذا صلة بالموضوع."
-  },
-  {
-   "id": "2612.08438",
-   "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
-   "abstract": "Sparse-view 3D Gaussian splatting (3DGS) renders often suffer from floaters, blur, and missing geometry. Diffusion models adapted to refine 3DGS renders can mitigate such artifacts. However, refiners built on single-view or video diffusion models lack explicit geometric supervision and can hallucinate content inconsistent with the training views. We introduce GeoFix, which instead refines renders in the latent space of a geometric foundation model trained on multi-view 3D reconstruction tasks. This provides a geometry-aware representation for relating the degraded render to the training views.",
-   "authors": [
-    "Tanushree Banerjee",
-    "Inbum Park",
-    "Pranav Asthana",
-    "Abhinav Shrivastava"
-   ],
-   "link": "https://huggingface.co/papers/2612.08438",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-08T00:00",
-   "title_ar": "GeoFix: إصلاح تصييرات التوزيع الغاوسي ثلاثي الأبعاد متناثر المشاهد باستخدام الانتشار الهندسي متعدد المشاهد",
-   "summary_ar": "غالبًا ما تعاني تصييرات التوزيع الغاوسي ثلاثي الأبعاد (3DGS) من المشاهد المتناثرة من عوائق بصرية، وتشويش، وهندسة مفقودة، ويمكن لنماذج الانتشار المعدلة لتحسين هذه التصييرات التخفيف من هذه العيوب. ومع ذلك، تفتقر أدوات التحسين المبنية على نماذج انتشار المشهد الفردي أو الفيديو إلى الإشراف الهندسي الصريح ويمكن أن تولد هلوسات."
+   "published": "2026-12-10T00:00",
+   "title_ar": "عدّل ما يهم: استدلال متناثر واعٍ بالسياق للتحرير المرئي",
+   "summary_ar": "تعالج أدوات تحرير الصور المدربة مسبقًا كل رمز مميز للصورة في كل خطوة لإزالة التشويش، ونتيجة لذلك يكلف التعديل المحلي ما يعادل إعادة رسم كاملة. نقدم SLICE، والذي يشغّل أداة التحرير فقط على الرموز المميزة المختارة للتعديل وسياقها دون إعادة تدريب."
   }
  ],
  "n": 6
