@@ -1,108 +1,108 @@
 {
- "updated": "2026-12-13T14:12+00:00",
+ "updated": "2026-12-14T05:16+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.09231",
-   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-   "abstract": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, th",
+   "id": "2612.10413",
+   "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+   "abstract": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention ",
    "authors": [
-    "Jason Toskov",
-    "Oriol Barbany",
-    "Rishubh Singh",
-    "Jinya Sakurai"
+    "Daeun Lee",
+    "Minkyun Seo",
+    "Tiago Novello",
+    "Elisabetta Fedele"
    ],
-   "link": "https://huggingface.co/papers/2612.09231",
+   "link": "https://huggingface.co/papers/2612.10413",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-05T00:00",
-   "title_ar": "OmniDiMM: جسر يربط بين الأبعاد الأحادية والثنائية والثلاثية عبر نمذجة متعددة الوسائط من أي نوع إلى أي نوع",
-   "summary_ar": "على الرغم من أن العالم المادي ثلاثي الأبعاد مكانيًا، إلا أن النماذج الحالية متعددة الوسائط واسعة النطاق تُبنى غالباً حول وسائط أحادية وثنائية وثنائية ونصف الأبعاد. وللمضي نحو فهم أكثر اكتمالاً وقابلية للتنفيذ للواقع المادي، تبرز الحاجة إلى أساليب تنمذج وتُوَلِّد أصلياً عبر الوسائط الأحادية والثنائية والثلاثية."
+   "published": "2026-12-07T00:00",
+   "title_ar": "سوبر آرت: تفكيك الكائنات المفصلية باستخدام السطوح الرباعية الفائقة المتسقة",
+   "summary_ar": "يوفر التفكيك بالسطوح الرباعية الفائقة تمثيلات مدمجة وقابلة للتفسير للكائنات ثلاثية الأبعاد. استكشفت الأعمال الحديثة السطوح الرباعية الفائقة للنمذجة المشتركة لهندسة وحركة الكائنات المفصلية عبر التحسين لكل حالة، بينما تعالج الطرق التغذوية الحالية السحب النقطية."
   },
   {
-   "id": "2612.08451",
-   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-   "abstract": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem supports multiple historical representation levels, jointly optimizes memory fidelity and rewrite bo",
+   "id": "2612.17541",
+   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+   "abstract": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We ",
    "authors": [
-    "Hongjun Liu",
-    "Shuyu Chen",
-    "Kaiser Sun",
-    "Ruohao Li"
+    "Hyeongmin Lee",
+    "Seonghu Jeon",
+    "Sunghwan Hong",
+    "Jaeyoon Jung"
    ],
-   "link": "https://huggingface.co/papers/2612.08451",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-05T00:00",
-   "title_ar": "EffiMem: ذاكرة فعالة للوكيل متعدد الوسائط من خلال التحسين المشترك للدقة والذاكرة المؤقتة",
-   "summary_ar": "يعتمد الوكلاء متعدد الوسائط على الملاحظات البصرية التاريخية لدعم القرارات طويلة المدى، غير أن الاحتفاظ بهذه الأدلة يفرض تكاليف متزايدة في السياق وذاكرة التخزين المؤقت للقيم والمفاتيح والتنفيذ. وتتطلب الإدارة الفعالة للذاكرة الحفاظ على المعلومات ذات الصلة بالقرار بدقة مناسبة مع مراعاة هذه التكاليف."
-  },
-  {
-   "id": "2612.14114",
-   "title": "Preserving Task Principles in Recursive Self-Play",
-   "abstract": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Re",
-   "authors": [
-    "Runsheng Yu",
-    "Shuxin Zhuang",
-    "Zhuoyang Song",
-    "Yanchen Deng"
-   ],
-   "link": "https://huggingface.co/papers/2612.14114",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-09T00:00",
-   "title_ar": "الحفاظ على مبادئ المهام في اللعب الذاتي التكراري",
-   "summary_ar": "يُمكّن اللعب الذاتي التكراري المُوَلِّد للمهام النماذج اللغوية من التحسن عبر التوليد التكراري للمهام والتعلم منها. ومع ذلك، يركز هدف التعلم لديه بشكل أساسي على الأداء عبر مناهج متطورة، دون مراعاة صريحة للاستمرار في الالتزام بالمبادئ الحاكمة للتفكير المنطقي السليم."
-  },
-  {
-   "id": "2612.17284",
-   "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-   "abstract": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectati",
-   "authors": [
-    "Jessica Bader",
-    "Mateusz Pach",
-    "Serge Belongie",
-    "Bartosz Zieliński"
-   ],
-   "link": "https://huggingface.co/papers/2612.17284",
+   "link": "https://huggingface.co/papers/2612.17541",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-10T00:00",
-   "title_ar": "نماذج الفيديو والعالم يجب أن تفهم سهم الزمن، لكنها قد تغش سرًا باستخدام مشغولات الضغط بدلاً من ذلك",
-   "summary_ar": "يُعد تحديد ما إذا كان الفيديو يعمل للأمام أو للخلف، وهو ما يُعرف بسهم الزمن، اختباراً طبيعياً للفهم الزمني في نماذج الفيديو ونماذج العالم. وتكشف إعادة تقييم سهم الزمن أن مشغولات ترميز الفيديو غير المتماثلة تستمر في مقاطع الفيديو وتضميناتها، مما يوفر اختصارات للحل."
+   "title_ar": "قياس أداء سياسات الروبوت وتحسينها في ظل التغيرات الزمنية للشركاء غير المتحكَم بهم",
+   "summary_ar": "يجب على الذراع الروبوتية التي تعمل مع شريك غير متحكَم به، كروبوت آخر أو إنسان، مواكبة سرعة ذلك الشريك. نتساءل عما إذا كانت السياسة المتعلمة من العروض التوضيحية قادرة على مواكبة شريك يختلف توقيته عن توقيت عروضها، وللتحقق من ذلك، نقدم CollaParte كمعيار تقييم."
   },
   {
-   "id": "2611.38678",
-   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-   "abstract": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself",
+   "id": "2612.18631",
+   "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+   "abstract": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training. To understand this gap, we theoretically analyze the l",
    "authors": [
-    "Jingyang Ou",
-    "Ziheng Chen",
-    "Hongzhou Zhu",
-    "Liangyu Yuan"
+    "Hikari Otsuka",
+    "Daiki Chijiwa",
+    "Daichi Fujiki",
+    "Susumu Takeuchi"
    ],
-   "link": "https://huggingface.co/papers/2611.38678",
+   "link": "https://huggingface.co/papers/2612.18631",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-28T00:00",
-   "title_ar": "الإجبار الذاتي السببي: المعلمون السببيون يتفوقون على المعلمين ثنائيي الاتجاه في تقطير نماذج الفيديو التفاعلية",
-   "summary_ar": "تُقطَّر نماذج العالم التوليدية الذاتية للفيديو ذات الخطوات القليلة غالباً باستخدام تقطير مطابقة التوزيع من معلمين ثنائيي الاتجاه، والذين لا يتطابقون معمارياً مع طلابهم السببيين. ومع أن المعلمين السببيين يتفادون هذا الاختلال، إلا أنهم أسفروا حتى الآن عن طلاب أضعف."
+   "published": "2026-12-11T00:00",
+   "title_ar": "هل يمكننا تحويل المحولات إلى خطية دون تدريب؟ تحليل لتقريب الميزات العشوائية لخرائط الانتباه",
+   "summary_ar": "يعد تحويل الانتباه السببي غير الخطي (softmax) إلى خطي باستخدام الميزات العشوائية أسلوبًا واعدًا لتقليل التكاليف الحسابية وتكاليف الذاكرة التي تزداد مع طول التسلسل في النماذج الانحدارية الذاتية. يستبدل تقريب الميزات العشوائية النواة الأسية بحاصل ضرب داخلي لخرائط ميزات عشوائية دون الحاجة إلى تدريب."
   },
   {
-   "id": "2612.15931",
-   "title": "How to Train a Frontier LLM-based ASR Model",
-   "abstract": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of",
+   "id": "2612.18985",
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines con",
    "authors": [
-    "Shiladitya Dutta",
-    "Zakaria Aldeneh",
-    "Shaoen Qin",
-    "Loren Lugosch"
+    "Weiyang Jin",
+    "Haoyu Wu",
+    "Songchun Zhang",
+    "Jun-hao Zhuang"
    ],
-   "link": "https://huggingface.co/papers/2612.15931",
+   "link": "https://huggingface.co/papers/2612.18985",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-10T00:00",
-   "title_ar": "كيف تدرب نموذجاً رائداً للتعرف الآلي على الكلام معتمداً على النماذج اللغوية الكبيرة",
-   "summary_ar": "تهيمن على لوحات صدارة التعرف الآلي على الكلام العامة أنظمةٌ تربط مشفراً صوتياً بنموذج لغوي كبير مدرب مسبقاً. وتعكس مراحل تدريب هذه النماذج تلك الخاصة بالنماذج اللغوية الكبيرة، وهي: التدريب المسبق، والضبط الدقيق الخاضع للإشراف، والتعلم المعزز."
+   "published": "2026-12-11T00:00",
+   "title_ar": "نموذج عالم الفيديو المشروط بالإجراء كمنصة بيانات روبوتية عامة",
+   "summary_ar": "لا يوضح فيديو الروبوت الواقعي للمتعلم ما هي الإجراءات التي تم توجيهها أو ما إذا كان قد تم التحقق من نجاح المهمة. قمنا ببناء Echo-RoboWorld، وهي منصة بيانات روبوتية تكيف نموذج عالم الفيديو المشروط بالإجراء مع مشاهد كاميرا الرأس وتسقط أهداف المنفذ النهائي المتزامنة في كل مشهد."
+  },
+  {
+   "id": "2612.18043",
+   "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+   "abstract": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples recovery skill learning with adaptive practice generation. Starting from a frozen nominal assembly program, RePract uses laser inspection to identify geometric deviations and collect deployment failure records. These records guide the selection of simulation models whose rollouts reproduce the observ",
+   "authors": [
+    "Zhiling Chen",
+    "Jingzhan Ge",
+    "Guanxiang Jing",
+    "Ruimin Chen"
+   ],
+   "link": "https://huggingface.co/papers/2612.18043",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-11T00:00",
+   "title_ar": "تدرّب لتتعافى، وتعلّم لتتدرب: التحسين الذاتي التكراري للتعافي في التجميع عبر ممارسة المحاكاة المنقولة من الواقع",
+   "summary_ar": "يمكن أن يؤدي التجميع الدقيق إلى ترك الأجزاء مائلة أو مستقرة جزئيًا حتى عندما توحي الملاحظات البصرية بالنجاح. يتطلب تعلم التعافي ممارسة ترصد هذه الإخفاقات الفيزيائية وتتكيف مع قدرات الروبوت المتغيرة، لذا نقدم RePract، وهو إطار عمل ينقل الممارسة من الواقع إلى المحاكاة ثم إلى الواقع."
+  },
+  {
+   "id": "2612.18627",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or clos",
+   "authors": [
+    "Yixian Zhang",
+    "Yi Nie",
+    "Zuojun Li",
+    "Huanming Zhang"
+   ],
+   "link": "https://huggingface.co/papers/2612.18627",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-11T00:00",
+   "title_ar": "لينتو 1.0: إطلاق وكلاء استخدام الروبوت متعددي المهام في الوقت الفعلي عبر واجهات مكتملة بالحد الأدنى",
+   "summary_ar": "يعمم وكلاء استخدام الروبوت القائمون على نماذج الرؤية واللغة الكبيرة والمملوكة ليتجاوزوا سياسات الرؤية الحركية المتخصصة، لكنهم يظلون بطيئين للغاية بالنسبة للتحكم في الوقت الفعلي بسبب واجهات البرمجة البعيدة وشفرات سلسلة الأفكار المطولة وسجلات الرؤية المتزايدة. في المقابل، تعمل نماذج الرؤية واللغة المدمجة ومفتوحة الأوزان بشكل أسرع بكثير."
   }
  ],
  "n": 6
