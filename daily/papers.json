@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-14T18:35+00:00",
+ "updated": "2026-12-15T17:00+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.18451",
-   "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
-   "abstract": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns from a collection of pretrained LLM weights to initialize new architectures conditioned on their ar",
+   "id": "2612.04027",
+   "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+   "abstract": "Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a single forward pass with calibrated probabilities, read from typed output heads, and Qwen-Audio-Jev brought this interface to audio. These heads are fixed in size: one weight row per option slot up to a hard maximum (64 choices in Qwen-Audio-Jev, 255 in Jev), and a separate head for each decision type. A slot is trained only if some training question has that many options, so accur",
    "authors": [
-    "Bedionita Soro",
-    "Aoxuan Silvia Zhang",
-    "Bruno Andreis",
-    "Boris Knyazev"
+    "Sergio Burdisso",
+    "Hasindri Watawana",
+    "Diego A. Moreno-Galván",
+    "Shashi Kumar"
    ],
-   "link": "https://huggingface.co/papers/2612.18451",
+   "link": "https://huggingface.co/papers/2612.04027",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-11T00:00",
-   "title_ar": "من التكوين إلى الأوزان: توليد قيم التهيئة الأولية للنماذج اللغوية الكبيرة من تكوينات البنية",
-   "summary_ar": "يظل تدريب النماذج اللغوية الكبيرة من الصفر مكلفًا للغاية، مما حفز الاهتمام المتزايد بالنمذجة التوليدية في فضاء الأوزان لتخليق المعلمات مباشرة. غير أن المقاربات التوليدية الحالية تقتصر إلى حد كبير على نماذج الرؤية الصغيرة أو النماذج المخصصة لمهام محددة."
+   "published": "2026-12-02T00:00",
+   "title_ar": "أوبتيـو-أوديو-جيف: واجهة مفتوحة وموحدة حقاً لاتخاذ القرارات الصوتية",
+   "summary_ar": "يُطلب من النماذج الصوتية اتخاذ قرارات بدلاً من النصوص بشكل متزايد، مثل تحديد التصنيف المناسب أو التحقق من المتحدث أو جودة التسجيل. وتجيب نماذج \"النظام واحد\" مثل \"جيف\" عن هذه التساؤلات عبر تمريرة أمامية واحدة باحتمالات مُعايرة تُقرأ من رؤوس مخرجات محددة الأنواع."
   },
   {
-   "id": "2612.16826",
-   "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
-   "abstract": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a typed, deterministic grader without an LLM judge (99.0% agreement with human review on 300 audited answe",
+   "id": "2612.22396",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adap",
    "authors": [
-    "Nicholas Kluge Corrêa",
-    "Anna Höpfner",
-    "Aniket Sen"
+    "Hao Ai",
+    "Qi Cai",
+    "Jingwen Chen",
+    "Yang Chen"
    ],
-   "link": "https://huggingface.co/papers/2612.16826",
+   "link": "https://huggingface.co/papers/2612.22396",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-14T00:00",
+   "title_ar": "فيديو هاي دريم: تطوير الذكاء الفيزيائي والسببي من التوليد الأصلي إلى عوالم وكيلة وقابلة للبرمجة والتفاعل",
+   "summary_ar": "يعتمد ذكاء توليد الفيديو على الديناميكيات الفيزيائية والنتائج السببية الدقيقة إلى جانب الدقة البصرية. ويقدم هذا التقرير سلسلة نماذج \"فيديو هاي دريم\"، وتحديداً HiDream-O1-Video وHiDream-A1، كمسارات تكاملية لتحقيق هذا الهدف."
+  },
+  {
+   "id": "2612.16641",
+   "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+   "abstract": "Particle-based inference-time steering improves diffusion generation by reallocating computation according to intermediate rewards, but typically overlooks inter-particle geometry. Reward-driven replacement can therefore discard promising particles whose potential is not yet reflected in their scores. Our insight is to formulate steering as transport from the current particle distribution to a reward-tilted target distribution. Accordingly, we propose OT-steering, which uses optimal transport to approach the reward-tilted distribution while controlling geometric cost. The resulting transport p",
+   "authors": [
+    "Qichao Wang",
+    "Shizhuo Cheng",
+    "Junyi Zhang",
+    "Yuanchuan Wang"
+   ],
+   "link": "https://huggingface.co/papers/2612.16641",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-10T00:00",
-   "title_ar": "إيفيدنس كويست: معيار منسوج ومُصحح حتميًا للتقييمات القابلة للتكرار لوكلاء الويب",
-   "summary_ar": "ينبغي لمعايير تقييم الوكلاء المستخدمين للأدوات قياس أداء المهام، لا استرجاع الحقائق أو التقييم المتساهل أو الحظ مع محرك بحث يعمل. نقدم \"إيفيدنس كويست\"، وهو معيار يضم 120 مهمة لوكلاء الويب باللغة البرتغالية البرازيلية مبني حول أربعة متطلبات تشمل عزل القدرات وإمكانية التحقق من التقييم."
+   "title_ar": "التوجيه بالنقل الأمثل: توسيع نطاق نماذج الانتشار وتوجيهها في وقت الاستدلال عبر النقل الأمثل",
+   "summary_ar": "يُحسّن التوجيه المعتمد على الجسيمات في وقت الاستدلال توليد الانتشار عبر إعادة توزيع الحوسبة وفقاً للمكافآت الوسيطة، ولكنه يتجاهل عادةً هندسة العلاقات بين الجسيمات. ونتيجة لذلك، قد يؤدي الاستبدال المدفوع بالمكافأة إلى التخلص من جسيمات واعدة لم تنعكس إمكاناتها بعد في درجات تقييمها."
   },
   {
-   "id": "2612.17597",
-   "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
-   "abstract": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost grows in proportion to the number of Layouts, up to K! for K options, so making it efficient yet accurate remains a challenge. We introduce EfficientJev, a novel data-free framework",
+   "id": "2612.20086",
+   "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+   "abstract": "We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages, equations, diagrams, charts, maps, and tables; 30.0\\% are open-ended and 26.7\\% require images. A reusable pipeline combines optical character recognition, source-specific preprocessing, large language model-based information extraction, and human validation. We evaluate 22 instruction-tuned and reasoning language and vision-language models in zero- and few-shot settings. Reasoning ",
    "authors": [
-    "Hyesung Jeon",
-    "Horia Margarit",
-    "Khushi Gupta",
-    "Jinwon Lee"
+    "Krishna Rani",
+    "Jennifer D'Souza"
    ],
-   "link": "https://huggingface.co/papers/2612.17597",
+   "link": "https://huggingface.co/papers/2612.20086",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-10T00:00",
-   "title_ar": "إفشنت جيف: تسريع اتخاذ القرارات المكتوبة من دون بيانات عبر التباديل الثنائية المتوازنة",
-   "summary_ar": "برزت القرارات المكتوبة لتمكين وكلاء النماذج اللغوية الكبيرة من اتخاذ قرارات متكررة بكفاءة في سياقات ديناميكية متغيرة. تنبع هذه الكفاءة من التقييم السريع للخيارات المعتمد على التعبئة المسبقة بدلًا من التوليد البطيء، إلا أن هذا التقييم يتأثر بشدة بترتيب الخيارات."
+   "published": "2026-12-12T00:00",
+   "title_ar": "هاي سكول بنش: هل نموذجك اللغوي متعدد الوسائط أذكى من طالب المدرسة الثانوية؟",
+   "summary_ar": "نُقدّم HighSchoolBench، وهو معيار متعدد الوسائط يضم 9,856 سؤالاً حقيقياً من أسئلة الاختيار من متعدد والأسئلة المفتوحة، جُمعت من 24 تقييماً ومسابقة لصفوف الثانوية (9-12) عبر 11 مادة. ويحافظ المعيار على النصوص والمعادلات والمخططات والخرائط والجداول المطلوبة، بنسبة 30.0% للأسئلة المفتوحة."
   },
   {
-   "id": "2612.18003",
-   "title": "Self-Awareness in Frontier Language Models",
-   "abstract": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index, a scalable framework that measures the alignment between a model's predictions and observed behavi",
+   "id": "2612.18270",
+   "title": "Continual Facial Deepfake Detection Using Relative Representations",
+   "abstract": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detectors often achieve strong closed-set performance, adapting them to new forgery domains can cause catastrophic forgetting. In this work, we formulate facial image deepfake detection as a dataset-incremental learning problem, where the binary task remains fixed but the fake distribution changes over time, and previous synthetic samples are not stored or replayed. We propose CFD-RR, a Continual Facia",
    "authors": [
-    "Pengrui Han",
-    "Peiyang Song",
-    "Xueqiang Xu",
-    "Ge Liu"
+    "Gianluca Giuliani",
+    "Niccolò Biondi",
+    "Andrea Ciamarra",
+    "Roberto Caldelli"
    ],
-   "link": "https://huggingface.co/papers/2612.18003",
+   "link": "https://huggingface.co/papers/2612.18270",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-11T00:00",
-   "title_ar": "الوعي الذاتي في نماذج اللغة الرائدة",
-   "summary_ar": "إن النموذج القادر على التنبؤ بسلوكه الخاص يمكنه مساعدة المستخدمين في تحديد وقت الاعتماد عليه ومساعدة الباحثين في مراقبة تصرفاته. وقد درست الأعمال السابقة التنبؤ الذاتي على قدر محدود من المهام الفردية باستخدام مجموعات بيانات ثابتة، مما يحد من عمومية النتائج وأطر القياس."
+   "title_ar": "الكشف المستمر عن التزييف العميق للوجوه باستخدام التمثيلات النسبية",
+   "summary_ar": "يواجه كشف التزييف العميق للوجوه تحديات متزايدة بسبب الظهور السريع لنماذج توليدية جديدة تختلف شوائبها عما شوهد أثناء التدريب. ورغم تحقيق الكواشف الحالية أداءً قوياً في النطاقات المغلقة، فإن تكييفها مع مجالات تزييف جديدة قد يسبب مشاكل."
   },
   {
-   "id": "2612.13763",
-   "title": "Can AI Agents Repair Patient World Models?",
-   "abstract": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval, both Claude's on th",
+   "id": "2607.27955",
+   "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
+   "abstract": "Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protocols, and supplementary files. We present SciSchema.org, a multidisciplinary collection of 16 expert-annotated schemas spanning Biology & Biotechnology, Materials & Chemistry, Imaging & Measurement, Physics, and Psychology. Each schema defines reusable fields for describing process instances, including inputs, outputs, materials, instruments or software, parameters, conditions, procedural steps, mea",
    "authors": [
-    "Xinye Yang",
-    "Yuli Wang",
-    "Harrison Bai"
+    "Jennifer D'Souza",
+    "Sameer Sadruddin",
+    "Anisa Rula",
+    "Ana Bossler"
    ],
-   "link": "https://huggingface.co/papers/2612.13763",
+   "link": "https://huggingface.co/papers/2607.27955",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-11-27T00:00",
-   "title_ar": "هل يمكن لوكلاء الذكاء الاصطناعي إصلاح نماذج العالم الخاصة بالمرضى؟",
-   "summary_ar": "يمكن لوكلاء الذكاء الاصطناعي الذين يعدلون أوزان نموذج العالم للمريض إصلاح تأثير الدواء المتعلق بالسؤال المطروح، مع تركه خاطئًا في الجوانب التي لم يسأل عنها أحد. وفي وحدات العناية المركزة المحاكاة ذات التأثيرات الدوائية المعروفة، قام نموذجا كلود وكودكس بتعديل النماذج المدربة دون تدرجات."
-  },
-  {
-   "id": "2612.15199",
-   "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-   "abstract": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query's setup and u",
-   "authors": [
-    "Zheng Cao",
-    "Yuncong Yang",
-    "Jiaben Chen",
-    "Kushaan Naskar"
-   ],
-   "link": "https://huggingface.co/papers/2612.15199",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-09T00:00",
-   "title_ar": "ديجا وورلد: توسيع نطاق نماذج العالم المشروطة بالإجراءات عبر ترسيخ الديناميكيات ضمن السياق",
-   "summary_ar": "يتطلب توسيع نطاق نماذج العالم المشروطة بالإجراءات عبر مختلف الروبوتات والبيئات تفسير المعنى الذي تحمله الإجراءات في كل بنية محددة. فالأمر الرقمي نفسه قد ينتج عنه عواقب بصرية مختلفة عبر التجسيدات، وتكوينات الكاميرا، وأعراف التحكم، مما يعقد التعلم."
+   "published": "2026-12-12T00:00",
+   "title_ar": "ساي سكيما دوت أورغ: مجموعة متعددة التخصصات من المخططات للأوصاف المهيكلة للعمليات العلمية",
+   "summary_ar": "تُوصف العمليات العلمية غالباً في سياقات غير متجانسة داخل المقالات، وتتوزع التفاصيل الضرورية للمقارنة وإعادة الإنتاج والاستخدام والأتمتة بين النصوص والجداول والأشكال والبروتوكولات. وتُقدّم هذه الورقة SciSchema.org، وهي مجموعة متعددة التخصصات تتألف من 16 مخططاً أعدها خبراء."
   }
  ],
  "n": 6
