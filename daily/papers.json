@@ -1,106 +1,107 @@
 {
- "updated": "2026-12-15T17:00+00:00",
+ "updated": "2026-12-16T07:56+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.04027",
-   "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
-   "abstract": "Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a single forward pass with calibrated probabilities, read from typed output heads, and Qwen-Audio-Jev brought this interface to audio. These heads are fixed in size: one weight row per option slot up to a hard maximum (64 choices in Qwen-Audio-Jev, 255 in Jev), and a separate head for each decision type. A slot is trained only if some training question has that many options, so accur",
+   "id": "2612.24502",
+   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+   "abstract": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned audio, and text in causal one-second windows, so one model handles offline QA and incremental strea",
    "authors": [
-    "Sergio Burdisso",
-    "Hasindri Watawana",
-    "Diego A. Moreno-Galván",
-    "Shashi Kumar"
+    "Kaichen Zhang",
+    "Wei Liu",
+    "Wei Huang",
+    "Peixian Chen"
    ],
-   "link": "https://huggingface.co/papers/2612.04027",
+   "link": "https://huggingface.co/papers/2612.24502",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-02T00:00",
-   "title_ar": "أوبتيـو-أوديو-جيف: واجهة مفتوحة وموحدة حقاً لاتخاذ القرارات الصوتية",
-   "summary_ar": "يُطلب من النماذج الصوتية اتخاذ قرارات بدلاً من النصوص بشكل متزايد، مثل تحديد التصنيف المناسب أو التحقق من المتحدث أو جودة التسجيل. وتجيب نماذج \"النظام واحد\" مثل \"جيف\" عن هذه التساؤلات عبر تمريرة أمامية واحدة باحتمالات مُعايرة تُقرأ من رؤوس مخرجات محددة الأنواع."
+   "published": "2026-12-15T00:00",
+   "title_ar": "تايل ستريم: نموذج شامل موجه بالمرماز لفهم الفيديو غير المتصل والمتدفق",
+   "summary_ar": "يتطلب فهم الفيديو غير المتصل والتفاعل المتدفق تغطية زمنية واسعة، غير أن التقطيع الكثيف لإطارات الفيديو يجعل معالجة المقاطع الطويلة باهظة التكلفة. تستغل الأساليب المعتمدة على المرماز إمكانية التنبؤ بالفيديو لتقليل الرموز، إلا أن اختيار الرقع يُسقط مناطق مكانية وتتسبب واجهات الحركة أو البواقي في مشكلات."
   },
   {
-   "id": "2612.22396",
-   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-   "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adap",
+   "id": "2612.24271",
+   "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+   "abstract": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment.",
    "authors": [
-    "Hao Ai",
-    "Qi Cai",
-    "Jingwen Chen",
-    "Yang Chen"
+    "Zhihao Xie",
+    "Yuanhao Wang",
+    "Jingxin Wang",
+    "Yuxin Cheng"
    ],
-   "link": "https://huggingface.co/papers/2612.22396",
+   "link": "https://huggingface.co/papers/2612.24271",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-15T00:00",
+   "title_ar": "من الحالات إلى الانتقالات: إعادة النظر في محاذاة التمثيل في نماذج العالم والحركة",
+   "summary_ar": "تُكيّف نماذج العالم والحركة مولدات الفيديو المدربة مسبقًا لمهام التحكم بالروبوت، لكن التنبؤ بالمستقبل على مستوى البكسل يخلط بين التغيرات البصرية الناتجة عن الفعل ومظاهر المشهد غير المرتبطة به، مما يجعل التحكم هشًا في ظل تغيرات التوزيع البصري."
+  },
+  {
+   "id": "2612.07945",
+   "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+   "abstract": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, ",
+   "authors": [
+    "Heyuan Li",
+    "Xiaoning Huang",
+    "Shujian Yu",
+    "Fan Yang"
+   ],
+   "link": "https://huggingface.co/papers/2612.07945",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-04T00:00",
+   "title_ar": "كَت تكس: إكساءات نواة حرارية حادة عبر قطوع وارتفاعات قابلة للتعلم",
+   "summary_ar": "تمثل إكساءات النواة الحرارية مظهر الشبكة مباشرة على السطح باستخدام نوى حرارية تباينية الخواص قابلة للتعلم، متجنبة دروز الأشعة فوق البنفسجية وتشوه المعلمات. ومع ذلك، فإن بصماتها شبه الإهليلجية واستجاباتها المتلاشية تدريجيًا تُسرب الألوان عبر الحدود الحادة، مما يؤدي إلى مشكلات بصرية."
+  },
+  {
+   "id": "2612.23625",
+   "title": "Finding scientific opportunities for artificial intelligence",
+   "abstract": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported ",
+   "authors": [
+    "Zhongxiang Sun",
+    "Jiahao Zhao",
+    "Haolang Lu",
+    "Jiayuan Ding"
+   ],
+   "link": "https://huggingface.co/papers/2612.23625",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-15T00:00",
+   "title_ar": "إيجاد الفرص العلمية للذكاء الاصطناعي",
+   "summary_ar": "طور الذكاء الاصطناعي العلوم إلى حد كبير عبر معالجة مهام محددة مسبقًا، غير أن تحديد المجالات التي يمكنه تعزيز المعرفة العلمية فيها يظل أمرًا صعبًا. لذا، طورنا متصفح علوم الذكاء الاصطناعي لتحديد الفرص البحثية في الأدبيات العلمية عبر 24,349 سؤالًا."
+  },
+  {
+   "id": "2612.24195",
+   "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+   "abstract": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We present",
+   "authors": [
+    "Dara Varam",
+    "Taraneh Aminosharieh Najafi",
+    "David Atienza"
+   ],
+   "link": "https://huggingface.co/papers/2612.24195",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-15T00:00",
+   "title_ar": "يوني بودي: مفكك ترميز واحد يكفي للتسريع غير المعتمد على التصنيفات لنموذج SAM 3D Body",
+   "summary_ar": "وضعت خطوط أنابيب استعادة شبكة الجسم البشري ثلاثية الأبعاد بالكامل، مثل SAM 3D Body، معيارًا قويًا لإعادة البناء الدقيق من صورة واحدة. ورغم استهداف خلفائها المسرّعة زيادة سرعة إعادة البناء هذه دون التضحية بالدقة، إلا أنها تظل مقيدة باختناقات معمارية."
+  },
+  {
+   "id": "2612.24370",
+   "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+   "abstract": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within ",
+   "authors": [
+    "Jingyi Liu",
+    "Ge-Peng Ji",
+    "Yulian Wu",
+    "Chong-Chong He"
+   ],
+   "link": "https://huggingface.co/papers/2612.24370",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-14T00:00",
-   "title_ar": "فيديو هاي دريم: تطوير الذكاء الفيزيائي والسببي من التوليد الأصلي إلى عوالم وكيلة وقابلة للبرمجة والتفاعل",
-   "summary_ar": "يعتمد ذكاء توليد الفيديو على الديناميكيات الفيزيائية والنتائج السببية الدقيقة إلى جانب الدقة البصرية. ويقدم هذا التقرير سلسلة نماذج \"فيديو هاي دريم\"، وتحديداً HiDream-O1-Video وHiDream-A1، كمسارات تكاملية لتحقيق هذا الهدف."
-  },
-  {
-   "id": "2612.16641",
-   "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
-   "abstract": "Particle-based inference-time steering improves diffusion generation by reallocating computation according to intermediate rewards, but typically overlooks inter-particle geometry. Reward-driven replacement can therefore discard promising particles whose potential is not yet reflected in their scores. Our insight is to formulate steering as transport from the current particle distribution to a reward-tilted target distribution. Accordingly, we propose OT-steering, which uses optimal transport to approach the reward-tilted distribution while controlling geometric cost. The resulting transport p",
-   "authors": [
-    "Qichao Wang",
-    "Shizhuo Cheng",
-    "Junyi Zhang",
-    "Yuanchuan Wang"
-   ],
-   "link": "https://huggingface.co/papers/2612.16641",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-10T00:00",
-   "title_ar": "التوجيه بالنقل الأمثل: توسيع نطاق نماذج الانتشار وتوجيهها في وقت الاستدلال عبر النقل الأمثل",
-   "summary_ar": "يُحسّن التوجيه المعتمد على الجسيمات في وقت الاستدلال توليد الانتشار عبر إعادة توزيع الحوسبة وفقاً للمكافآت الوسيطة، ولكنه يتجاهل عادةً هندسة العلاقات بين الجسيمات. ونتيجة لذلك، قد يؤدي الاستبدال المدفوع بالمكافأة إلى التخلص من جسيمات واعدة لم تنعكس إمكاناتها بعد في درجات تقييمها."
-  },
-  {
-   "id": "2612.20086",
-   "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
-   "abstract": "We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages, equations, diagrams, charts, maps, and tables; 30.0\\% are open-ended and 26.7\\% require images. A reusable pipeline combines optical character recognition, source-specific preprocessing, large language model-based information extraction, and human validation. We evaluate 22 instruction-tuned and reasoning language and vision-language models in zero- and few-shot settings. Reasoning ",
-   "authors": [
-    "Krishna Rani",
-    "Jennifer D'Souza"
-   ],
-   "link": "https://huggingface.co/papers/2612.20086",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-12T00:00",
-   "title_ar": "هاي سكول بنش: هل نموذجك اللغوي متعدد الوسائط أذكى من طالب المدرسة الثانوية؟",
-   "summary_ar": "نُقدّم HighSchoolBench، وهو معيار متعدد الوسائط يضم 9,856 سؤالاً حقيقياً من أسئلة الاختيار من متعدد والأسئلة المفتوحة، جُمعت من 24 تقييماً ومسابقة لصفوف الثانوية (9-12) عبر 11 مادة. ويحافظ المعيار على النصوص والمعادلات والمخططات والخرائط والجداول المطلوبة، بنسبة 30.0% للأسئلة المفتوحة."
-  },
-  {
-   "id": "2612.18270",
-   "title": "Continual Facial Deepfake Detection Using Relative Representations",
-   "abstract": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detectors often achieve strong closed-set performance, adapting them to new forgery domains can cause catastrophic forgetting. In this work, we formulate facial image deepfake detection as a dataset-incremental learning problem, where the binary task remains fixed but the fake distribution changes over time, and previous synthetic samples are not stored or replayed. We propose CFD-RR, a Continual Facia",
-   "authors": [
-    "Gianluca Giuliani",
-    "Niccolò Biondi",
-    "Andrea Ciamarra",
-    "Roberto Caldelli"
-   ],
-   "link": "https://huggingface.co/papers/2612.18270",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-11T00:00",
-   "title_ar": "الكشف المستمر عن التزييف العميق للوجوه باستخدام التمثيلات النسبية",
-   "summary_ar": "يواجه كشف التزييف العميق للوجوه تحديات متزايدة بسبب الظهور السريع لنماذج توليدية جديدة تختلف شوائبها عما شوهد أثناء التدريب. ورغم تحقيق الكواشف الحالية أداءً قوياً في النطاقات المغلقة، فإن تكييفها مع مجالات تزييف جديدة قد يسبب مشاكل."
-  },
-  {
-   "id": "2607.27955",
-   "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
-   "abstract": "Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protocols, and supplementary files. We present SciSchema.org, a multidisciplinary collection of 16 expert-annotated schemas spanning Biology & Biotechnology, Materials & Chemistry, Imaging & Measurement, Physics, and Psychology. Each schema defines reusable fields for describing process instances, including inputs, outputs, materials, instruments or software, parameters, conditions, procedural steps, mea",
-   "authors": [
-    "Jennifer D'Souza",
-    "Sameer Sadruddin",
-    "Anisa Rula",
-    "Ana Bossler"
-   ],
-   "link": "https://huggingface.co/papers/2607.27955",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-12T00:00",
-   "title_ar": "ساي سكيما دوت أورغ: مجموعة متعددة التخصصات من المخططات للأوصاف المهيكلة للعمليات العلمية",
-   "summary_ar": "تُوصف العمليات العلمية غالباً في سياقات غير متجانسة داخل المقالات، وتتوزع التفاصيل الضرورية للمقارنة وإعادة الإنتاج والاستخدام والأتمتة بين النصوص والجداول والأشكال والبروتوكولات. وتُقدّم هذه الورقة SciSchema.org، وهي مجموعة متعددة التخصصات تتألف من 16 مخططاً أعدها خبراء."
+   "title_ar": "أسترو دابليو إم: نمذجة عالمية تكرارية للتنبؤ بالعوابر الفلكية",
+   "summary_ar": "نقدم أسترو دابليو إم، وهو نموذج عالمي فلكي للتنبؤ بالأحداث العابرة. وقمنا ببناء حلقة تحديث وتنبؤ تكرارية مشروطة بالوقت المنقضي (متى نلاحظ) وتكوين الملاحظة (كيف نقيس)، مع إعادة تكوين مستمرة لسجل قابل للتحديث للحفاظ على هذه الحلقة مع نمو تاريخ الملاحظات."
   }
  ],
  "n": 6
