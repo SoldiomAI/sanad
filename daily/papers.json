@@ -1,107 +1,108 @@
 {
- "updated": "2026-12-16T07:56+00:00",
+ "updated": "2026-12-17T00:47+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.24502",
-   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-   "abstract": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned audio, and text in causal one-second windows, so one model handles offline QA and incremental strea",
+   "id": "2612.22634",
+   "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+   "abstract": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. The benchmark contains 15,696 text items across 8 domains and 80 tasks, with each item typed as categorical selection, binary judgment, or ordinal scor",
    "authors": [
-    "Kaichen Zhang",
-    "Wei Liu",
-    "Wei Huang",
-    "Peixian Chen"
+    "Zifei Shan",
+    "Yao Zhou",
+    "Haolin Yan",
+    "Dahai Peng"
    ],
-   "link": "https://huggingface.co/papers/2612.24502",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "تايل ستريم: نموذج شامل موجه بالمرماز لفهم الفيديو غير المتصل والمتدفق",
-   "summary_ar": "يتطلب فهم الفيديو غير المتصل والتفاعل المتدفق تغطية زمنية واسعة، غير أن التقطيع الكثيف لإطارات الفيديو يجعل معالجة المقاطع الطويلة باهظة التكلفة. تستغل الأساليب المعتمدة على المرماز إمكانية التنبؤ بالفيديو لتقليل الرموز، إلا أن اختيار الرقع يُسقط مناطق مكانية وتتسبب واجهات الحركة أو البواقي في مشكلات."
-  },
-  {
-   "id": "2612.24271",
-   "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
-   "abstract": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment.",
-   "authors": [
-    "Zhihao Xie",
-    "Yuanhao Wang",
-    "Jingxin Wang",
-    "Yuxin Cheng"
-   ],
-   "link": "https://huggingface.co/papers/2612.24271",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "من الحالات إلى الانتقالات: إعادة النظر في محاذاة التمثيل في نماذج العالم والحركة",
-   "summary_ar": "تُكيّف نماذج العالم والحركة مولدات الفيديو المدربة مسبقًا لمهام التحكم بالروبوت، لكن التنبؤ بالمستقبل على مستوى البكسل يخلط بين التغيرات البصرية الناتجة عن الفعل ومظاهر المشهد غير المرتبطة به، مما يجعل التحكم هشًا في ظل تغيرات التوزيع البصري."
-  },
-  {
-   "id": "2612.07945",
-   "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
-   "abstract": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, ",
-   "authors": [
-    "Heyuan Li",
-    "Xiaoning Huang",
-    "Shujian Yu",
-    "Fan Yang"
-   ],
-   "link": "https://huggingface.co/papers/2612.07945",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-04T00:00",
-   "title_ar": "كَت تكس: إكساءات نواة حرارية حادة عبر قطوع وارتفاعات قابلة للتعلم",
-   "summary_ar": "تمثل إكساءات النواة الحرارية مظهر الشبكة مباشرة على السطح باستخدام نوى حرارية تباينية الخواص قابلة للتعلم، متجنبة دروز الأشعة فوق البنفسجية وتشوه المعلمات. ومع ذلك، فإن بصماتها شبه الإهليلجية واستجاباتها المتلاشية تدريجيًا تُسرب الألوان عبر الحدود الحادة، مما يؤدي إلى مشكلات بصرية."
-  },
-  {
-   "id": "2612.23625",
-   "title": "Finding scientific opportunities for artificial intelligence",
-   "abstract": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported ",
-   "authors": [
-    "Zhongxiang Sun",
-    "Jiahao Zhao",
-    "Haolang Lu",
-    "Jiayuan Ding"
-   ],
-   "link": "https://huggingface.co/papers/2612.23625",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "إيجاد الفرص العلمية للذكاء الاصطناعي",
-   "summary_ar": "طور الذكاء الاصطناعي العلوم إلى حد كبير عبر معالجة مهام محددة مسبقًا، غير أن تحديد المجالات التي يمكنه تعزيز المعرفة العلمية فيها يظل أمرًا صعبًا. لذا، طورنا متصفح علوم الذكاء الاصطناعي لتحديد الفرص البحثية في الأدبيات العلمية عبر 24,349 سؤالًا."
-  },
-  {
-   "id": "2612.24195",
-   "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
-   "abstract": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We present",
-   "authors": [
-    "Dara Varam",
-    "Taraneh Aminosharieh Najafi",
-    "David Atienza"
-   ],
-   "link": "https://huggingface.co/papers/2612.24195",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "يوني بودي: مفكك ترميز واحد يكفي للتسريع غير المعتمد على التصنيفات لنموذج SAM 3D Body",
-   "summary_ar": "وضعت خطوط أنابيب استعادة شبكة الجسم البشري ثلاثية الأبعاد بالكامل، مثل SAM 3D Body، معيارًا قويًا لإعادة البناء الدقيق من صورة واحدة. ورغم استهداف خلفائها المسرّعة زيادة سرعة إعادة البناء هذه دون التضحية بالدقة، إلا أنها تظل مقيدة باختناقات معمارية."
-  },
-  {
-   "id": "2612.24370",
-   "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
-   "abstract": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within ",
-   "authors": [
-    "Jingyi Liu",
-    "Ge-Peng Ji",
-    "Yulian Wu",
-    "Chong-Chong He"
-   ],
-   "link": "https://huggingface.co/papers/2612.24370",
+   "link": "https://huggingface.co/papers/2612.22634",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-14T00:00",
-   "title_ar": "أسترو دابليو إم: نمذجة عالمية تكرارية للتنبؤ بالعوابر الفلكية",
-   "summary_ar": "نقدم أسترو دابليو إم، وهو نموذج عالمي فلكي للتنبؤ بالأحداث العابرة. وقمنا ببناء حلقة تحديث وتنبؤ تكرارية مشروطة بالوقت المنقضي (متى نلاحظ) وتكوين الملاحظة (كيف نقيس)، مع إعادة تكوين مستمرة لسجل قابل للتحديث للحفاظ على هذه الحلقة مع نمو تاريخ الملاحظات."
+   "title_ar": "إيه إس 1 بينش: تقييم قرارات النظام الأول عبر دورة حياة الوكيل",
+   "summary_ar": "تتخذ الأنظمة القائمة على الوكلاء قرارات موضعية عديدة طوال فترة التنفيذ، مثل اختيار المهارات وملاءمة الذاكرة ووضع الدرجات وفق قواعد محددة والتحقق من الاستجابة وفحوصات السلامة. يفتح ظهور نماذج قرارات \"النظام الأول\" فرصًا جديدة للوكلاء على مستويي الكفاءة والفاعلية، إلا أن وجود نظام أصيل خاص بالوكيل لا يزال مطلوبًا."
+  },
+  {
+   "id": "2612.19799",
+   "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+   "abstract": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline for full-body dexterous manipulation of articulated objects in furnished scenes. Our approach combines an analytical grasp search, guided by an articulation-aware affordance field and a learned wrist comfort model, with learned body pose and motion priors and a deformable hand model simulation for realistic forces and contacts during manipulation. On ParaHome, our pipeline almo",
+   "authors": [
+    "Denys Iliash",
+    "Weikun Peng",
+    "Qirui Wu",
+    "Sicheng He"
+   ],
+   "link": "https://huggingface.co/papers/2612.19799",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-12T00:00",
+   "title_ar": "فول ديكس آرت: معالجة بارعة بكامل الجسم للأجسام المفصلية",
+   "summary_ar": "يُعد تركيب تفاعلات الإنسان مع الأجسام المفصلية مهمة صعبة نظرًا للحاجة إلى تنسيق حركة كامل الجسم مع المعالجة البارعة لأجزاء الأجسام المتحركة. نُقدّم \"فول ديكس آرت\"، وهو مسار عمل للمعالجة البارعة بكامل الجسم للأجسام المفصلية في المشاهد المؤثثة."
+  },
+  {
+   "id": "2612.24939",
+   "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+   "abstract": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment;",
+   "authors": [
+    "Jixin Yan",
+    "Simon Sinong Zhan",
+    "Yiyan Peng",
+    "Feishi Wang"
+   ],
+   "link": "https://huggingface.co/papers/2612.24939",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-15T00:00",
+   "title_ar": "ريهيرس بوت: بروفة مبنية على المواصفات في بيئات رملية فيزيائية للمُعالجة بواسطة الوكلاء",
+   "summary_ar": "تُكرر وكلاء البرمجة المحاولات بسرعة عن طريق اختبار البرامج في بيئات رملية رخيصة وقابلة لإعادة الضبط، بينما قد تكون التجربة والخطأ على الروبوت في المشهد الحقيقي مكلفة وغير قابلة للتراجع. نُقدّم \"ريهيرس بوت\"، وهو إطار عمل متعدد الوكلاء يُعيد بناء المشاهد المرصودة داخل بيئات رملية فيزيائية معزولة."
+  },
+  {
+   "id": "2612.25016",
+   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+   "abstract": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal",
+   "authors": [
+    "Yidong Huang",
+    "Subhojyoti Mukherjee",
+    "Krishna Kumar Singh",
+    "Trung Bui"
+   ],
+   "link": "https://huggingface.co/papers/2612.25016",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-15T00:00",
+   "title_ar": "آي دي إيديت: تدريب لاحق يحافظ على الهوية من أجل تعديل أمين للفيديو",
+   "summary_ar": "يتطلب تعديل الفيديو المعتمد على التعليمات تنفيذ التحويل المطلوب مع الحفاظ على المحتوى الأساسي للفيديو المصدر وهيكله وحركته. ومع ذلك، تواجه إشارات التقييم والمكافأة الحالية صعوبة في التمييز بين التعديلات المقصودة والتغييرات غير المقصودة، كما هو الحال غالبًا في نماذج الرؤية واللغة."
+  },
+  {
+   "id": "2612.22969",
+   "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+   "abstract": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters rei",
+   "authors": [
+    "Anirudh Khatry",
+    "Calvin Smith",
+    "Greg Durrett",
+    "Isil Dillig"
+   ],
+   "link": "https://huggingface.co/papers/2612.22969",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-09-30T00:00",
+   "title_ar": "سكيل ريفاينر: تحسين المهارات دون اتصال بالإنترنت من مسارات الوكيل السابقة",
+   "summary_ar": "تلتقط المهارات المعرفة الإجرائية التي تساعد الوكلاء على حل المهام المعقدة. تُحسّن أساليب تحسين المهارات الحالية هذه التعليمات عن طريق إنشاء تجارب جديدة بمهارات مرشحة، وهو ما قد يكون مكلفًا أو غير عملي عندما لا تكون البيئات قابلة لإعادة التشغيل أو عندما لا يتوفر الإشراف إلا بعد النشر."
+  },
+  {
+   "id": "2612.25075",
+   "title": "Theta: A Foundation Model of Neural Networks",
+   "abstract": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pr",
+   "authors": [
+    "Boris Knyazev",
+    "Urban Lutz",
+    "Damian Falk",
+    "David Jin"
+   ],
+   "link": "https://huggingface.co/papers/2612.25075",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-15T00:00",
+   "title_ar": "ثيتا: نموذج أساس للشبكات العصبية",
+   "summary_ar": "تتعلم الشبكات العصبية اليوم من النصوص أو الصور أو الأكواد البرمجية. نُقدّم \"ثيتا\"، وهو نموذج أساس يتعلم من الشبكات العصبية نفسها عن طريق ترميز أوزانها وفك ترميزها مباشرة، ويمثل عائلة من المشفرات التلقائية المعتمدة على المحولات، والمدرّبة مسبقًا دون تصنيفات."
   }
  ],
  "n": 6
