@@ -1,108 +1,102 @@
 {
- "updated": "2026-12-17T00:47+00:00",
+ "updated": "2026-12-17T14:01+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.22634",
-   "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-   "abstract": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. The benchmark contains 15,696 text items across 8 domains and 80 tasks, with each item typed as categorical selection, binary judgment, or ordinal scor",
+   "id": "2612.26861",
+   "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+   "abstract": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with which a website declares a URL template for its own search. To the best of our knowledge, we are the first to use this markup as a source of search endpoints for federated search. As a first step, we ",
    "authors": [
-    "Zifei Shan",
-    "Yao Zhou",
-    "Haolin Yan",
-    "Dahai Peng"
+    "Michael Dinzinger",
+    "Saber Zerhoudi",
+    "Michael Granitzer"
    ],
-   "link": "https://huggingface.co/papers/2612.22634",
+   "link": "https://huggingface.co/papers/2612.26861",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-14T00:00",
-   "title_ar": "إيه إس 1 بينش: تقييم قرارات النظام الأول عبر دورة حياة الوكيل",
-   "summary_ar": "تتخذ الأنظمة القائمة على الوكلاء قرارات موضعية عديدة طوال فترة التنفيذ، مثل اختيار المهارات وملاءمة الذاكرة ووضع الدرجات وفق قواعد محددة والتحقق من الاستجابة وفحوصات السلامة. يفتح ظهور نماذج قرارات \"النظام الأول\" فرصًا جديدة للوكلاء على مستويي الكفاءة والفاعلية، إلا أن وجود نظام أصيل خاص بالوكيل لا يزال مطلوبًا."
+   "published": "2026-12-16T16:05",
+   "title_ar": "إجراءات البحث على الويب: تسخير نقاط نهاية البحث في المواقع للبحث التواكلي والاتحادي",
+   "summary_ar": "تبحث وكلاء النماذج اللغوية الكبيرة بشكل متزايد بمفردها أثناء حل المهام فيما يُعرف بالبحث التواكلي، وعادةً ما تستعلم عبر محرك بحث ويب عام واحد رغم امتلاك العديد من المواقع محركات خاصة بها تصل إلى صفحات يفوّتها المحرك العام. نقترح استخدام محركات البحث الخاصة بهذه المواقع لأجل البحث الاتحادي."
   },
   {
-   "id": "2612.19799",
-   "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
-   "abstract": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline for full-body dexterous manipulation of articulated objects in furnished scenes. Our approach combines an analytical grasp search, guided by an articulation-aware affordance field and a learned wrist comfort model, with learned body pose and motion priors and a deformable hand model simulation for realistic forces and contacts during manipulation. On ParaHome, our pipeline almo",
+   "id": "2612.27220",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in ",
    "authors": [
-    "Denys Iliash",
-    "Weikun Peng",
-    "Qirui Wu",
-    "Sicheng He"
+    "Or Tal",
+    "Yossi Adi"
    ],
-   "link": "https://huggingface.co/papers/2612.19799",
+   "link": "https://huggingface.co/papers/2612.27220",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-12T00:00",
-   "title_ar": "فول ديكس آرت: معالجة بارعة بكامل الجسم للأجسام المفصلية",
-   "summary_ar": "يُعد تركيب تفاعلات الإنسان مع الأجسام المفصلية مهمة صعبة نظرًا للحاجة إلى تنسيق حركة كامل الجسم مع المعالجة البارعة لأجزاء الأجسام المتحركة. نُقدّم \"فول ديكس آرت\"، وهو مسار عمل للمعالجة البارعة بكامل الجسم للأجسام المفصلية في المشاهد المؤثثة."
+   "published": "2026-12-16T00:00",
+   "title_ar": "DeFormer: فصل مصادر الموسيقى القائم على الفضاء الكامن لما يتجاوز المسارات الأربعة",
+   "summary_ar": "يهدف فصل مصادر الموسيقى إلى تفكيك تسجيل موسيقي مجسم (ستيريو) إلى مجموعة مسارات صوتية فردية يعزل كل منها آلة أو مجموعة آلات محددة. تفصل معظم الأنظمة حاليًا الخليط المعطى وفقًا لعرف المسارات الأربعة: الطبول، والجهير، والغناء، ومسار متبقٍ آخر."
   },
   {
-   "id": "2612.24939",
-   "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-   "abstract": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment;",
+   "id": "2612.26601",
+   "title": "Implicit Neural Tokenizers",
+   "abstract": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adaptin",
    "authors": [
-    "Jixin Yan",
-    "Simon Sinong Zhan",
-    "Yiyan Peng",
-    "Feishi Wang"
+    "Benjamin Minixhofer",
+    "Clara Meister",
+    "Omer Goldman",
+    "Anna Korhonen"
    ],
-   "link": "https://huggingface.co/papers/2612.24939",
+   "link": "https://huggingface.co/papers/2612.26601",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "ريهيرس بوت: بروفة مبنية على المواصفات في بيئات رملية فيزيائية للمُعالجة بواسطة الوكلاء",
-   "summary_ar": "تُكرر وكلاء البرمجة المحاولات بسرعة عن طريق اختبار البرامج في بيئات رملية رخيصة وقابلة لإعادة الضبط، بينما قد تكون التجربة والخطأ على الروبوت في المشهد الحقيقي مكلفة وغير قابلة للتراجع. نُقدّم \"ريهيرس بوت\"، وهو إطار عمل متعدد الوكلاء يُعيد بناء المشاهد المرصودة داخل بيئات رملية فيزيائية معزولة."
+   "published": "2026-12-16T13:53",
+   "title_ar": "المُمَزِّئات العصبية الضمنية",
+   "summary_ar": "نُقدّم المُمَزِّئات العصبية الضمنية (INTs) بوصفها بدائل عصبية لمُمَزِّئات الكلمات الفرعية. وفي حين تطلّب تدريب المُمَزِّئ تدريبًا شاملاً من البداية إلى النهاية جنبًا إلى جنب مع نموذج اللغة بنيةً مخصصة حتى الآن، فإن المُمَزِّئات العصبية الضمنية تتوافق مع البنية الحالية."
   },
   {
-   "id": "2612.25016",
-   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-   "abstract": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal",
+   "id": "2612.27224",
+   "title": "NanoRelive: Interactive Video Replay in Real Time",
+   "abstract": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, w",
    "authors": [
-    "Yidong Huang",
-    "Subhojyoti Mukherjee",
-    "Krishna Kumar Singh",
-    "Trung Bui"
+    "Yue Chen",
+    "Xingyu Chen",
+    "Kaicheng Yu",
+    "Gerard Pons-Moll"
    ],
-   "link": "https://huggingface.co/papers/2612.25016",
+   "link": "https://huggingface.co/papers/2612.27224",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "آي دي إيديت: تدريب لاحق يحافظ على الهوية من أجل تعديل أمين للفيديو",
-   "summary_ar": "يتطلب تعديل الفيديو المعتمد على التعليمات تنفيذ التحويل المطلوب مع الحفاظ على المحتوى الأساسي للفيديو المصدر وهيكله وحركته. ومع ذلك، تواجه إشارات التقييم والمكافأة الحالية صعوبة في التمييز بين التعديلات المقصودة والتغييرات غير المقصودة، كما هو الحال غالبًا في نماذج الرؤية واللغة."
+   "published": "2026-12-16T00:00",
+   "title_ar": "NanoRelive: إعادة تشغيل الفيديو التفاعلية في الوقت الفعلي",
+   "summary_ar": "يتطلب التفاعل مع فيديو ملتقط تغذيةً بصريةً دقيقةً عندما يغير المستخدمون الكاميرا ويعاودون زيارة اللحظات ويعدلون الكائنات. نُقدّم NanoRelive، وهو إطار عمل لإعادة تشغيل الفيديو في الوقت الفعلي عبر مشاهد متنوعة من العالم الحقيقي، حيث تكمن فكرتنا الأساسية في تخزين العالم داخل وسيط مشهد قابل للتعديل."
   },
   {
-   "id": "2612.22969",
-   "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-   "abstract": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters rei",
+   "id": "2612.09835",
+   "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+   "abstract": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separates an explicit linear backbone from a selectable reference layer, averages same-position real-corpus",
    "authors": [
-    "Anirudh Khatry",
-    "Calvin Smith",
-    "Greg Durrett",
-    "Isil Dillig"
+    "Kaixiang Shu"
    ],
-   "link": "https://huggingface.co/papers/2612.22969",
+   "link": "https://huggingface.co/papers/2612.09835",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-09-30T00:00",
-   "title_ar": "سكيل ريفاينر: تحسين المهارات دون اتصال بالإنترنت من مسارات الوكيل السابقة",
-   "summary_ar": "تلتقط المهارات المعرفة الإجرائية التي تساعد الوكلاء على حل المهام المعقدة. تُحسّن أساليب تحسين المهارات الحالية هذه التعليمات عن طريق إنشاء تجارب جديدة بمهارات مرشحة، وهو ما قد يكون مكلفًا أو غير عملي عندما لا تكون البيئات قابلة لإعادة التشغيل أو عندما لا يتوفر الإشراف إلا بعد النشر."
+   "published": "2026-12-06T00:00",
+   "title_ar": "الكلمات كإحداثيات: استبدال المشفرات التلقائية المتناثرة بقواعد معجمية مضادة للواقع",
+   "summary_ar": "يؤدي استبدال الكلمات الفردية في النص الطبيعي، عبر نماذج GPT-2 Small وGemma-2-2B وLlama-3.1-8B، إلى إحداث اتجاهات في الحالات الخفية عبر الطبقات تعمم على سياقات غير مرئية وتوجه التنبؤات سببيًا. بناءً على هذه النتيجة، نُقدّم القاعدة المعجمية المضادة للواقع."
   },
   {
-   "id": "2612.25075",
-   "title": "Theta: A Foundation Model of Neural Networks",
-   "abstract": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pr",
+   "id": "2612.19034",
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual s",
    "authors": [
-    "Boris Knyazev",
-    "Urban Lutz",
-    "Damian Falk",
-    "David Jin"
+    "Sara Pieri",
+    "Paul Pacaud",
+    "Josef Sivic",
+    "Shizhe Chen"
    ],
-   "link": "https://huggingface.co/papers/2612.25075",
+   "link": "https://huggingface.co/papers/2612.19034",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "ثيتا: نموذج أساس للشبكات العصبية",
-   "summary_ar": "تتعلم الشبكات العصبية اليوم من النصوص أو الصور أو الأكواد البرمجية. نُقدّم \"ثيتا\"، وهو نموذج أساس يتعلم من الشبكات العصبية نفسها عن طريق ترميز أوزانها وفك ترميزها مباشرة، ويمثل عائلة من المشفرات التلقائية المعتمدة على المحولات، والمدرّبة مسبقًا دون تصنيفات."
+   "published": "2026-12-11T00:00",
+   "title_ar": "PLAMI: وكلاء روبوتات أكفاء للمناولة طويلة المدى",
+   "summary_ar": "توفر نماذج الرؤية واللغة والعمل تنفيذًا فعالًا للإجراءات لكنها تظل محدودة في الاستدلال طويل المدى والتعافي من الأخطاء. يتيح الوكلاء متعددو الأغراض قدرات تكميلية في الاستدلال والتكيف، إلا أن التحكم المباشر بالروبوت يفرض عبئًا استدلاليًا كبيرًا؛ مما يدعو للجمع بينهما."
   }
  ],
  "n": 6
