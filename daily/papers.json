@@ -1,102 +1,105 @@
 {
- "updated": "2026-12-17T14:01+00:00",
+ "updated": "2026-12-18T07:52+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.26861",
-   "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-   "abstract": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with which a website declares a URL template for its own search. To the best of our knowledge, we are the first to use this markup as a source of search endpoints for federated search. As a first step, we ",
+   "id": "2612.26210",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+   "abstract": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCo",
    "authors": [
-    "Michael Dinzinger",
-    "Saber Zerhoudi",
-    "Michael Granitzer"
+    "Yiming Zhang",
+    "Yixiang Hu",
+    "Peijun Dong",
+    "Shaofeng Zhang"
    ],
-   "link": "https://huggingface.co/papers/2612.26861",
+   "link": "https://huggingface.co/papers/2612.26210",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-16T16:05",
-   "title_ar": "إجراءات البحث على الويب: تسخير نقاط نهاية البحث في المواقع للبحث التواكلي والاتحادي",
-   "summary_ar": "تبحث وكلاء النماذج اللغوية الكبيرة بشكل متزايد بمفردها أثناء حل المهام فيما يُعرف بالبحث التواكلي، وعادةً ما تستعلم عبر محرك بحث ويب عام واحد رغم امتلاك العديد من المواقع محركات خاصة بها تصل إلى صفحات يفوّتها المحرك العام. نقترح استخدام محركات البحث الخاصة بهذه المواقع لأجل البحث الاتحادي."
+   "published": "2026-12-16T09:25",
+   "title_ar": "سين كومبايلر: ابنِ أقل، ترَ أفضل من أجل استدلال مكاني عالي الكفاءة في استخدام الرموز عبر مقاطع الفيديو",
+   "summary_ar": "تتطلب الإجابة عن الأسئلة المكانية من فيديو أحادي الكاميرا استنتاج علاقات ثلاثية الأبعاد من سلسلة مشاهد ثنائية الأبعاد جزئية. وتتشتت الأدلة الخاصة بالسؤال عبر الزمن وزوايا الرؤية، مما يفرض على النموذج تحديد المشاهدات ذات الصلة وربطها ضمن إطار مرجعي مشترك."
   },
   {
-   "id": "2612.27220",
-   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-   "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in ",
+   "id": "2612.28819",
+   "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+   "abstract": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoni",
    "authors": [
-    "Or Tal",
-    "Yossi Adi"
+    "Ziwen Zhao",
+    "Haowei He",
+    "Shuangyong Song",
+    "Menglin Yang"
    ],
-   "link": "https://huggingface.co/papers/2612.27220",
+   "link": "https://huggingface.co/papers/2612.28819",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-16T00:00",
-   "title_ar": "DeFormer: فصل مصادر الموسيقى القائم على الفضاء الكامن لما يتجاوز المسارات الأربعة",
-   "summary_ar": "يهدف فصل مصادر الموسيقى إلى تفكيك تسجيل موسيقي مجسم (ستيريو) إلى مجموعة مسارات صوتية فردية يعزل كل منها آلة أو مجموعة آلات محددة. تفصل معظم الأنظمة حاليًا الخليط المعطى وفقًا لعرف المسارات الأربعة: الطبول، والجهير، والغناء، ومسار متبقٍ آخر."
+   "published": "2026-12-17T14:41",
+   "title_ar": "التفكيك الهندسي لمنطق الاستدلال في الفضاءات الكامنة",
+   "summary_ar": "تدرب طرق الاستدلال بسلسلة الأفكار الكامنة النماذج اللغوية الكبيرة على الاستدلال بحالات كامنة مستمرة، مما يقلص رموز سلسلة الأفكار اللغوية إلى ميزانية ثابتة صغيرة. ومع ذلك، تعتمد العديد من طرق الاستدلال الكامن كلياً على أهداف مكافأة النتائج التي تشرف فقط على وصول السلسلة الكامنة إلى الإجابة."
   },
   {
-   "id": "2612.26601",
-   "title": "Implicit Neural Tokenizers",
-   "abstract": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adaptin",
+   "id": "2612.29300",
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "abstract": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a hi",
    "authors": [
-    "Benjamin Minixhofer",
-    "Clara Meister",
-    "Omer Goldman",
-    "Anna Korhonen"
+    "Adilet Metinov"
    ],
-   "link": "https://huggingface.co/papers/2612.26601",
+   "link": "https://huggingface.co/papers/2612.29300",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-16T13:53",
-   "title_ar": "المُمَزِّئات العصبية الضمنية",
-   "summary_ar": "نُقدّم المُمَزِّئات العصبية الضمنية (INTs) بوصفها بدائل عصبية لمُمَزِّئات الكلمات الفرعية. وفي حين تطلّب تدريب المُمَزِّئ تدريبًا شاملاً من البداية إلى النهاية جنبًا إلى جنب مع نموذج اللغة بنيةً مخصصة حتى الآن، فإن المُمَزِّئات العصبية الضمنية تتوافق مع البنية الحالية."
+   "published": "2026-12-17T18:13",
+   "title_ar": "محجوب لا مٌزال: الذكر النظيف للمُحفِّز يرفع عتبة التسميم لكنه يُبقي الباب الخلفي خفياً",
+   "summary_ar": "تكفي قرابة 250 وثيقة مسمومة لزرع باب خلفي في النماذج اللغوية بصرف النظر عن حجم المدونة، غير أن هذا الاستنتاج بُني على عدم ورود المحفز في نص نظيف قط. وبناءً عليه، يغير الباحثون الأدلة المضادة المتمثلة في وثائق نظيفة يُتبع فيها المحفز بنص عادي، مع إعادة تدريب نماذج بأحجام من 70 مليون إلى مليار معامل من الصفر."
   },
   {
-   "id": "2612.27224",
-   "title": "NanoRelive: Interactive Video Replay in Real Time",
-   "abstract": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, w",
+   "id": "2612.29130",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "abstract": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize new",
    "authors": [
-    "Yue Chen",
-    "Xingyu Chen",
-    "Kaicheng Yu",
-    "Gerard Pons-Moll"
+    "Israel Ben David",
+    "Noam Issachar",
+    "Matan Levy",
+    "Dani Lischinski"
    ],
-   "link": "https://huggingface.co/papers/2612.27224",
+   "link": "https://huggingface.co/papers/2612.29130",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-16T00:00",
-   "title_ar": "NanoRelive: إعادة تشغيل الفيديو التفاعلية في الوقت الفعلي",
-   "summary_ar": "يتطلب التفاعل مع فيديو ملتقط تغذيةً بصريةً دقيقةً عندما يغير المستخدمون الكاميرا ويعاودون زيارة اللحظات ويعدلون الكائنات. نُقدّم NanoRelive، وهو إطار عمل لإعادة تشغيل الفيديو في الوقت الفعلي عبر مشاهد متنوعة من العالم الحقيقي، حيث تكمن فكرتنا الأساسية في تخزين العالم داخل وسيط مشهد قابل للتعديل."
+   "published": "2026-12-17T16:53",
+   "title_ar": "ستيريو غرافت: توليد فيديو مجسم من النص دون تدريب عبر التفريع المجسم",
+   "summary_ar": "يتطلب توليد الفيديو المجسم وجود منظورين يتفقان على الأسطح المشتركة مع التوليف المتماسك للمناطق التي تراها عين واحدة فقط. ويُقدَّم \"ستيريو غرافت\" كطريقة خالية من التدريب تحول نماذج توليد الفيديو من النص المجمدة إلى مولدات فيديو مجسم قابلة للتحكم."
   },
   {
-   "id": "2612.09835",
-   "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-   "abstract": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separates an explicit linear backbone from a selectable reference layer, averages same-position real-corpus",
+   "id": "2612.27258",
+   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+   "abstract": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, whether they name it (named) or only describe its attributes (attribute-based). On these prompts, steering the generation away from the IP is not enough to avoid it, and a protection must provide an alternative condition that specifies what should appear in place of the IP. Prompt rewriting and anchor-ba",
    "authors": [
-    "Kaixiang Shu"
+    "Akio Hayakawa",
+    "Masato Ishii",
+    "Takashi Shibuya",
+    "Yuki Mitsufuji"
    ],
-   "link": "https://huggingface.co/papers/2612.09835",
+   "link": "https://huggingface.co/papers/2612.27258",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-06T00:00",
-   "title_ar": "الكلمات كإحداثيات: استبدال المشفرات التلقائية المتناثرة بقواعد معجمية مضادة للواقع",
-   "summary_ar": "يؤدي استبدال الكلمات الفردية في النص الطبيعي، عبر نماذج GPT-2 Small وGemma-2-2B وLlama-3.1-8B، إلى إحداث اتجاهات في الحالات الخفية عبر الطبقات تعمم على سياقات غير مرئية وتوجه التنبؤات سببيًا. بناءً على هذه النتيجة، نُقدّم القاعدة المعجمية المضادة للواقع."
+   "published": "2026-12-16T12:46",
+   "title_ar": "أندر ستَدي: حماية الملكية الفكرية دون تدريب لتوليد الصور من النصوص عبر التدقيق المبكر المعتمد على المراجع والإصلاح المتصاعد",
+   "summary_ar": "يقترح البحث طريقة \"أندر ستَدي\" الخالية من التدريب لمنع نماذج توليد الصور من النصوص من إنشاء ملكية فكرية محمية، مثل شخصية ذات حقوق نشر، مع الحفاظ على بقية طلب المستخدم والمخرجات غير المرتبطة بالملكية. كما تُحدد المحاثات المشبعة التي تُنتج الملكية الفكرية مع كل بذرة تقريباً."
   },
   {
-   "id": "2612.19034",
-   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-   "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual s",
+   "id": "2612.27478",
+   "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+   "abstract": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generation, and this inefficiency is more severe in practice, as a user may try several prompts and seeds but intend to keep only the most desirable image. Existing solutions either use larger image patches, which lose fine detail, or upsample a low-resolution sample in a separate stage, which changes the desired content or adds little detail. We observe that pixel space allows high-resolution generation to be decoupled acros",
    "authors": [
-    "Sara Pieri",
-    "Paul Pacaud",
-    "Josef Sivic",
-    "Shizhe Chen"
+    "Lehan Yang",
+    "Haitian Zheng",
+    "Zhifei Zhang",
+    "Daniel Lin"
    ],
-   "link": "https://huggingface.co/papers/2612.19034",
+   "link": "https://huggingface.co/papers/2612.27478",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-11T00:00",
-   "title_ar": "PLAMI: وكلاء روبوتات أكفاء للمناولة طويلة المدى",
-   "summary_ar": "توفر نماذج الرؤية واللغة والعمل تنفيذًا فعالًا للإجراءات لكنها تظل محدودة في الاستدلال طويل المدى والتعافي من الأخطاء. يتيح الوكلاء متعددو الأغراض قدرات تكميلية في الاستدلال والتكيف، إلا أن التحكم المباشر بالروبوت يفرض عبئًا استدلاليًا كبيرًا؛ مما يدعو للجمع بينهما."
+   "published": "2026-12-16T20:01",
+   "title_ar": "بكسل بريزم: انتشار بكسلي عالي الدقة وفعال مع معاينة فائقة الدقة",
+   "summary_ar": "تُعد نماذج الانتشار البكسلي مولدات قوية لتحويل النصوص إلى صور بدقة عالية على مستوى البكسل. ومع ذلك، فإن معظمها لم يعالج بكفاءة مسألة التوليد عالي الدقة، وهو قصور تزداد حدته عملياً عندما يجرب المستخدم محاثات وبذوراً متعددة دون الاحتفاظ بها جميعاً."
   }
  ],
  "n": 6
