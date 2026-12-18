@@ -1,105 +1,107 @@
 {
- "updated": "2026-12-18T07:52+00:00",
+ "updated": "2026-12-18T23:04+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.26210",
-   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-   "abstract": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCo",
+   "id": "2612.22924",
+   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+   "abstract": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrai",
    "authors": [
-    "Yiming Zhang",
-    "Yixiang Hu",
-    "Peijun Dong",
-    "Shaofeng Zhang"
+    "Khiem Vuong",
+    "Nikhil Keetha",
+    "Johannes Schönberger",
+    "Lorenzo Bertoni"
    ],
-   "link": "https://huggingface.co/papers/2612.26210",
+   "link": "https://huggingface.co/papers/2612.22924",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-16T09:25",
-   "title_ar": "سين كومبايلر: ابنِ أقل، ترَ أفضل من أجل استدلال مكاني عالي الكفاءة في استخدام الرموز عبر مقاطع الفيديو",
-   "summary_ar": "تتطلب الإجابة عن الأسئلة المكانية من فيديو أحادي الكاميرا استنتاج علاقات ثلاثية الأبعاد من سلسلة مشاهد ثنائية الأبعاد جزئية. وتتشتت الأدلة الخاصة بالسؤال عبر الزمن وزوايا الرؤية، مما يفرض على النموذج تحديد المشاهدات ذات الصلة وربطها ضمن إطار مرجعي مشترك."
+   "published": "2026-12-14T18:55",
+   "title_ar": "سورواند: توليد فيديو 360 درجة قابل للتحكم بالكاميرا من مشاهد متفرقة عبر التكييف ثلاثي الأبعاد المستمر",
+   "summary_ar": "يتيح توليد فيديو 360 درجة قابل للتحكم في الكاميرا من بضع صور منظورية استكشافًا غامرًا لمشاهد العالم الحقيقي. تدمج الطرق الحالية لإعادة تركيب المشاهد الجديدة عادةً بين إعادة البناء ثلاثي الأبعاد والانتشار المسبق للفيديو، لكنها تنتج مقاطع فيديو منظورية بمجال رؤية ضيق."
   },
   {
-   "id": "2612.28819",
-   "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-   "abstract": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoni",
+   "id": "2612.27739",
+   "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+   "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that sc",
    "authors": [
-    "Ziwen Zhao",
-    "Haowei He",
-    "Shuangyong Song",
-    "Menglin Yang"
+    "Davi Bastos Costa",
+    "James Evans",
+    "Chenhao Tan"
    ],
-   "link": "https://huggingface.co/papers/2612.28819",
+   "link": "https://huggingface.co/papers/2612.27739",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T14:41",
-   "title_ar": "التفكيك الهندسي لمنطق الاستدلال في الفضاءات الكامنة",
-   "summary_ar": "تدرب طرق الاستدلال بسلسلة الأفكار الكامنة النماذج اللغوية الكبيرة على الاستدلال بحالات كامنة مستمرة، مما يقلص رموز سلسلة الأفكار اللغوية إلى ميزانية ثابتة صغيرة. ومع ذلك، تعتمد العديد من طرق الاستدلال الكامن كلياً على أهداف مكافأة النتائج التي تشرف فقط على وصول السلسلة الكامنة إلى الإجابة."
+   "published": "2026-12-17T01:36",
+   "title_ar": "أطلس BSM: القوى والمادة لما وراء النموذج القياسي",
+   "summary_ar": "تمثل القوى والمادة المكونات الأساسية للنموذج القياسي وتُستخدم كنقطة انطلاق لتصنيف امتداداته في أطلس BSM (bsm-atlas.org). يُسجل كل مدخل جبر المقياس للنظرية، وتمثيلات لورنتز والمقياس لحقول المادة الخاصة بها، بالإضافة إلى تعدديتها."
   },
   {
-   "id": "2612.29300",
-   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-   "abstract": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a hi",
+   "id": "2612.28290",
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+   "abstract": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web",
    "authors": [
-    "Adilet Metinov"
+    "Siqi Miao",
+    "Xuehan Xiong",
+    "Youbao Tang",
+    "Bo Wu"
    ],
-   "link": "https://huggingface.co/papers/2612.29300",
+   "link": "https://huggingface.co/papers/2612.28290",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T18:13",
-   "title_ar": "محجوب لا مٌزال: الذكر النظيف للمُحفِّز يرفع عتبة التسميم لكنه يُبقي الباب الخلفي خفياً",
-   "summary_ar": "تكفي قرابة 250 وثيقة مسمومة لزرع باب خلفي في النماذج اللغوية بصرف النظر عن حجم المدونة، غير أن هذا الاستنتاج بُني على عدم ورود المحفز في نص نظيف قط. وبناءً عليه، يغير الباحثون الأدلة المضادة المتمثلة في وثائق نظيفة يُتبع فيها المحفز بنص عادي، مع إعادة تدريب نماذج بأحجام من 70 مليون إلى مليار معامل من الصفر."
+   "published": "2026-12-17T09:52",
+   "title_ar": "التدريب عند حدود القدرة: وكلاء بحث يطورون أنفسهم عبر تركيب المهام الموجه بالسياسات",
+   "summary_ar": "يتيح البحث للوكلاء فحص الأسئلة الخارجة عن بيانات تدريبهم عبر دمج الأدلة عبر الصفحات. يمكن للتدريب اللاحق تعليم الوكلاء الاحتفاظ بالنتائج أثناء عمليات البحث الطويلة، وتقدير كفاية الأدلة للإجابة، واختيار الأدوات والاستعلامات لسد الثغرات."
   },
   {
-   "id": "2612.29130",
-   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-   "abstract": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize new",
+   "id": "2612.29393",
+   "title": "Benchmarking Embodied Fluid Intelligence",
+   "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's ",
    "authors": [
-    "Israel Ben David",
-    "Noam Issachar",
-    "Matan Levy",
-    "Dani Lischinski"
+    "Boyang Deng",
+    "Carl Vondrick",
+    "Raja Giryes",
+    "Santhosh Kumar Ramakrishnan"
    ],
-   "link": "https://huggingface.co/papers/2612.29130",
+   "link": "https://huggingface.co/papers/2612.29393",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T16:53",
-   "title_ar": "ستيريو غرافت: توليد فيديو مجسم من النص دون تدريب عبر التفريع المجسم",
-   "summary_ar": "يتطلب توليد الفيديو المجسم وجود منظورين يتفقان على الأسطح المشتركة مع التوليف المتماسك للمناطق التي تراها عين واحدة فقط. ويُقدَّم \"ستيريو غرافت\" كطريقة خالية من التدريب تحول نماذج توليد الفيديو من النص المجمدة إلى مولدات فيديو مجسم قابلة للتحكم."
+   "published": "2026-12-17T18:51",
+   "title_ar": "قياس الذكاء السائل المتجسد",
+   "summary_ar": "ندرس الذكاء السائل المتجسد، وهو القدرة على استنتاج البنية القابلة للتنفيذ في بيئة غير مألوفة واستغلالها بكفاءة من منظور الشخص الأول في بيئات غامرة ثلاثية الأبعاد. ونقدم \"Flint\"، وهو معيار قياس يضم 283 لغزًا فيزيائيًا جرى إعدادها في بيئات غامرة."
   },
   {
-   "id": "2612.27258",
-   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
-   "abstract": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, whether they name it (named) or only describe its attributes (attribute-based). On these prompts, steering the generation away from the IP is not enough to avoid it, and a protection must provide an alternative condition that specifies what should appear in place of the IP. Prompt rewriting and anchor-ba",
+   "id": "2612.25628",
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific an",
    "authors": [
-    "Akio Hayakawa",
-    "Masato Ishii",
-    "Takashi Shibuya",
-    "Yuki Mitsufuji"
+    "Renxiong Wang",
+    "Jingxuan Fan",
+    "Xueying Ding",
+    "Harish Adsule"
    ],
-   "link": "https://huggingface.co/papers/2612.27258",
+   "link": "https://huggingface.co/papers/2612.25628",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-16T12:46",
-   "title_ar": "أندر ستَدي: حماية الملكية الفكرية دون تدريب لتوليد الصور من النصوص عبر التدقيق المبكر المعتمد على المراجع والإصلاح المتصاعد",
-   "summary_ar": "يقترح البحث طريقة \"أندر ستَدي\" الخالية من التدريب لمنع نماذج توليد الصور من النصوص من إنشاء ملكية فكرية محمية، مثل شخصية ذات حقوق نشر، مع الحفاظ على بقية طلب المستخدم والمخرجات غير المرتبطة بالملكية. كما تُحدد المحاثات المشبعة التي تُنتج الملكية الفكرية مع كل بذرة تقريباً."
+   "published": "2026-12-15T00:00",
+   "title_ar": "FEAL: الاختبار الأول للمختبرات المعتمدة على الوكلاء",
+   "summary_ar": "يعيد وكلاء الذكاء الاصطناعي تشكيل الاكتشاف العلمي بمساعدة العلماء في توليد الفرضيات، وتصميم التجارب، وتفسير البيانات. وفي بعض المختبرات، يتولى هؤلاء الوكلاء تشغيل المعدات وتحديد ما يجب قياسه تاليًا، وهو ما يتطلب منهم التعرف على حالات فشل القياس."
   },
   {
-   "id": "2612.27478",
-   "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
-   "abstract": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generation, and this inefficiency is more severe in practice, as a user may try several prompts and seeds but intend to keep only the most desirable image. Existing solutions either use larger image patches, which lose fine detail, or upsample a low-resolution sample in a separate stage, which changes the desired content or adds little detail. We observe that pixel space allows high-resolution generation to be decoupled acros",
+   "id": "2612.29367",
+   "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+   "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a",
    "authors": [
-    "Lehan Yang",
-    "Haitian Zheng",
-    "Zhifei Zhang",
-    "Daniel Lin"
+    "Shuhong Zheng",
+    "Sushant Veer",
+    "Thomas Tian",
+    "Han Qi"
    ],
-   "link": "https://huggingface.co/papers/2612.27478",
+   "link": "https://huggingface.co/papers/2612.29367",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-16T20:01",
-   "title_ar": "بكسل بريزم: انتشار بكسلي عالي الدقة وفعال مع معاينة فائقة الدقة",
-   "summary_ar": "تُعد نماذج الانتشار البكسلي مولدات قوية لتحويل النصوص إلى صور بدقة عالية على مستوى البكسل. ومع ذلك، فإن معظمها لم يعالج بكفاءة مسألة التوليد عالي الدقة، وهو قصور تزداد حدته عملياً عندما يجرب المستخدم محاثات وبذوراً متعددة دون الاحتفاظ بها جميعاً."
+   "published": "2026-12-17T00:00",
+   "title_ar": "DangerWorld لسياسة أكثر أمانًا: تعلّم نماذج عالم بالغة الأهمية للسلامة من أجل سياسات قيادة ذاتية أكثر أمانًا",
+   "summary_ar": "توفر نماذج العالم طريقة قابلة للتوسع لتوليد سيناريوهات القيادة الذاتية لتدريب السياسات وتقييمها. ومع ذلك، تُدرب نماذج العالم الحالية في الغالب على مقاطع قيادة آمنة، مما يجعلها متحيزة نحو توليد مسارات مستقبلية آمنة ظاهريًا حتى مع وجود تاريخ قيادة مرصود."
   }
  ],
  "n": 6
