@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-18T23:04+00:00",
+ "updated": "2026-12-19T13:59+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
+  {
+   "id": "2612.23707",
+   "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+   "abstract": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY,",
+   "authors": [
+    "Mickel Liu",
+    "Arman Zharmagambetov",
+    "Liwei Jiang",
+    "Jacqueline He"
+   ],
+   "link": "https://huggingface.co/papers/2612.23707",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-15T00:00",
+   "title_ar": "خوض اللعبة الطويلة: اللعب الذاتي التنافسي للأمان متعدد الجولات",
+   "summary_ar": "قد ترفض النماذج اللغوية الطلب الضار المباشر، لكنها تستجيب غالبًا حين يجزئ المهاجم الهدف عبر جولات متعددة ويكيف كل متابعة وفقًا لردود النموذج السابقة. تصبح مجموعات بيانات الأمان الثابتة متعددة الجولات خارج السياسة مع تحديث المدافع، في حين يعالج اللعب الذاتي عبر الإنترنت ذلك."
+  },
   {
    "id": "2612.22924",
    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
@@ -16,8 +33,8 @@
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-14T18:55",
-   "title_ar": "سورواند: توليد فيديو 360 درجة قابل للتحكم بالكاميرا من مشاهد متفرقة عبر التكييف ثلاثي الأبعاد المستمر",
-   "summary_ar": "يتيح توليد فيديو 360 درجة قابل للتحكم في الكاميرا من بضع صور منظورية استكشافًا غامرًا لمشاهد العالم الحقيقي. تدمج الطرق الحالية لإعادة تركيب المشاهد الجديدة عادةً بين إعادة البناء ثلاثي الأبعاد والانتشار المسبق للفيديو، لكنها تنتج مقاطع فيديو منظورية بمجال رؤية ضيق."
+   "title_ar": "سيرّاوند: توليد فيديو بزاوية 360 درجة قابل للتحكم بالكاميرا من مناظير متفرقة عبر التكييف ثلاثي الأبعاد المستمر",
+   "summary_ar": "يتيح توليد فيديو بزاوية 360 درجة قابل للتحكم بالكاميرا من بضع صور منظورية استكشافًا غامرًا لمشاهد العالم الحقيقي. تدمج الطرق الحالية لإعادة بناء المشاهد ثلاثية الأبعاد مع نماذج انتشار الفيديو، لكنها تنتج فيديوهات منظورية بمجال رؤية ضيق."
   },
   {
    "id": "2612.27739",
@@ -32,8 +49,8 @@
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-17T01:36",
-   "title_ar": "أطلس BSM: القوى والمادة لما وراء النموذج القياسي",
-   "summary_ar": "تمثل القوى والمادة المكونات الأساسية للنموذج القياسي وتُستخدم كنقطة انطلاق لتصنيف امتداداته في أطلس BSM (bsm-atlas.org). يُسجل كل مدخل جبر المقياس للنظرية، وتمثيلات لورنتز والمقياس لحقول المادة الخاصة بها، بالإضافة إلى تعدديتها."
+   "title_ar": "أطلس BSM: القوى والمادة فيما وراء النموذج القياسي",
+   "summary_ar": "تمثل القوى والمادة المكونات الأساسية للنموذج القياسي وتُعد نقطة انطلاق لتصنيف امتداداته في أطلس BSM المتاح عبر bsm-atlas.org. يُسجل كل مدخل جبر القياس للنظرية، وتمثيلات لورنتز والقياس لحقول مادتها، وتعددياتها."
   },
   {
    "id": "2612.28290",
@@ -49,8 +66,8 @@
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-17T09:52",
-   "title_ar": "التدريب عند حدود القدرة: وكلاء بحث يطورون أنفسهم عبر تركيب المهام الموجه بالسياسات",
-   "summary_ar": "يتيح البحث للوكلاء فحص الأسئلة الخارجة عن بيانات تدريبهم عبر دمج الأدلة عبر الصفحات. يمكن للتدريب اللاحق تعليم الوكلاء الاحتفاظ بالنتائج أثناء عمليات البحث الطويلة، وتقدير كفاية الأدلة للإجابة، واختيار الأدوات والاستعلامات لسد الثغرات."
+   "title_ar": "التدريب عند حدود القدرات: وكلاء بحث يطورون أنفسهم عبر تركيب المهام الموجه بالسياسات",
+   "summary_ar": "يتيح البحث للوكلاء استقصاء أسئلة تتجاوز بيانات تدريبهم عبر دمج الأدلة من صفحات متعددة. يمكن للتدريب اللاحق تعليم الوكلاء الاحتفاظ بالنتائج، وتقييم كفاية الأدلة للإجابة، واختيار الأدوات والاستعلامات لسد الثغرات."
   },
   {
    "id": "2612.29393",
@@ -67,7 +84,7 @@
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-17T18:51",
    "title_ar": "قياس الذكاء السائل المتجسد",
-   "summary_ar": "ندرس الذكاء السائل المتجسد، وهو القدرة على استنتاج البنية القابلة للتنفيذ في بيئة غير مألوفة واستغلالها بكفاءة من منظور الشخص الأول في بيئات غامرة ثلاثية الأبعاد. ونقدم \"Flint\"، وهو معيار قياس يضم 283 لغزًا فيزيائيًا جرى إعدادها في بيئات غامرة."
+   "summary_ar": "ندرس الذكاء السائل المتجسد، وهو القدرة على استنتاج البنية القابلة للتنفيذ لبيئة غير مألوفة واستغلالها بكفاءة من منظور الشخص الأول في بيئات ثلاثية الأبعاد غامرة. نقدم \"فلينت\" (Flint)، وهو معيار تقييم يضم 283 لغزًا فيزيائيًا أُعدت في بيئات غامرة."
   },
   {
    "id": "2612.25628",
@@ -83,25 +100,8 @@
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-15T00:00",
-   "title_ar": "FEAL: الاختبار الأول للمختبرات المعتمدة على الوكلاء",
-   "summary_ar": "يعيد وكلاء الذكاء الاصطناعي تشكيل الاكتشاف العلمي بمساعدة العلماء في توليد الفرضيات، وتصميم التجارب، وتفسير البيانات. وفي بعض المختبرات، يتولى هؤلاء الوكلاء تشغيل المعدات وتحديد ما يجب قياسه تاليًا، وهو ما يتطلب منهم التعرف على حالات فشل القياس."
-  },
-  {
-   "id": "2612.29367",
-   "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-   "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a",
-   "authors": [
-    "Shuhong Zheng",
-    "Sushant Veer",
-    "Thomas Tian",
-    "Han Qi"
-   ],
-   "link": "https://huggingface.co/papers/2612.29367",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T00:00",
-   "title_ar": "DangerWorld لسياسة أكثر أمانًا: تعلّم نماذج عالم بالغة الأهمية للسلامة من أجل سياسات قيادة ذاتية أكثر أمانًا",
-   "summary_ar": "توفر نماذج العالم طريقة قابلة للتوسع لتوليد سيناريوهات القيادة الذاتية لتدريب السياسات وتقييمها. ومع ذلك، تُدرب نماذج العالم الحالية في الغالب على مقاطع قيادة آمنة، مما يجعلها متحيزة نحو توليد مسارات مستقبلية آمنة ظاهريًا حتى مع وجود تاريخ قيادة مرصود."
+   "title_ar": "فيل (FEAL): الاختبار الأول للمختبرات المعتمدة على الوكلاء",
+   "summary_ar": "يعيد وكلاء الذكاء الاصطناعي تشكيل الاكتشاف العلمي عبر مساعدة العلماء في توليد الفرضيات، وتصميم التجارب، وتفسير البيانات. وفي بعض المختبرات، بات الوكلاء يشغلون المعدات ويحددون القياسات التالية، مما يتطلب منهم إدراك حالات فشل القياس."
   }
  ],
  "n": 6
