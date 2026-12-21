@@ -1,107 +1,101 @@
 {
- "updated": "2026-12-20T20:30+00:00",
+ "updated": "2026-12-21T10:08+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.23707",
-   "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-   "abstract": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY,",
+   "id": "2612.30317",
+   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+   "abstract": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high ",
    "authors": [
-    "Mickel Liu",
-    "Arman Zharmagambetov",
-    "Liwei Jiang",
-    "Jacqueline He"
+    "Jinyu Tian"
    ],
-   "link": "https://huggingface.co/papers/2612.23707",
+   "link": "https://huggingface.co/papers/2612.30317",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "خوض اللعبة الطويلة: اللعب الذاتي التنافسي من أجل السلامة متعددة الجولات",
-   "summary_ar": "قد ترفض النماذج اللغوية الطلب الضار عند طرحه مباشرة، لكنها تستجيب غالبًا عندما يقسم الخصم الهدف عبر جولات متعددة ويكيف كل متابعة وفقًا لردود النموذج السابقة. تصبح مجموعات بيانات السلامة متعددة الجولات الثابتة غير متوافقة مع السياسة المحدثة مع قيام المدافع بالتحديث."
+   "published": "2026-12-18T00:00",
+   "title_ar": "احتساب ضجيج البذرة في التدريب المسبق لنماذج اللغة: من تباين نقاط الحفظ إلى ترتيب الوصفات البديلة",
+   "summary_ar": "يوجّه التدريب المسبق لنماذج اللغة صغيرة الحجم بشكل معتاد اختيارات الوصفات والبنى للنماذج ذات المليارات من المعاملات، غير أن الطرق المختصرة لتوفير التكاليف تحجب في الغالب ضجيج البذرة العشوائية. ويعتمد فصل المكاسب الحقيقية عن ضجيج البذرة على ثلاثة أسئلة متتابعة تبدأ بما إذا كان يمكن تقدير التباين بين البذور من جولة تدريب واحدة."
   },
   {
-   "id": "2612.22924",
-   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-   "abstract": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrai",
+   "id": "2612.30467",
+   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+   "abstract": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-",
    "authors": [
-    "Khiem Vuong",
-    "Nikhil Keetha",
-    "Johannes Schönberger",
-    "Lorenzo Bertoni"
+    "Jinyu Tian"
    ],
-   "link": "https://huggingface.co/papers/2612.22924",
+   "link": "https://huggingface.co/papers/2612.30467",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-14T18:55",
-   "title_ar": "سوراويند: توليد فيديو بزاوية 360 درجة قابل للتحكم بالكاميرا من مناظير متفرقة عبر التكييف ثلاثي الأبعاد المستمر",
-   "summary_ar": "يتيح توليد فيديو بزاوية 360 درجة وقابل للتحكم بالكاميرا من بضع صور منظورية استكشافًا غامرًا لمشاهد العالم الحقيقي. غالبًا ما تجمع طرق تركيب المشاهد الجديدة الحالية بين إعادة البناء ثلاثي الأبعاد والبيانات السابقة لانتشار الفيديو، لكنها تولد مقاطع فيديو منظورية بمجال رؤية ضيق."
+   "published": "2026-12-18T00:00",
+   "title_ar": "متوسط الأوزان يُسقط المعرفة الحصرية خلسة: الاحتفاظ والتخصيص في دمج نماذج اللغة",
+   "summary_ar": "يتناول البحث ما إذا كان متوسط أوزان نماذج اللغة المضبوطة بدقة يجمع حقاً المعرفة المتخصصة لكل نموذج أصل، أم أنه يحافظ على القدرات المشتركة بينما يمحو الحقائق الحصرية لكل فرع بهدوء. ويستقصي الباحثون عدم تناسق الاحتفاظ هذا، حيث تحجب حواجز الخسارة المسطحة والدرجات الإجمالية القوية هذا الفقد الانتقائي."
   },
   {
-   "id": "2612.27739",
-   "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-   "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that sc",
+   "id": "2612.30946",
+   "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+   "abstract": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the ",
    "authors": [
-    "Davi Bastos Costa",
-    "James Evans",
-    "Chenhao Tan"
+    "Danial Namazifard",
+    "Peter Schneider-Kamp",
+    "Lukas Galke Poech"
    ],
-   "link": "https://huggingface.co/papers/2612.27739",
+   "link": "https://huggingface.co/papers/2612.30946",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T01:36",
-   "title_ar": "أطلس بي إس إم: القوى والمادة لما وراء النموذج القياسي",
-   "summary_ar": "تعد القوى والمادة المكونين المحددين للنموذج القياسي، وتشكلان نقطة انطلاق لتصنيف امتداداته في أطلس \"بي إس إم\". يسجل كل إدخال جبر المقياس للنظرية، وتمثيلات لورنتز والمقياس لحقول المادة الخاصة بها، وتعددياتها."
+   "published": "2026-12-18T00:00",
+   "title_ar": "CoTWatch: أوراكل التنشيطات بوصفها مراقبات لسلاسل الأفكار",
+   "summary_ar": "تُعدّ أوراكل التنشيطات نماذج مدربة للإجابة عن أسئلة باللغة الطبيعية حول تنشيطات نموذج ما. ويستقصي هذا البحث مدى ملاءمة هذه الأوراكل للعمل كمراقبات لسلاسل الأفكار بهدف رصد مسارات التفكير التي قد تكون خطيرة، مع دراسة فعاليتها على هذه السلاسل بشكل حاسم."
   },
   {
-   "id": "2612.28290",
-   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-   "abstract": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web",
+   "id": "2612.30465",
+   "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+   "abstract": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual represe",
    "authors": [
-    "Siqi Miao",
-    "Xuehan Xiong",
-    "Youbao Tang",
-    "Bo Wu"
+    "Jinhua Zhang",
+    "Leheng Zhang",
+    "Wei Long",
+    "Zihong Zhang"
    ],
-   "link": "https://huggingface.co/papers/2612.28290",
+   "link": "https://huggingface.co/papers/2612.30465",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T09:52",
-   "title_ar": "التدريب عند حدود القدرة: وكلاء بحث يطورون أنفسهم عبر تركيب المهام الموجه بالسياسة",
-   "summary_ar": "يتيح البحث للوكلاء استقصاء الأسئلة التي تتجاوز بيانات تدريبهم عن طريق دمج الأدلة عبر الصفحات. يمكن لتدريب ما بعد المعالجة تعليم الوكلاء الاحتفاظ بالنتائج عبر عمليات البحث الطويلة، وتحديد متى تدعم الأدلة الإجابة، واختيار الأدوات والاستعلامات لسد الثغرات."
+   "published": "2026-12-18T00:00",
+   "title_ar": "تعلم تمثيلات بصرية بهرم مكاني لتوليد الصور ذاتي الانحدار",
+   "summary_ar": "يعتمد توليد الصور ذاتي الانحدار على مكونين مترابطين هما تمثيل الرموز البصرية ونمذجة توزيعها. وتحافظ العديد من مجزئات الرموز الحالية على التطابق المكاني عبر شبكات أحادية المقياس أو تجمع المعلومات الشاملة بتسلسلات مسطحة، مما يترك تنظيم الرموز جانباً."
   },
   {
-   "id": "2612.29393",
-   "title": "Benchmarking Embodied Fluid Intelligence",
-   "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's ",
+   "id": "2612.13841",
+   "title": "Cloning Atari Worlds: Learning Games in the Weights",
+   "abstract": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from interaction data. Evaluation with agents unseen during world-model training covers 17,290 complete episodes across 26 Atari games, with episodes lasting up to 20,000 frames. Claws achieves 99.999% exact next-state prediction accuracy across 119 million frames, with 93.4% of complete episodes reprod",
    "authors": [
-    "Boyang Deng",
-    "Carl Vondrick",
-    "Raja Giryes",
-    "Santhosh Kumar Ramakrishnan"
+    "Zaishuo Xia",
+    "Shawheen Naderi",
+    "Weyl Lu",
+    "Yubei Chen"
    ],
-   "link": "https://huggingface.co/papers/2612.29393",
+   "link": "https://huggingface.co/papers/2612.13841",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T18:51",
-   "title_ar": "قياس الذكاء السائل المتجسد",
-   "summary_ar": "ندرس الذكاء السائل المتجسد، وهو القدرة على استنتاج البنية القابلة للتنفيذ لبيئة غير مألوفة واستغلالها بكفاءة من منظور الشخص الأول في بيئات ثلاثية الأبعاد غامرة. نقدم \"فلينت\"، وهو معيار يتكون من 283 لغزًا فيزيائيًا جرى إعدادها في بيئات غامرة."
+   "published": "2026-12-18T00:00",
+   "title_ar": "استنساخ عوالم أتاري: تعلم الألعاب داخل الأوزان",
+   "summary_ar": "يتناول البحث ما إذا كان بإمكان نموذج العالم استنساخ ألعاب أتاري بأمانة داخل أوزانه لدرجة تكفي لاستبدال المحاكي الأصلي، وتحويل بيانات التفاعل إلى بيئة قابلة لإعادة الاستخدام للعب المستمر وتعلم السياسات. ويقدم الباحثون نظام \"Claws\" الذي يتعلم محاكيات الألعاب العصبية من تلك البيانات."
   },
   {
-   "id": "2612.25628",
-   "title": "FEAL: The First Exam for Agentic Laboratories",
-   "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific an",
+   "id": "2612.19990",
+   "title": "Can Video Generation Models Really Learn to Reason?",
+   "abstract": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, test",
    "authors": [
-    "Renxiong Wang",
-    "Jingxuan Fan",
-    "Xueying Ding",
-    "Harish Adsule"
+    "Hongji Chen",
+    "Jingqi Tong",
+    "Hangcheng Li",
+    "Mingzhe Li"
    ],
-   "link": "https://huggingface.co/papers/2612.25628",
+   "link": "https://huggingface.co/papers/2612.19990",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "فيل: الاختبار الأول للمختبرات المعتمدة على الوكلاء",
-   "summary_ar": "يعيد وكلاء الذكاء الاصطناعي تشكيل الاكتشاف العلمي من خلال مساعدة العلماء في توليد الفرضيات وتصميم التجارب وتفسير البيانات. يشغل الوكلاء حاليًا المعدات في بعض المختبرات ويقررون ما يجب قياسه تاليًا، وتتطلب هذه الاستقلالية أن يدرك الوكلاء متى يفشل القياس."
+   "published": "2026-12-12T00:00",
+   "title_ar": "هل يمكن لنماذج توليد الفيديو أن تتعلم التفكير المنطقي حقاً؟",
+   "summary_ar": "تشير دراسات حديثة إلى امتلاك نماذج توليد الفيديو المدربة مسبقاً إمكانات للتفكير البصري، وتطبق التدريب اللاحق لتطوير تفكير منطقي قابل للتعميم. ومع ذلك، يبقى السؤال الجوهري قائماً حول ما إذا كانت هذه النماذج قادرة حقاً على تعلم التفكير عبر التدريب اللاحق، أم أنها تكتفي فقط بملاءمة مهام مألوفة."
   }
  ],
  "n": 6
