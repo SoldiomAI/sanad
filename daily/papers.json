@@ -1,101 +1,102 @@
 {
- "updated": "2026-12-21T10:08+00:00",
+ "updated": "2026-12-22T02:35+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.30317",
-   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-   "abstract": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high ",
+   "id": "2612.30218",
+   "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+   "abstract": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each ne",
    "authors": [
-    "Jinyu Tian"
+    "Yuxuan Yan",
+    "Shiqi Jiang",
+    "Siru Chen",
+    "Ruichun Ma"
    ],
-   "link": "https://huggingface.co/papers/2612.30317",
+   "link": "https://huggingface.co/papers/2612.30218",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-18T00:00",
-   "title_ar": "احتساب ضجيج البذرة في التدريب المسبق لنماذج اللغة: من تباين نقاط الحفظ إلى ترتيب الوصفات البديلة",
-   "summary_ar": "يوجّه التدريب المسبق لنماذج اللغة صغيرة الحجم بشكل معتاد اختيارات الوصفات والبنى للنماذج ذات المليارات من المعاملات، غير أن الطرق المختصرة لتوفير التكاليف تحجب في الغالب ضجيج البذرة العشوائية. ويعتمد فصل المكاسب الحقيقية عن ضجيج البذرة على ثلاثة أسئلة متتابعة تبدأ بما إذا كان يمكن تقدير التباين بين البذور من جولة تدريب واحدة."
+   "title_ar": "إيتاك: ملاحة تجسيدية عامة بذاكرة ترابطية متطورة وتسخير وكيلي",
+   "summary_ar": "تتطلب الملاحة التجسيدية العامة من الروبوت فهم الطلبات بأي شكل والوصول إلى المكان الصحيح في أي بيئة. يقدم البحث نظام \"إيتاك\" الذي يجمع بين نموذج رؤية ولغة ونموذج ملاحة بالرؤية واللغة جاهزَين، وتعتمد نواته على ذاكرة ترابطية متطورة."
   },
   {
-   "id": "2612.30467",
-   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-   "abstract": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-",
+   "id": "2612.29654",
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "abstract": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an F_2-optimal 5-product bilinear stage), Re",
    "authors": [
-    "Jinyu Tian"
+    "T. J. Barton"
    ],
-   "link": "https://huggingface.co/papers/2612.30467",
+   "link": "https://huggingface.co/papers/2612.29654",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-17T00:00",
+   "title_ar": "محصلات خالية من القسمة، ومجموع جزئي قياسي لجميع الكثافات، وعلاقات ترابط جبرية على المنحنيات الإهليلجية",
+   "summary_ar": "باستخدام اكتشاف متعدد النماذج مبني على اللامتغيرات ومدعوم بالتحقق عبر نواة Lean 4.37.0 البسيطة، يثبت البحث ست نتائج تشمل الحوسبة الرمزية وخوارزميات المجموع الجزئي ومثاليات جمع المنحنيات الإهليلجية والبرمجة الخطية المستقيمة الصحيحة."
+  },
+  {
+   "id": "2612.29781",
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+   "abstract": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cut",
+   "authors": [
+    "T. J. Barton",
+    "DX Research Group"
+   ],
+   "link": "https://huggingface.co/papers/2612.29781",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-17T00:00",
+   "title_ar": "تنسيق فاقد للذاكرة: اكتشاف رياضي وكيلي متعدد النماذج بميزانيات رموز صغيرة",
+   "summary_ar": "تتبع أنظمة البحث الذاتي الحالية تصميمين هما: التفكير الموسع لنموذج مفرد أو حلقات الوكلاء المتعددين المهندسة سياقيًا والتي تمرر ملخصات سردية متزايدة عبر الجولات. يُجري البحث تدقيقًا لـ 809 جلسات طويلة السياق تشمل 74,175 خطوة تخطيط."
+  },
+  {
+   "id": "2612.08468",
+   "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+   "abstract": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We propose a privacy-preserving framework in which a small on-device VLM encoder learns to produce privacy-protected video embeddings for a frozen cloud VLM decoder that answers approved action and object questions. We introduce a Linkability Suppression Loss (LSL) that combines action conditioning and",
+   "authors": [
+    "Carlos Hinojosa",
+    "Jhon Lopez",
+    "Bernard Ghanem"
+   ],
+   "link": "https://huggingface.co/papers/2612.08468",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-05T00:00",
+   "title_ar": "فهم الفيديو مع الحفاظ على الخصوصية باستخدام نماذج رؤية ولغة صغيرة",
+   "summary_ar": "تتيح التطورات في نماذج الرؤية واللغة للأنظمة المنزلية الذكية فهم الأنشطة البشرية، كما يحافظ الاستدلال التشاركي على بقاء الفيديو الخام محليًا بإرسال تضميناته إلى السحابة. ومع ذلك، لا تزال هذه التضمينات قادرة على كشف الهوية والموقع والروابط عبر التسجيلات."
+  },
+  {
+   "id": "2612.31221",
+   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+   "abstract": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoders",
+   "authors": [
+    "Florian Hönicke",
+    "Saba Sturua",
+    "Quentin Herreros",
+    "Michael Günther"
+   ],
+   "link": "https://huggingface.co/papers/2612.31221",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-18T00:00",
-   "title_ar": "متوسط الأوزان يُسقط المعرفة الحصرية خلسة: الاحتفاظ والتخصيص في دمج نماذج اللغة",
-   "summary_ar": "يتناول البحث ما إذا كان متوسط أوزان نماذج اللغة المضبوطة بدقة يجمع حقاً المعرفة المتخصصة لكل نموذج أصل، أم أنه يحافظ على القدرات المشتركة بينما يمحو الحقائق الحصرية لكل فرع بهدوء. ويستقصي الباحثون عدم تناسق الاحتفاظ هذا، حيث تحجب حواجز الخسارة المسطحة والدرجات الإجمالية القوية هذا الفقد الانتقائي."
+   "title_ar": "jina-embeddings-v5.1-omni: تحسين التضمينات عبر المهام والوسائط المتعددة",
+   "summary_ar": "يقدم البحث طرازي jina-embeddings-v5.1-omni-nano و jina-embeddings-v5.1-omni-small، وهما نموذجا تضمين متعددا الوسائط للنصوص والصور والمستندات والفيديو والصوت. يُقَيَّم كلا النموذجين على خمسة معايير تغطي هذه الوسائط مجتمعة ومختلطة."
   },
   {
-   "id": "2612.30946",
-   "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-   "abstract": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the ",
+   "id": "2612.22925",
+   "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+   "abstract": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion trans",
    "authors": [
-    "Danial Namazifard",
-    "Peter Schneider-Kamp",
-    "Lukas Galke Poech"
+    "Qi Wu",
+    "Tarasha Khurana",
+    "Deva Ramanan",
+    "Khiem Vuong"
    ],
-   "link": "https://huggingface.co/papers/2612.30946",
+   "link": "https://huggingface.co/papers/2612.22925",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-18T00:00",
-   "title_ar": "CoTWatch: أوراكل التنشيطات بوصفها مراقبات لسلاسل الأفكار",
-   "summary_ar": "تُعدّ أوراكل التنشيطات نماذج مدربة للإجابة عن أسئلة باللغة الطبيعية حول تنشيطات نموذج ما. ويستقصي هذا البحث مدى ملاءمة هذه الأوراكل للعمل كمراقبات لسلاسل الأفكار بهدف رصد مسارات التفكير التي قد تكون خطيرة، مع دراسة فعاليتها على هذه السلاسل بشكل حاسم."
-  },
-  {
-   "id": "2612.30465",
-   "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
-   "abstract": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual represe",
-   "authors": [
-    "Jinhua Zhang",
-    "Leheng Zhang",
-    "Wei Long",
-    "Zihong Zhang"
-   ],
-   "link": "https://huggingface.co/papers/2612.30465",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-18T00:00",
-   "title_ar": "تعلم تمثيلات بصرية بهرم مكاني لتوليد الصور ذاتي الانحدار",
-   "summary_ar": "يعتمد توليد الصور ذاتي الانحدار على مكونين مترابطين هما تمثيل الرموز البصرية ونمذجة توزيعها. وتحافظ العديد من مجزئات الرموز الحالية على التطابق المكاني عبر شبكات أحادية المقياس أو تجمع المعلومات الشاملة بتسلسلات مسطحة، مما يترك تنظيم الرموز جانباً."
-  },
-  {
-   "id": "2612.13841",
-   "title": "Cloning Atari Worlds: Learning Games in the Weights",
-   "abstract": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from interaction data. Evaluation with agents unseen during world-model training covers 17,290 complete episodes across 26 Atari games, with episodes lasting up to 20,000 frames. Claws achieves 99.999% exact next-state prediction accuracy across 119 million frames, with 93.4% of complete episodes reprod",
-   "authors": [
-    "Zaishuo Xia",
-    "Shawheen Naderi",
-    "Weyl Lu",
-    "Yubei Chen"
-   ],
-   "link": "https://huggingface.co/papers/2612.13841",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-18T00:00",
-   "title_ar": "استنساخ عوالم أتاري: تعلم الألعاب داخل الأوزان",
-   "summary_ar": "يتناول البحث ما إذا كان بإمكان نموذج العالم استنساخ ألعاب أتاري بأمانة داخل أوزانه لدرجة تكفي لاستبدال المحاكي الأصلي، وتحويل بيانات التفاعل إلى بيئة قابلة لإعادة الاستخدام للعب المستمر وتعلم السياسات. ويقدم الباحثون نظام \"Claws\" الذي يتعلم محاكيات الألعاب العصبية من تلك البيانات."
-  },
-  {
-   "id": "2612.19990",
-   "title": "Can Video Generation Models Really Learn to Reason?",
-   "abstract": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, test",
-   "authors": [
-    "Hongji Chen",
-    "Jingqi Tong",
-    "Hangcheng Li",
-    "Mingzhe Li"
-   ],
-   "link": "https://huggingface.co/papers/2612.19990",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-12T00:00",
-   "title_ar": "هل يمكن لنماذج توليد الفيديو أن تتعلم التفكير المنطقي حقاً؟",
-   "summary_ar": "تشير دراسات حديثة إلى امتلاك نماذج توليد الفيديو المدربة مسبقاً إمكانات للتفكير البصري، وتطبق التدريب اللاحق لتطوير تفكير منطقي قابل للتعميم. ومع ذلك، يبقى السؤال الجوهري قائماً حول ما إذا كانت هذه النماذج قادرة حقاً على تعلم التفكير عبر التدريب اللاحق، أم أنها تكتفي فقط بملاءمة مهام مألوفة."
+   "published": "2026-12-14T00:00",
+   "title_ar": "جين ماب: توسيع نطاق إعادة البناء ثلاثي الأبعاد بالتمرير الأمامي باستخدام مسبقات الفيديو التوليدية",
+   "summary_ar": "تعتمد معظم نماذج إعادة البناء ثلاثي الأبعاد متعددة المشاهد على مشفرات صور مدربة ذاتيًا بالتقطير. يوضح البحث أن نماذج انتشار الفيديو توفر أساسًا أقوى لتوسيع نطاق إعادة البناء ثلاثي الأبعاد، محققة مكاسب أكبر في الدقة الهندسية مع زيادة سعة النموذج المدرب مسبقًا."
   }
  ],
  "n": 6
