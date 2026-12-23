@@ -1609,7 +1609,37 @@ json.dump({"updated":datetime.now(timezone.utc).isoformat(timespec="minutes"),"c
 print(f"🗞️ news.json: {sum(len(v) for v in cats.values())} خبرًا في {len(cats)} أقسام"
       + (f" · 🛡️ أُسقط {_STALE_DROP[0]} خبرًا أقدمَ من {FRESH_MAX_H:.0f}س" if _STALE_DROP[0] else ""))
 
-# ═══ Grok: حصيلة الأزمة + عاجل من X (محسَّن بالكاش) ═══
+# ═══ Full Power: merge live sources (Telegram + X + YouTube) ═══
+try:
+    import os as _os
+    _live_path = _os.path.join(_os.path.dirname(__file__), "..", "daily", "news_live.json")
+    if _os.path.exists(_live_path):
+        with open(_live_path) as _f:
+            _live = json.load(_f)
+        _merged = 0
+        for _cat, _litems in (_live.get("cats") or {}).items():
+            cats.setdefault(_cat, [])
+            for _it in _litems:
+                _entry = {
+                    "head": _it.get("head") or _it.get("text", "")[:200],
+                    "src": _it.get("src") or "",
+                    "grade": _it.get("grade") or "",
+                    "link": _it.get("link") or "",
+                    "fa": False,
+                    "at": _it.get("at") or "",
+                    "live": True,
+                    "platform": _it.get("platform") or "",
+                }
+                cats[_cat].append(_entry)
+                _merged += 1
+        if _merged:
+            json.dump({"updated":datetime.now(timezone.utc).isoformat(timespec="minutes"),"cats":cats,"live_sources":_merged},
+                open(f"{OUT}/news.json","w"),ensure_ascii=False,indent=1)
+            print(f"📡 Full Power: مُدمج {_merged} عنصرًا حيًّا من مصادر متعددة")
+except Exception as _e:
+    print(f"📡 Full Power merge skipped: {str(_e)[:60]}")
+
+# ═══ Grok: حصيلة الأزمة + عاجل من X (محسّن بالكاش) ═══
 INTEL=f"{OUT}/intel.json"
 
 def intel_fresh(hours):
