@@ -6,6 +6,22 @@
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ':(exclude)daily' ':(exclude).github' ':(exclude)pipeline' ':(exclude)app'",
   "rewrites": [
     {
+      "source": "/esnad",
+      "destination": "/esnad.html"
+    },
+    {
+      "source": "/pulse",
+      "destination": "/esnad.html"
+    },
+    {
+      "source": "/first-alert",
+      "destination": "/esnad.html"
+    },
+    {
+      "source": "/daily/:path*",
+      "destination": "https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/:path*"
+    },
+    {
       "source": "/admin",
       "destination": "/admin.html"
     },
