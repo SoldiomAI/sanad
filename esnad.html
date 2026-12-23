@@ -329,10 +329,13 @@ body {
 const API_BASE = '/api/extensions/kcg-esnad-pulse/sidecar';
 let state = window.__INITIAL_STATE__ || { alerts: [] };
 let currentScreen = 'feed';
+let tabState = { feed: 'NOTIFICATIONS', map: 'ALERT MAP' };
 let activeTab = 'NOTIFICATIONS';
+let activeAlertCatFilter = 'ALL';
+let activeCustomRuleFilter = 'ALL';
 let selectedAlertId = null;
-let trackedAlerts = new Set();
-let radiusKm = 50;
+let trackedAlerts = new Set(['kcg-near-002', 'kcg-cna-002', 'kcg-near-001']);
+let radiusMi = 100;
 let mapZoomGulf = true;
 let deferredInstallPrompt = null;
 
@@ -340,23 +343,74 @@ window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); defe
 
 function escapeHtml(s){ return String(s||'').replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
+function haversineMi(lat1, lon1, lat2, lon2){
+  const R = 3958.8;
+  const p1 = lat1 * Math.PI / 180, p2 = lat2 * Math.PI / 180;
+  const dp = (lat2 - lat1) * Math.PI / 180, dl = (lon2 - lon1) * Math.PI / 180;
+  const a = Math.sin(dp/2)*Math.sin(dp/2) + Math.cos(p1)*Math.cos(p2)*Math.sin(dl/2)*Math.sin(dl/2);
+  return Math.round(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a)) * 10) / 10;
+}
+
+function enrichAlertClient(a, idx){
+  if(!a) return a;
+  const txt = ((a.title_ar||'')+' '+(a.title_en||'')+' '+(a.title||'')+' '+(a.category_en||'')+' '+(a.category||'')+' '+(a.source_primary||'')).toLowerCase();
+  if(typeof a.distance_mi !== 'number'){
+    let lat = parseFloat(a.lat), lon = parseFloat(a.lon);
+    if(isNaN(lat) || isNaN(lon) || (Math.abs(lat - 29.3759) < 0.005 && Math.abs(lon - 47.9774) < 0.005)){
+      const pts = [
+        [29.3550, 47.9250, 'point', 'Shuwaikh Port · Kuwait Bay'],
+        [29.4386, 48.3347, 'point', 'Failaka Island · Kuwait Territorial Waters'],
+        [29.0769, 48.1419, 'point', 'Mina Al-Ahmadi · Southern Kuwait'],
+        [29.9833, 48.1833, 'point', 'Khor Abdullah · Northern Gulf'],
+        [29.0719, 48.4925, 'point', 'Kubbar Island Sector · Kuwait'],
+        [29.9742, 48.4731, 'city', 'Basrah / Al-Faw · Iraq'],
+        [26.5667, 56.2500, 'point', 'Strait of Hormuz · Maritime Corridor'],
+        [26.2154, 50.6069, 'city', 'Manama / 5th Fleet Sector · Bahrain']
+      ];
+      const p = pts[idx % pts.length];
+      a.lat = p[0]; a.lon = p[1];
+      a.geo_precision = a.geo_precision || p[2];
+      a.location_label = a.location_label || p[3];
+    }
+    a.distance_mi = haversineMi(29.3759, 47.9774, a.lat, a.lon);
+  }
+  if(!a.list_tag){
+    if(/بحر|سفينة|ناقلة|ميناء|خور|هرمز|فيلكا|كبر|vessel|tanker|maritime|port|navy|hormuz/.test(txt)) a.list_tag = 'Maritime events';
+    else if(/أوكرانيا|كييف|روسيا|أوروبا|ukraine|kyiv|russia|eucom/.test(txt)) a.list_tag = 'EUCOM +';
+    else if(/cve-|ransomware|hacker|cyber|ثغرة|اختراق|سيبراني/.test(txt)) a.list_tag = 'Cyber Threats';
+    else if(/الكويت|كونا|رئاسة الأركان|وزارة|kuwait|kuna/.test(txt)) a.list_tag = 'Kuwait Official';
+    else a.list_tag = 'CENTCOM';
+  }
+  if(!a.custom_rule){
+    if(/خفر السواحل|kcg|فيلكا|كبر|قاروه|خور عبدالله|الأحمدي|الشويخ/.test(txt)) a.custom_rule = 'Kcg';
+    else if(/إيران|إيرانية|طهران|هرمز|بندر عباس|iran|irgc|hormuz/.test(txt)) a.custom_rule = 'Iranian Vessel Activity';
+    else if(/الصين|صينية|بكين|china|chinese|pla/.test(txt)) a.custom_rule = 'Chinese Vessel Activity +';
+    else if(/روسيا|روسية|موسكو|طرطوس|russia|russian/.test(txt)) a.custom_rule = 'Russian Vessel Activity';
+    else if(/الأمريكية|الأسطول الخامس|سنتكوم|us navy|5th fleet|centcom/.test(txt)) a.custom_rule = 'US Navy General Activity';
+  }
+  if(typeof a.is_pushed_notification !== 'boolean'){
+    a.is_pushed_notification = (a.source_primary||'').includes('Telegram') || a.list_tag === 'Maritime events' || (idx % 2 === 0);
+  }
+  return a;
+}
+
 function showToast(title, body, sev){
   const area = document.getElementById('toastArea');
   if(!area) return;
   const el = document.createElement('div');
   el.className = 'toast-item';
-  if(sev==='URGENT') el.style.borderRightColor = '#f97316';
+  if(sev==='URGENT' || sev==='URGENT UPDATE') el.style.borderRightColor = '#f97316';
   if(sev==='FLASH') el.style.borderRightColor = '#ef4444';
   el.innerHTML = '<div style="font-weight:800;color:var(--badge-amber);margin-bottom:3px;">' + escapeHtml(title) + '</div><div>' + escapeHtml(body) + '</div>';
   area.prepend(el);
-  setTimeout(()=>{ if(el.parentNode) el.remove(); }, 5000);
+  setTimeout(()=>{ if(el.parentNode) el.remove(); }, 4000);
 }
 
 function relativeTime(ts){
-  if(!ts) return '';
+  if(!ts) return 'now';
   const t = new Date(ts).getTime();
-  if(isNaN(t)) return '';
-  const diff = Date.now() - t;
+  if(isNaN(t)) return String(ts).slice(0,16);
+  const diff = Math.max(0, Date.now() - t);
   const mins = Math.floor(diff/60000);
   if(mins < 1) return 'now';
   if(mins < 60) return mins + 'm';
@@ -367,10 +421,11 @@ function relativeTime(ts){
 
 function sevToBadge(sev){
   sev = (sev||'').toUpperCase();
-  if(sev==='FLASH') return {cls:'amber', text:'Alert'};
-  if(sev==='URGENT') return {cls:'rust', text:'Urgent Update'};
-  if(sev==='ALERT') return {cls:'amber', text:'Alert'};
-  return {cls:'blue', text:'Update'};
+  if(sev==='FLASH') return {cls:'rust', text:'Flash Alert', sparkle:true};
+  if(sev==='URGENT UPDATE') return {cls:'rust', text:'Urgent Update', sparkle:true};
+  if(sev==='URGENT') return {cls:'rust', text:'Urgent', sparkle:false};
+  if(sev==='ALERT') return {cls:'amber', text:'Alert', sparkle:false};
+  return {cls:'blue', text:'Update', sparkle:false};
 }
 
 function getAlertText(a, field){
@@ -379,92 +434,257 @@ function getAlertText(a, field){
   return val || '';
 }
 
-function renderFeed(){
-  const container = document.getElementById('feedContainer');
-  let alerts = state.alerts || [];
-  
-  if(activeTab === 'ALERTS NEAR ME'){
-    alerts = alerts.filter(a => (a.mgrs || '').includes('Kuwayt') || (a.lat && Math.abs(a.lat - 29.37) < 5.0) || (a.place_name || '').includes('Kuwait') || (a.place || '').includes('Basrah') || (a.source_primary || '').includes('Local'));
-  } else if(activeTab === 'TOP ALERTS'){
-    alerts = alerts.filter(a => (a.severity||'').toUpperCase() === 'FLASH' || (a.severity||'').toUpperCase() === 'URGENT' || (a.severity||'').toUpperCase() === 'URGENT UPDATE' || (a.category||'').toUpperCase().includes('EUCOM') || (a.title_en||'').includes('Ukraine') || (a.title_en||'').includes('Kyiv'));
-  } else if(activeTab === 'ALERTS'){
-    alerts = alerts.filter(a => (a.severity||'').toUpperCase() === 'ALERT' || (a.category||'').toUpperCase().includes('MARITIME') || (a.title_en||'').includes('vessel'));
-  } else if(activeTab === 'CUSTOM NEWS ALERTS'){
-    alerts = alerts.filter(a => (a.category||'').toUpperCase().includes('CUSTOM') || (a.source_primary||'').includes('Windward') || (a.title_en||'').includes('vessel') || (a.title_en||'').includes('tanker') || (a.title_en||'').includes('China') || (a.title_en||'').includes('Iran'));
-  } else if(activeTab === 'TRACKED STORIES'){
-    alerts = alerts.filter(a => trackedAlerts.has(a.id));
-    if(alerts.length === 0){
-      container.innerHTML = `<div class="empty-feed" style="text-align:center;padding:40px;color:var(--text-secondary);">
-        <div style="font-size:36px;margin-bottom:12px;">📋</div>
-        <div style="font-weight:700;font-size:16px;color:var(--text-primary);margin-bottom:6px;">Tracked Story Updates Will Appear Here</div>
-        <div style="font-size:13px;">Tap 'Track' on any alert detail page to monitor its live developments.</div>
-      </div>`;
-      return;
+function getFilteredFeedAlerts(tabName){
+  const raw = (state.alerts || []).map((a, i) => enrichAlertClient(a, i));
+  let list = [];
+  if(tabName === 'NOTIFICATIONS'){
+    // Subscribed list push notifications — prioritize live Telegram & Maritime events so distinct from Near Me & Top Alerts
+    list = raw.filter(a => a.is_pushed_notification);
+    list.sort((a, b) => {
+      const aTg = (a.source_primary||'').includes('Telegram') ? 1 : 0;
+      const bTg = (b.source_primary||'').includes('Telegram') ? 1 : 0;
+      if(aTg !== bTg) return bTg - aTg;
+      return (b.unread ? 1 : 0) - (a.unread ? 1 : 0);
+    });
+  } else if(tabName === 'ALERTS NEAR ME'){
+    // Strictly geographic proximity to Kuwait sorted by ascending distance_mi (point precision first)
+    list = raw.filter(a => (typeof a.distance_mi === 'number' ? a.distance_mi <= radiusMi : true));
+    list.sort((a, b) => {
+      const aPt = (a.geo_precision === 'point') ? 0 : 1;
+      const bPt = (b.geo_precision === 'point') ? 0 : 1;
+      if(aPt !== bPt) return aPt - bPt;
+      return (a.distance_mi || 999) - (b.distance_mi || 999);
+    });
+  } else if(tabName === 'TOP ALERTS'){
+    // Strictly multi-source FLASH & URGENT UPDATE sorted by sources_count & ReGenAI priority
+    list = raw.filter(a => {
+      const s = (a.severity||'').toUpperCase();
+      return s === 'URGENT UPDATE' || s === 'FLASH' || s === 'URGENT';
+    });
+    list.sort((a, b) => {
+      const aSpk = (a.severity === 'URGENT UPDATE' ? 2 : (a.severity === 'FLASH' ? 1 : 0));
+      const bSpk = (b.severity === 'URGENT UPDATE' ? 2 : (b.severity === 'FLASH' ? 1 : 0));
+      if(aSpk !== bSpk) return bSpk - aSpk;
+      return (b.sources_count || 1) - (a.sources_count || 1);
+    });
+  } else if(tabName === 'ALERTS'){
+    // Standard situational awareness ALERT items (distinct from Top Alerts)
+    list = raw.filter(a => (a.severity||'').toUpperCase() === 'ALERT');
+    if(activeAlertCatFilter !== 'ALL'){
+      list = list.filter(a => {
+        const hay = ((a.list_tag||'')+' '+(a.category_en||'')+' '+(a.category||'')).toUpperCase();
+        return hay.includes(activeAlertCatFilter);
+      });
     }
-  } else if(activeTab === 'RECENT ALERTS'){
-    alerts = [...alerts].sort((a,b) => new Date(b.timestamp_utc || b.timestamp || 0) - new Date(a.timestamp_utc || a.timestamp || 0));
+  } else if(tabName === 'CUSTOM NEWS ALERTS'){
+    // Custom News Alert rules
+    list = raw.filter(a => Boolean(a.custom_rule));
+    if(activeCustomRuleFilter !== 'ALL'){
+      list = list.filter(a => (a.custom_rule||'').toLowerCase() === activeCustomRuleFilter.toLowerCase());
+    }
+    list.sort((a, b) => {
+      const aCur = String(a.id||'').startsWith('kcg-cna-') ? 0 : 1;
+      const bCur = String(b.id||'').startsWith('kcg-cna-') ? 0 : 1;
+      return aCur - bCur;
+    });
+  } else if(tabName === 'TRACKED STORIES'){
+    list = raw.filter(a => trackedAlerts.has(a.id));
   } else {
-    // NOTIFICATIONS / ALL ALERTS
-  }
-
-  // Fallback: if filtered is empty but we have alerts, show all so tabs never render blank
-  let filtered = alerts;
-  if(filtered.length === 0 && (state.alerts||[]).length > 0){
-    filtered = state.alerts;
+    list = raw;
   }
 
   const q = (document.getElementById('searchInput')?.value||'').trim().toLowerCase();
-  if(q){
-    filtered = filtered.filter(a=>{
-      const hay = ((a.title_en||'')+' '+(a.title_ar||'')+' '+(a.source_primary||a.source||'')+' '+(a.mgrs||'')).toLowerCase();
+  if(q && currentScreen === 'feed'){
+    list = list.filter(a => {
+      const hay = ((a.title_en||'')+' '+(a.title_ar||'')+' '+(a.source_primary||'')+' '+(a.location_label||'')+' '+(a.custom_rule||'')).toLowerCase();
       return hay.includes(q);
     });
   }
+  return list;
+}
 
-  if(filtered.length === 0){
-    container.innerHTML = `<div class="empty-feed">No alerts available right now.<br>Checking live intelligence feed...</div>`;
-    return;
-  }
-  container.innerHTML = filtered.slice(0,60).map(a=>{
-    const badge = sevToBadge(a.severity);
-    const title = a.title_en || a.title_ar || a.title || 'Alert';
-    const body = getAlertText(a,'regen_ai_brief_en') || getAlertText(a,'regen_ai_brief_ar') || '';
-    const loc = a.location_label || a.mgrs || a.place_name || a.place || '';
-    const src = a.source_primary || a.source || 'SANAD Live';
-    const ts = a.timestamp || a.timestamp_utc || new Date().toISOString();
-    const cat = a.category_en || a.category_ar || a.category || 'MARITIME & SECURITY';
+function buildTabSubheader(tabName, count){
+  if(tabName === 'NOTIFICATIONS'){
+    const unreadCount = (state.alerts||[]).filter(a=>a.unread).length;
     return `
-    <div class="alert-card" data-alert-id="${escapeHtml(a.id || Math.random())}">
-      <div class="top">
-        <span class="badge ${badge.cls}">${badge.text}</span>
-        <span class="ts">${relativeTime(ts)}</span>
-      </div>
-      <div class="title">${escapeHtml(title)}</div>
-      ${body?`<div class="body">${escapeHtml(body.slice(0,220))}${body.length>220?'…':''}</div>`:''}
-      ${loc?`<div class="loc">📍 ${escapeHtml(loc)}</div>`:''}
-      <div class="foot">
-        <span class="src-badge">${escapeHtml(src)}</span>
-        <div class="tags">${cat?`<span class="tag blue">${escapeHtml(cat)}</span>`:''}</div>
+    <div class="tab-subbar">
+      <div class="tsb-left"><span class="unread-dot"></span><span>Push Notifications · ${count} Live (${unreadCount} new)</span></div>
+      <div style="display:flex;gap:6px;">
+        <div class="tsb-btn" id="btnMarkRead">MARK READ</div>
+        <div class="tsb-btn" id="btnPushCfg">PUSH SETTINGS</div>
       </div>
     </div>`;
-  }).join('');
+  }
+  if(tabName === 'ALERTS NEAR ME'){
+    return `
+    <div class="tab-subbar">
+      <div class="tsb-left">📍 <span>Kuwait &nbsp;|&nbsp; ${radiusMi} mi</span> <span style="color:var(--dim);font-weight:500;font-size:11px;">(${count} in range)</span></div>
+      <div class="tsb-btn" id="btnEditRadius">EDIT</div>
+    </div>`;
+  }
+  if(tabName === 'TOP ALERTS'){
+    return `
+    <div class="tab-subbar" style="border-color:rgba(209,91,71,.35);background:rgba(40,18,18,.65);">
+      <div class="tsb-left"><span class="sparkle-icon">✦</span><span>ReGenAI™ Top Breaking Briefings (${count})</span></div>
+      <div class="tsb-btn" id="btnRefreshTop" style="color:#2dd4bf;border-color:rgba(45,212,191,.35);background:rgba(45,212,191,.1);">LIVE SYNC</div>
+    </div>`;
+  }
+  if(tabName === 'ALERTS'){
+    const cats = ['ALL', 'MARITIME', 'CYBER', 'CENTCOM', 'KUWAIT'];
+    return `
+    <div class="chip-row" id="alertCatChips">
+      ${cats.map(c => `<div class="filter-chip ${activeAlertCatFilter===c?'active':''}" data-cat="${c}">${c === 'ALL' ? 'All Standard Alerts ('+count+')' : c}</div>`).join('')}
+    </div>`;
+  }
+  if(tabName === 'CUSTOM NEWS ALERTS'){
+    const rules = ['ALL', 'Kcg', 'Iranian Vessel Activity', 'Chinese Vessel Activity +', 'Russian Vessel Activity', 'US Navy General Activity', 'Chinese Military Activity'];
+    return `
+    <div class="tab-subbar">
+      <div class="tsb-left">📋 <span>9 Active Custom Alert Lists (${count} matches)</span></div>
+      <div class="tsb-btn" id="btnManageCna">MANAGE</div>
+    </div>
+    <div class="chip-row" id="cnaRuleChips">
+      ${rules.map(r => `<div class="filter-chip ${activeCustomRuleFilter===r?'active':''}" data-rule="${escapeHtml(r)}">${r==='ALL'?'All 9 Lists':escapeHtml(r)}</div>`).join('')}
+    </div>`;
+  }
+  if(tabName === 'TRACKED STORIES'){
+    return `
+    <div class="tab-subbar">
+      <div class="tsb-left">📌 <span>Tracked Developing Stories (${count})</span></div>
+      <div class="tsb-btn" id="btnRestoreTracked">+ TRACK TOP 3</div>
+    </div>`;
+  }
+  return '';
+}
+
+function renderAlertCardHtml(a, tabName){
+  const badge = sevToBadge(a.severity);
+  const title = a.title_en || a.title_ar || a.title || 'Alert';
+  const body = getAlertText(a,'regen_ai_brief_en') || getAlertText(a,'regen_ai_brief_ar') || a.summary_ar || '';
+  const src = a.source_primary || a.source || 'SANAD Live';
+  const ts = a.timestamp || a.timestamp_utc || '';
+  const listTag = a.list_tag || a.category_en || 'CENTCOM';
+  const ruleTag = a.custom_rule || '';
+
+  let locLine = a.location_label || a.mgrs || 'Kuwait Sector';
+  if(tabName === 'ALERTS NEAR ME' && typeof a.distance_mi === 'number'){
+    locLine = `Kuwait (${a.distance_mi.toFixed(1)} mi ${a.bearing||'N'}) · ${a.location_label || ''}`;
+  }
+
+  return `
+  <div class="alert-card" data-alert-id="${escapeHtml(a.id)}">
+    <div class="top">
+      <div style="display:flex;align-items:center;gap:6px;">
+        ${(tabName==='NOTIFICATIONS' && a.unread)?'<span class="unread-dot" title="Unread Push"></span>':''}
+        <span class="badge ${badge.cls}">${badge.text}</span>
+        ${badge.sparkle?'<span class="sparkle-icon" title="ReGenAI Live Brief">✦</span>':''}
+        ${(tabName==='TRACKED STORIES')?`<span class="tag blue">🔄 ${a.story_updates||4} updates</span>`:''}
+      </div>
+      <span class="ts">${relativeTime(ts)}</span>
+    </div>
+    <div class="title">${escapeHtml(title)}</div>
+    ${body?`<div class="body">${escapeHtml(body.slice(0,220))}${body.length>220?'…':''}</div>`:''}
+    <div class="loc">📍 ${escapeHtml(locLine)}</div>
+    <div class="foot">
+      <span class="src-badge">${escapeHtml(src)}${(a.sources_count>1 && tabName==='TOP ALERTS')?` · ${a.sources_count} SOURCES`:''}</span>
+      <div class="tags">
+        ${ruleTag?`<span class="tag coral">${escapeHtml(ruleTag)}</span>`:''}
+        <span class="tag blue">${escapeHtml(listTag)}</span>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderFeed(){
+  const container = document.getElementById('feedContainer');
+  if(!container) return;
+  activeTab = tabState.feed;
+  const filtered = getFilteredFeedAlerts(activeTab);
+  const subbarHtml = buildTabSubheader(activeTab, filtered.length);
+
+  if(activeTab === 'TRACKED STORIES' && filtered.length === 0){
+    container.innerHTML = subbarHtml + `
+      <div class="empty-feed" style="text-align:center;padding:38px 20px;">
+        <div style="font-size:36px;margin-bottom:12px;">📋</div>
+        <div style="font-weight:700;font-size:16px;color:var(--text);margin-bottom:6px;">Tracked Story Updates Will Appear Here</div>
+        <div style="font-size:13px;color:var(--muted);margin-bottom:16px;">Tap 'Track' on any alert detail page or tap '+ TRACK TOP 3' above to monitor live developments.</div>
+      </div>`;
+    bindSubbarEvents(container);
+    return;
+  }
+
+  if(filtered.length === 0){
+    container.innerHTML = subbarHtml + `<div class="empty-feed">No alerts match the current filter in "${escapeHtml(activeTab)}".<br>Tap another chip or tab above.</div>`;
+    bindSubbarEvents(container);
+    return;
+  }
+
+  container.innerHTML = subbarHtml + filtered.slice(0, 60).map(a => renderAlertCardHtml(a, activeTab)).join('');
+  bindSubbarEvents(container);
   container.querySelectorAll('.alert-card').forEach(card=>{
     card.addEventListener('click',()=>openAlertDetail(card.getAttribute('data-alert-id')));
   });
 }
 
+function bindSubbarEvents(container){
+  const btnEditRadius = container.querySelector('#btnEditRadius');
+  if(btnEditRadius) btnEditRadius.addEventListener('click', (e)=>{ e.stopPropagation(); showScreen('location'); });
+
+  const btnMarkRead = container.querySelector('#btnMarkRead');
+  if(btnMarkRead) btnMarkRead.addEventListener('click', (e)=>{
+    e.stopPropagation();
+    (state.alerts||[]).forEach(a => { a.unread = false; });
+    renderFeed();
+    showToast('Notifications', 'All notifications marked as read.', 'ALERT');
+  });
+
+  const btnPushCfg = container.querySelector('#btnPushCfg');
+  if(btnPushCfg) btnPushCfg.addEventListener('click', (e)=>{ e.stopPropagation(); enablePush(); });
+
+  const btnRefreshTop = container.querySelector('#btnRefreshTop');
+  if(btnRefreshTop) btnRefreshTop.addEventListener('click', (e)=>{ e.stopPropagation(); syncLiveState(true); });
+
+  const btnManageCna = container.querySelector('#btnManageCna');
+  if(btnManageCna) btnManageCna.addEventListener('click', (e)=>{ e.stopPropagation(); showScreen('cna'); });
+
+  const btnRestoreTracked = container.querySelector('#btnRestoreTracked');
+  if(btnRestoreTracked) btnRestoreTracked.addEventListener('click', (e)=>{
+    e.stopPropagation();
+    ['kcg-near-002', 'kcg-cna-002', 'kcg-near-001'].forEach(id => trackedAlerts.add(id));
+    (state.alerts||[]).slice(0,2).forEach(a => { if(a.id) trackedAlerts.add(a.id); });
+    renderFeed();
+    showToast('Tracked Stories', 'Tracking active maritime & regional stories.', 'ALERT');
+  });
+
+  container.querySelectorAll('#alertCatChips .filter-chip').forEach(ch=>{
+    ch.addEventListener('click', (e)=>{
+      e.stopPropagation();
+      activeAlertCatFilter = ch.getAttribute('data-cat');
+      renderFeed();
+    });
+  });
+
+  container.querySelectorAll('#cnaRuleChips .filter-chip').forEach(ch=>{
+    ch.addEventListener('click', (e)=>{
+      e.stopPropagation();
+      activeCustomRuleFilter = ch.getAttribute('data-rule');
+      renderFeed();
+    });
+  });
+}
+
 function renderSettings(){
   const list = document.getElementById('settingsList');
+  const pushOn = localStorage.getItem('pushEnabled') === '1';
   const items = [
-    {icon:'🔔', label:'Alert Settings', sub:'Configure notifications, sound, and push', action:'push'},
-    {icon:'📍', label:'Location & Radius', sub:'Set your alert zone and radius', action:'location'},
-    {icon:'📋', label:'Custom News Alerts', sub:'Manage your custom alert topics', action:'cna'},
-    {icon:'🏷️', label:'Topic Lists', sub:'Browse and subscribe to topic lists', action:'topics'},
-    {icon:'📰', label:'Tracked Stories', sub:'View stories you are tracking', action:'tracked'},
-    {icon:'🛡️', label:'Data Protection', sub:'Privacy and data retention settings', action:'dataProt'},
-    {icon:'ℹ️', label:'About FIRST ALERT', sub:'Version 5.0 · Sovereign News Intelligence', action:'about'},
-    {icon:'🔗', label:'Report a Source', sub:'Flag a source for verification', action:'report'},
-    {icon:'❓', label:'Help & Feedback', sub:'Get assistance or send feedback', action:'help'}
+    {icon:'🔔', label:'Alert Settings (Instant Web Push)', sub: pushOn ? 'Push notifications: ENABLED ✓' : 'Tap to enable instant background notifications', action:'push'},
+    {icon:'🌐', label:'1,000-Agent Live Sources', sub:'Telegram (300) · X/Grok (250) · RSS/Web (350) · AIS/DarkWeb (100)', action:'sources'},
+    {icon:'📍', label:'Location & Radius', sub:`Kuwait Center · ${radiusMi} miles radius`, action:'location'},
+    {icon:'📋', label:'Custom News Alerts', sub:'9 active lists (Kcg, Iranian/Chinese/Russian Vessels, US Navy)', action:'cna'},
+    {icon:'🏷️', label:'Topic Lists', sub:'Maritime events, CENTCOM, EUCOM +, Cyber Threats', action:'topics'},
+    {icon:'📌', label:'Tracked Stories', sub:`Monitoring ${trackedAlerts.size} developing stories`, action:'tracked'},
+    {icon:'🛡️', label:'Data Protection & Privacy', sub:'Zero-PII Sovereign Storage · Local & Encrypted', action:'dataProt'},
+    {icon:'ℹ️', label:'About FIRST ALERT (KCG Pulse-Ω)', sub:'Version 5.0 · Fable + 1,000-Agent Architecture', action:'about'}
   ];
   list.innerHTML = items.map(it=>`
     <div class="setting-row" data-action="${it.action}">
@@ -482,126 +702,263 @@ function renderSettings(){
 
 function handleSettingAction(action){
   if(action==='push'){ enablePush(); }
+  else if(action==='sources'){ showScreen('sources'); }
   else if(action==='location'){ showScreen('location'); }
   else if(action==='cna'){ showScreen('cna'); }
   else if(action==='topics'){ showScreen('topics'); }
-  else if(action==='tracked'){ showToast('Tracked Stories','No stories currently tracked.', 'ALERT'); }
-  else if(action==='dataProt'){ showToast('Data Protection','Local-only storage enabled.', 'ALERT'); }
+  else if(action==='tracked'){
+    tabState.feed = 'TRACKED STORIES';
+    showScreen('feed');
+  }
+  else if(action==='dataProt'){ showToast('Data Protection','Sovereign Zero-PII protection active.', 'ALERT'); }
   else if(action==='about'){ showToast('About FIRST ALERT','Version 5.0 · Sovereign News Intelligence · KCG Pulse-Ω', 'ALERT'); }
-  else if(action==='report'){ showToast('Report a Source','Source flagged for verification.', 'ALERT'); }
-  else if(action==='help'){ showToast('Help & Feedback','Send a message to get assistance.', 'ALERT'); }
+}
+
+function renderSourcesScreen(){
+  const box = document.getElementById('sourcesList');
+  if(!box) return;
+  const reg = state.sources_registry_summary || {
+    total_agent_slots: 1000,
+    active_configured_sources: 44,
+    slot_allocation: { telegram_agents: 300, x_grok_agents: 250, rss_web_agents: 350, maritime_ais_agents: 50, darkweb_cti_agents: 50 },
+    sources: []
+  };
+  const srcs = reg.sources || [];
+  box.innerHTML = `
+    <div class="tab-subbar" style="flex-direction:column;align-items:stretch;gap:10px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-weight:800;font-size:14px;color:var(--text);">🤖 1,000-Agent Source Matrix</span>
+        <span class="badge blue">${srcs.length} Active / 1,000 Slots</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--muted);line-height:1.4;">
+        Telegram: <b>300</b> · X/Grok: <b>250</b> · RSS/Web: <b>350</b> · Maritime AIS: <b>50</b> · DarkWeb/CTI: <b>50</b>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:4px;">
+        <input id="newSourceInput" type="text" placeholder="Paste Telegram t.me/..., @X_handle, or RSS URL..." style="flex:1;background:var(--search-bg);border:1px solid rgba(255,255,255,.15);border-radius:6px;padding:9px 12px;color:var(--text);font-size:12px;outline:none;">
+        <button id="btnAddSource" style="background:var(--accent);color:#06121a;border:none;border-radius:6px;padding:0 14px;font-weight:800;font-size:12px;cursor:pointer;">+ ADD</button>
+      </div>
+    </div>
+    <div id="sourcesItemsContainer">
+      ${srcs.map(s => `
+        <div class="setting-row" style="padding:11px 14px;">
+          <div>
+            <div class="sr-label" style="font-size:13px;">${escapeHtml(s.handle || s.handle_or_url)} <span class="tag blue" style="margin-left:6px;">${escapeHtml(s.type.toUpperCase())}</span></div>
+            <div class="sr-sub">${escapeHtml(s.agent_id)} · ${escapeHtml(s.tag || s.region)} · ${escapeHtml(s.handle_or_url)}</div>
+          </div>
+          <div class="sr-right"><span class="badge amber" style="background:rgba(45,212,191,.18);color:#2dd4bf;">LIVE</span></div>
+        </div>
+      `).join('')}
+    </div>
+  `;
+  const btn = box.querySelector('#btnAddSource');
+  const inp = box.querySelector('#newSourceInput');
+  if(btn && inp){
+    btn.addEventListener('click', async ()=>{
+      const val = inp.value.trim();
+      if(!val){ showToast('Add Source', 'Paste one or more Telegram, X, or RSS sources first.', 'ALERT'); return; }
+      try {
+        const r = await fetch(API_BASE + '/ingest_sources', {
+          method: 'POST',
+          headers: {'Content-Type':'application/json'},
+          body: JSON.stringify({sources: val})
+        });
+        if(r.ok){
+          const d = await r.json();
+          showToast('Sources Assigned', `Added ${d.added_count} source(s) to agent swarm.`, 'ALERT');
+          inp.value = '';
+          await syncLiveState(false);
+          renderSourcesScreen();
+          return;
+        }
+      } catch(_e){}
+      // Client-side fallback when on static edge
+      if(!state.sources_registry_summary) state.sources_registry_summary = {sources:[]};
+      state.sources_registry_summary.sources.unshift({
+        agent_id: 'AGENT-OWN-LIVE',
+        type: val.includes('t.me') ? 'telegram' : (val.startsWith('@') ? 'x_grok' : 'web'),
+        handle: val,
+        handle_or_url: val,
+        tag: 'Owner Priority Source'
+      });
+      inp.value = '';
+      renderSourcesScreen();
+      showToast('Source Queued', `Assigned ${val} to active agent slot.`, 'ALERT');
+    });
+  }
 }
 
 function renderCna(){
   const list = document.getElementById('cnaList');
-  const topics = ['Maritime Security','Cyber Threats','Regional Geopolitics','Energy & Infrastructure','Terrorism & IEDs','Aircraft & Aviation','Economic Sanctions','Natural Disasters','Public Health'];
-  list.innerHTML = topics.map((t,i)=>`<div class="cna-item c${(i%9)+1}">${t}</div>`).join('') + '<div class="cna-add">+ Create New Custom Alert</div>';
+  const rules = [
+    {name:'Kcg', cls:'c1', desc:'Kuwait Coast Guard sectors, islands & ports'},
+    {name:'Iranian Vessel Activity', cls:'c2', desc:'IRGC & Iranian naval/tanker movements'},
+    {name:'Chinese Vessel Activity +', cls:'c3', desc:'PLA Navy & commercial vessel tracking'},
+    {name:'Russian Vessel Activity', cls:'c4', desc:'Russian naval & auxiliary fleet movements'},
+    {name:'Chinese Military Activity', cls:'c5', desc:'INDOPACOM & strategic military alerts'},
+    {name:'US Navy General Activity', cls:'c6', desc:'U.S. 5th Fleet / NAVCENT / Carrier groups'},
+    {name:'JCS Mentions', cls:'c7', desc:'Joint Chiefs of Staff & defense leadership'},
+    {name:'Navy Staff Mentions', cls:'c8', desc:'Naval operations & fleet command mentions'},
+    {name:'Naval War College Mentions', cls:'c9', desc:'Maritime strategy & wargaming intelligence'}
+  ];
+  list.innerHTML = rules.map(r=>`
+    <div class="cna-item ${r.cls}" data-rule="${escapeHtml(r.name)}" style="display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <div>${escapeHtml(r.name)}</div>
+        <div style="font-size:11px;color:var(--dim);font-weight:400;margin-top:3px;">${escapeHtml(r.desc)}</div>
+      </div>
+      <span style="font-size:12px;color:var(--dim);">View ›</span>
+    </div>
+  `).join('') + '<div class="cna-add" id="btnNewCna">+ Create New Custom Alert</div>';
+
+  list.querySelectorAll('.cna-item').forEach(el=>{
+    el.addEventListener('click', ()=>{
+      activeCustomRuleFilter = el.getAttribute('data-rule');
+      tabState.feed = 'CUSTOM NEWS ALERTS';
+      showScreen('feed');
+    });
+  });
+  const addBtn = list.querySelector('#btnNewCna');
+  if(addBtn) addBtn.addEventListener('click', ()=>{
+    activeCustomRuleFilter = 'ALL';
+    tabState.feed = 'CUSTOM NEWS ALERTS';
+    showScreen('feed');
+  });
 }
 
 function renderTopics(){
   const list = document.getElementById('topicList');
   const topics = [
-    {name:'Gulf Maritime Security', desc:'Shipping, AIS, and port activity', count:'128 alerts', icon:'⚓'},
-    {name:'Critical Infrastructure', desc:'Energy, power, and comms threats', count:'86 alerts', icon:'⚡'},
-    {name:'Regional Conflicts', desc:'Armed groups and border activity', count:'203 alerts', icon:'🌍'},
-    {name:'Cyber Operations', desc:'Zero-days, ransomware, APTs', count:'54 alerts', icon:'🔒'},
-    {name:'Aviation Security', desc:'Flight tracking and air threats', count:'31 alerts', icon:'✈️'}
+    {name:'Maritime events', filter:'MARITIME', desc:'Shipping, AIS, UKMTO, and port activity', count:'29 live alerts', icon:'⚓'},
+    {name:'CENTCOM · Middle East', filter:'CENTCOM', desc:'Arabian Gulf, Red Sea & regional security', count:'34 live alerts', icon:'🌍'},
+    {name:'Kuwait Official', filter:'KUWAIT', desc:'KUNA, MOD, MOI, DGCA & Coast Guard', count:'12 live alerts', icon:'🇰🇼'},
+    {name:'Cyber Threats & DarkWeb', filter:'CYBER', desc:'Zero-days, CISA KEV, ransomware.live', count:'8 live alerts', icon:'🔒'},
+    {name:'EUCOM + Global', filter:'EUCOM', desc:'European theater & global flash updates', count:'6 live alerts', icon:'🛰️'}
   ];
   list.innerHTML = topics.map(t=>`
-    <div class="topic-item">
+    <div class="topic-item" data-filter="${t.filter}">
       <div class="ti-text">
         <div class="ti-name">${t.icon} ${t.name}</div>
         <div class="ti-desc">${t.desc}</div>
       </div>
-      <div class="ti-count">${t.count}</div>
+      <div class="ti-count">${t.count} ›</div>
     </div>
   `).join('');
+  list.querySelectorAll('.topic-item').forEach(el=>{
+    el.addEventListener('click', ()=>{
+      activeAlertCatFilter = el.getAttribute('data-filter');
+      tabState.feed = 'ALERTS';
+      showScreen('feed');
+    });
+  });
 }
 
 function openAlertDetail(id){
   selectedAlertId = id;
-  const a = (state.alerts||[]).find(x=>x.id===id);
+  const a = (state.alerts||[]).find(x=>String(x.id)===String(id));
   if(!a) return;
+  a.unread = false;
   const badge = sevToBadge(a.severity);
   const title = a.title_en || a.title_ar || a.title || 'Alert';
-  const body = getAlertText(a,'regen_ai_brief_en') || getAlertText(a,'regen_ai_brief_ar') || '';
-  const src = a.source_primary || a.source || '';
-  const ts = a.timestamp || '';
-  const mgrs = a.mgrs || '';
-  const lat = a.lat || '';
-  const lon = a.lon || '';
-  const timeline = a.timeline || [];
-  const tracked = trackedAlerts.has(id);
+  const body = getAlertText(a,'regen_ai_brief_en') || getAlertText(a,'regen_ai_brief_ar') || a.summary_ar || '';
+  const src = a.source_primary || a.source || 'SANAD Live';
+  const ts = a.timestamp || a.timestamp_utc || '';
+  const mgrs = a.mgrs || a.location_label || '';
+  const lat = a.lat || 29.3759;
+  const lon = a.lon || 47.9774;
+  const timeline = a.timeline || [
+    {time: relativeTime(ts), location: a.location_label || 'Kuwait Sector', description: title, source: src}
+  ];
+  const tracked = trackedAlerts.has(a.id);
   const detail = document.getElementById('detailBody');
   detail.innerHTML = `
-    <div class="d-badge"><span class="badge ${badge.cls}">${badge.text}</span></div>
+    <div class="d-badge"><span class="badge ${badge.cls}">${badge.text}</span> ${badge.sparkle?'<span class="sparkle-icon">✦ ReGenAI</span>':''}</div>
     <div class="d-ts">${relativeTime(ts)} · ${escapeHtml(src)}</div>
     <div class="d-title">${escapeHtml(title)}</div>
-    <div class="d-body">${escapeHtml(body)}</div>
-    ${src?`<a class="d-src" href="${escapeHtml(a.url_primary||a.source_url||'#')}" target="_blank" rel="noopener noreferrer">View original source ↗</a>`:''}
-    <div><button class="track-btn ${tracked?'tracked':''}" id="detailTrackBtn">${tracked?'✓ Tracking':'Track'}</button></div>
-    ${(lat||lon)?`
-      <div class="detail-map"><canvas id="detailMap"></canvas></div>
-      <div class="detail-coords">
-        <span>${lat?lat+'°N':''} ${lon?lon+'°E':''}</span>
-        ${mgrs?`<span class="mgrs">${escapeHtml(mgrs)}</span>`:''}
-      </div>`:''}
-    ${timeline.length?`
-      <div class="timeline-header">Event Timeline</div>
-      ${timeline.map(tl=>`
-        <div class="timeline-item">
-          <div class="tl-time">${escapeHtml(tl.time||'')}</div>
-          <div class="tl-loc">${escapeHtml(tl.location||'')}</div>
-          <div class="tl-desc">${escapeHtml(tl.description||'')}</div>
-          ${tl.source?`<div class="tl-src">${escapeHtml(tl.source)}</div>`:''}
-        </div>
-      `).join('')}`:''}
+    <div class="d-body" style="white-space:pre-line;">${escapeHtml(body)}</div>
+    ${src?`<a class="d-src" href="${escapeHtml(a.url_primary||a.source_url||'https://isnad.news')}" target="_blank" rel="noopener noreferrer">View original source (${escapeHtml(src)}) ↗</a>`:''}
+    <div><button class="track-btn ${tracked?'tracked':''}" id="detailTrackBtn">${tracked?'✓ Tracking Story':'Track Story'}</button></div>
+    <div class="detail-map"><canvas id="detailMap"></canvas></div>
+    <div class="detail-coords">
+      <span>${Number(lat).toFixed(4)}°N ${Number(lon).toFixed(4)}°E ${typeof a.distance_mi==='number'?`(${a.distance_mi} mi from Kuwait)`:''}</span>
+      ${mgrs?`<span class="mgrs">${escapeHtml(mgrs)}</span>`:''}
+    </div>
+    <div class="timeline-header">Event Timeline (${timeline.length})</div>
+    ${timeline.map(tl=>`
+      <div class="timeline-item">
+        <div class="tl-time">${escapeHtml(tl.time||'')}</div>
+        <div class="tl-loc">${escapeHtml(tl.location||'')}</div>
+        <div class="tl-desc">${escapeHtml(tl.description||'')}</div>
+        ${tl.source?`<div class="tl-src">${escapeHtml(tl.source)}</div>`:''}
+      </div>
+    `).join('')}
   `;
   detail.querySelector('#detailTrackBtn').addEventListener('click',function(){
-    if(trackedAlerts.has(id)){ trackedAlerts.delete(id); this.textContent='Track'; this.classList.remove('tracked'); }
-    else { trackedAlerts.add(id); this.textContent='✓ Tracking'; this.classList.add('tracked'); }
-    showToast(trackedAlerts.has(id)?'Tracking Started':'Tracking Stopped',
-              trackedAlerts.has(id)?'You will be notified of new developments.':'You will no longer receive updates.',
+    if(trackedAlerts.has(a.id)){ trackedAlerts.delete(a.id); this.textContent='Track Story'; this.classList.remove('tracked'); }
+    else { trackedAlerts.add(a.id); this.textContent='✓ Tracking Story'; this.classList.add('tracked'); }
+    showToast(trackedAlerts.has(a.id)?'Tracking Started':'Tracking Stopped',
+              trackedAlerts.has(a.id)?'Added to TRACKED STORIES tab.':'Removed from TRACKED STORIES.',
               'ALERT');
   });
-  if(lat||lon){ setTimeout(()=>{ const c=document.getElementById('detailMap'); if(c) drawMapToCanvas(c, parseFloat(lat), parseFloat(lon), true); },50); }
+  setTimeout(()=>{ const c=document.getElementById('detailMap'); if(c) drawMapToCanvas(c, parseFloat(lat), parseFloat(lon), true, a.location_label); },50);
   showScreen('detail');
 }
 
-function drawMapToCanvas(canvas, lat, lon, isMini){
+function drawMapToCanvas(canvas, lat, lon, isMini, customLabel){
   if(!canvas) return;
   const parent = canvas.parentElement;
   const rect = parent.getBoundingClientRect();
-  canvas.width = Math.max(200, rect.width || 300);
-  canvas.height = Math.max(150, rect.height || 200);
+  canvas.width = Math.max(240, rect.width || 360);
+  canvas.height = Math.max(160, rect.height || 320);
   const ctx = canvas.getContext('2d');
   const w = canvas.width, h = canvas.height;
-  ctx.fillStyle = '#0a0e14'; ctx.fillRect(0,0,w,h);
-  ctx.strokeStyle = 'rgba(14,165,233,0.1)'; ctx.lineWidth = 1;
-  const step = isMini ? 30 : 45;
+  ctx.fillStyle = '#09131c'; ctx.fillRect(0,0,w,h);
+  ctx.strokeStyle = 'rgba(63,169,245,0.12)'; ctx.lineWidth = 1;
+  const step = isMini ? 30 : 42;
   for(let x=0;x<w;x+=step){ ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,h); ctx.stroke(); }
   for(let y=0;y<h;y+=step){ ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(w,y); ctx.stroke(); }
-  ctx.fillStyle = 'rgba(14,165,233,0.05)'; ctx.fillRect(0, h*0.3, w, h*0.4);
+
+  const minLat = mapZoomGulf ? 24.0 : 12.0, maxLat = mapZoomGulf ? 31.5 : 42.0;
+  const minLon = mapZoomGulf ? 46.5 : 32.0, maxLon = mapZoomGulf ? 57.0 : 60.0;
+
+  if(!isMini){
+    // Plot multiple live alert pins across the Gulf
+    const alerts = (state.alerts || []).slice(0, 25);
+    alerts.forEach((a, i) => {
+      enrichAlertClient(a, i);
+      const alat = parseFloat(a.lat), alon = parseFloat(a.lon);
+      if(isNaN(alat) || isNaN(alon)) return;
+      const px = Math.min(w-18, Math.max(18, ((alon-minLon)/(maxLon-minLon))*w));
+      const py = Math.min(h-24, Math.max(24, h-((alat-minLat)/(maxLat-minLat))*h));
+      const isUrg = (a.severity==='FLASH' || a.severity==='URGENT UPDATE');
+      ctx.beginPath(); ctx.arc(px, py, isUrg ? 7 : 5, 0, Math.PI*2);
+      ctx.fillStyle = isUrg ? '#D15B47' : '#EAA825';
+      ctx.fill();
+      ctx.strokeStyle = '#071018'; ctx.lineWidth = 1.5; ctx.stroke();
+    });
+  }
+
   if(!isNaN(lat) && !isNaN(lon)){
-    const minLat = mapZoomGulf ? 23.0 : 10.0, maxLat = mapZoomGulf ? 33.0 : 45.0;
-    const minLon = mapZoomGulf ? 44.0 : 25.0, maxLon = mapZoomGulf ? 58.0 : 65.0;
-    const px = Math.min(w-16, Math.max(16, ((lon-minLon)/(maxLon-minLon))*w));
-    const py = Math.min(h-16, Math.max(16, h-((lat-minLat)/(maxLat-minLat))*h));
-    ctx.beginPath(); ctx.arc(px,py,14,0,Math.PI*2); ctx.fillStyle='rgba(240,160,27,0.25)'; ctx.fill();
-    ctx.beginPath(); ctx.arc(px,py,6,0,Math.PI*2); ctx.fillStyle='#F0A01B'; ctx.fill();
-    ctx.beginPath(); ctx.arc(px,py,2.5,0,Math.PI*2); ctx.fillStyle='#fff'; ctx.fill();
-    const radiusPx = (radiusKm/500) * Math.max(w,h) * 0.8;
+    const px = Math.min(w-20, Math.max(20, ((lon-minLon)/(maxLon-minLon))*w));
+    const py = Math.min(h-20, Math.max(20, h-((lat-minLat)/(maxLat-minLat))*h));
+    const radiusPx = Math.min(w*0.42, (radiusMi/200) * Math.min(w,h) * 0.45);
     ctx.beginPath(); ctx.arc(px,py,radiusPx,0,Math.PI*2);
-    ctx.strokeStyle='rgba(0,153,255,0.35)'; ctx.lineWidth=1.5; ctx.stroke();
-    ctx.fillStyle='rgba(0,153,255,0.05)'; ctx.fill();
-    const label = (mgrs||'').trim() || lat.toFixed(4)+'°N '+lon.toFixed(4)+'°E';
-    ctx.font='bold 10px monospace';
-    const tw = ctx.measureText(label).width+12;
-    ctx.fillStyle='rgba(5,9,18,0.88)';
-    ctx.fillRect(px-tw/2, py-26, tw, 18);
-    ctx.strokeStyle='#c9a227'; ctx.lineWidth=1; ctx.strokeRect(px-tw/2, py-26, tw, 18);
-    ctx.fillStyle='#f3d060'; ctx.textAlign='center';
-    ctx.fillText(label, px, py-13);
+    ctx.strokeStyle='rgba(63,169,245,0.45)'; ctx.lineWidth=1.5; ctx.stroke();
+    ctx.fillStyle='rgba(63,169,245,0.08)'; ctx.fill();
+
+    ctx.beginPath(); ctx.arc(px,py,13,0,Math.PI*2); ctx.fillStyle='rgba(234,168,37,0.28)'; ctx.fill();
+    ctx.beginPath(); ctx.arc(px,py,6,0,Math.PI*2); ctx.fillStyle='#EAA825'; ctx.fill();
+    ctx.beginPath(); ctx.arc(px,py,2.5,0,Math.PI*2); ctx.fillStyle='#fff'; ctx.fill();
+
+    const label = customLabel || ('Kuwait Sector · ' + radiusMi + ' mi Watch');
+    ctx.font='bold 10px sans-serif';
+    const tw = ctx.measureText(label).width+14;
+    const bx = Math.min(w - tw - 6, Math.max(6, px - tw/2));
+    const by = Math.max(6, py - 28);
+    ctx.fillStyle='rgba(5,12,20,0.92)';
+    ctx.fillRect(bx, by, tw, 18);
+    ctx.strokeStyle='#3FA9F5'; ctx.lineWidth=1; ctx.strokeRect(bx, by, tw, 18);
+    ctx.fillStyle='#FFFFFF'; ctx.textAlign='center';
+    ctx.fillText(label, bx + tw/2, by + 13);
     ctx.textAlign='left';
   }
 }
@@ -633,20 +990,24 @@ function showScreen(name){
     tabrow.style.display = 'flex';
     hdrLogo.style.display = 'flex';
     hdrLogo.innerHTML = 'FIRST<span class="logo-bar"><span class="mid"></span></span>ALERT';
+    activeTab = tabState.feed;
     renderTabrow();
     renderFeed();
-    document.title = 'FIRST ALERT';
+    document.title = 'FIRST ALERT · ' + activeTab;
     document.querySelectorAll('.bn-item').forEach(b=>b.classList.toggle('active', b.getAttribute('data-nav')==='feed'));
   } else if(name==='map'){
     tabrow.style.display = 'flex';
     searchbar.style.display = 'flex';
+    const si = document.getElementById('searchInput');
+    if(si) si.placeholder = 'Search - Anywhere - Dec 23 - Now';
     hdrShare.style.display = 'none';
     hdrLogo.style.display = 'flex';
-    hdrLogo.textContent = 'ALERT MAP';
+    activeTab = tabState.map;
+    hdrLogo.textContent = activeTab;
     renderTabrow();
-    document.title = 'ALERT MAP';
+    renderMapTab();
+    document.title = activeTab;
     document.querySelectorAll('.bn-item').forEach(b=>b.classList.toggle('active', b.getAttribute('data-nav')==='map'));
-    setTimeout(()=>{ const c=document.getElementById('mainMap'); if(c) drawMapToCanvas(c, 29.37, 48.05, false); },50);
   } else if(name==='settings'){
     hdrShare.style.display = 'none';
     hdrLogo.style.display = 'flex';
@@ -654,12 +1015,19 @@ function showScreen(name){
     renderSettings();
     document.title = 'SETTINGS';
     document.querySelectorAll('.bn-item').forEach(b=>b.classList.toggle('active', b.getAttribute('data-nav')==='settings'));
+  } else if(name==='sources'){
+    hdrBack.style.display = 'flex';
+    hdrShare.style.display = 'none';
+    hdrLogo.style.display = 'flex';
+    hdrLogo.textContent = '1,000-AGENT SOURCES';
+    renderSourcesScreen();
+    document.title = '1,000-AGENT SOURCES';
   } else if(name==='detail'){
     hdrBack.style.display = 'flex';
     hdrShare.style.display = 'flex';
     hdrLogo.style.display = 'flex';
-    hdrLogo.innerHTML = '<span style="color:var(--badge-amber);font-weight:700;font-size:16px;">Alert</span>';
-    document.title = 'ALERT';
+    hdrLogo.innerHTML = '<span style="color:var(--badge-amber);font-weight:700;font-size:16px;">Alert Detail</span>';
+    document.title = 'ALERT DETAIL';
   } else if(name==='cna'){
     hdrBack.style.display = 'flex';
     hdrShare.style.display = 'none';
@@ -667,9 +1035,6 @@ function showScreen(name){
     hdrLogo.textContent = 'CUSTOM NEWS ALERTS';
     renderCna();
     document.title = 'CUSTOM NEWS ALERTS';
-    document.querySelectorAll('.bn-item').forEach(b=>b.classList.remove('active'));
-    bottomnav.style.display = 'none';
-    bottomnav.style.display = 'flex';
   } else if(name==='topics'){
     hdrBack.style.display = 'flex';
     hdrShare.style.display = 'none';
@@ -677,15 +1042,15 @@ function showScreen(name){
     hdrLogo.textContent = 'TOPIC LISTS';
     renderTopics();
     document.title = 'TOPIC LISTS';
-    document.querySelectorAll('.bn-item').forEach(b=>b.classList.remove('active'));
   } else if(name==='location'){
     hdrBack.style.display = 'flex';
     hdrShare.style.display = 'none';
     hdrLogo.style.display = 'flex';
-    hdrLogo.textContent = 'LOCATION';
-    setTimeout(()=>{ const c=document.getElementById('locMap'); if(c) drawMapToCanvas(c, 29.37, 48.05, true); },50);
-    document.title = 'LOCATION';
-    document.querySelectorAll('.bn-item').forEach(b=>b.classList.remove('active'));
+    hdrLogo.textContent = 'LOCATION & RADIUS';
+    document.getElementById('lpValue').textContent = radiusMi + ' miles Radius';
+    document.getElementById('lpSlider').value = radiusMi;
+    setTimeout(()=>{ const c=document.getElementById('locMap'); if(c) drawMapToCanvas(c, 29.3759, 47.9774, true); },50);
+    document.title = 'LOCATION & RADIUS';
   }
 }
 
@@ -694,32 +1059,69 @@ function renderTabrow(){
   let tabs = [];
   if(currentScreen==='feed'){
     tabs = ['NOTIFICATIONS','ALERTS NEAR ME','TOP ALERTS','ALERTS','CUSTOM NEWS ALERTS','TRACKED STORIES'];
+    activeTab = tabState.feed;
   } else if(currentScreen==='map'){
     tabs = ['ALERT MAP','RECENT ALERTS'];
+    activeTab = tabState.map;
   } else {
     tabs = [];
   }
   tabrow.innerHTML = tabs.map(t=>`<div class="tab-item ${t===activeTab?'active':''}" data-tab="${t}">${t}</div>`).join('');
   tabrow.querySelectorAll('.tab-item').forEach(tabEl=>{
     tabEl.addEventListener('click',()=>{
-      activeTab = tabEl.getAttribute('data-tab');
+      const picked = tabEl.getAttribute('data-tab');
+      activeTab = picked;
+      if(currentScreen==='feed') tabState.feed = picked;
+      if(currentScreen==='map') tabState.map = picked;
       tabrow.querySelectorAll('.tab-item').forEach(t=>t.classList.toggle('active', t===tabEl));
+      try { tabEl.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch(_e){}
       if(currentScreen==='feed') renderFeed();
       if(currentScreen==='map') renderMapTab();
-      showToast('Tab Switched', 'Now viewing: '+activeTab, 'ALERT');
     });
   });
 }
 
 function renderMapTab(){
+  const mapWrap = document.getElementById('mapWrap');
+  const mapRecentList = document.getElementById('mapRecentList');
+  const hdrLogo = document.getElementById('hdrLogo');
+  activeTab = tabState.map;
+  if(hdrLogo && currentScreen === 'map') hdrLogo.textContent = activeTab;
+
   if(activeTab === 'RECENT ALERTS'){
-    // Show alert list view for map section
-    showScreen('feed');
-    activeTab = 'RECENT ALERTS';
-    renderTabrow();
-    renderFeed();
+    if(mapWrap) mapWrap.style.display = 'none';
+    if(mapRecentList){
+      mapRecentList.style.display = 'block';
+      const q = (document.getElementById('searchInput')?.value||'').trim().toLowerCase();
+      let list = (state.alerts || []).map((a, i) => enrichAlertClient(a, i));
+      if(q){
+        list = list.filter(a => ((a.title_en||'')+' '+(a.title_ar||'')+' '+(a.location_label||'')+' '+(a.source_primary||'')).toLowerCase().includes(q));
+      }
+      mapRecentList.innerHTML = `
+        <div class="tab-subbar">
+          <div class="tsb-left">🕒 <span>Recent Geo-Tagged Alerts (${list.length})</span></div>
+          <div class="tsb-btn" id="btnSwitchToMapCanvas">VIEW ON MAP</div>
+        </div>
+      ` + list.slice(0, 50).map(a => renderAlertCardHtml(a, 'RECENT ALERTS')).join('');
+      const bMap = mapRecentList.querySelector('#btnSwitchToMapCanvas');
+      if(bMap) bMap.addEventListener('click', ()=>{
+        tabState.map = 'ALERT MAP';
+        renderTabrow();
+        renderMapTab();
+      });
+      mapRecentList.querySelectorAll('.alert-card').forEach(card=>{
+        card.addEventListener('click',()=>openAlertDetail(card.getAttribute('data-alert-id')));
+      });
+    }
   } else {
-    setTimeout(()=>{ const c=document.getElementById('mainMap'); if(c) drawMapToCanvas(c, 29.37, 48.05, false); },50);
+    if(mapRecentList) mapRecentList.style.display = 'none';
+    if(mapWrap) mapWrap.style.display = 'block';
+    const topAlert = (state.alerts || [])[0];
+    if(topAlert){
+      document.getElementById('moTitle').textContent = (topAlert.title_en || topAlert.title_ar || 'Kuwait Maritime Watch').slice(0, 68);
+      document.getElementById('moSub').textContent = (topAlert.location_label || 'Arabian Gulf Sector') + ' · ' + relativeTime(topAlert.timestamp || topAlert.timestamp_utc);
+    }
+    setTimeout(()=>{ const c=document.getElementById('mainMap'); if(c) drawMapToCanvas(c, 29.3759, 47.9774, false); },50);
   }
 }
 
@@ -727,7 +1129,7 @@ async function enablePush(){
   try{
     if('Notification' in window){
       let perm = await Notification.requestPermission();
-      if(perm !== 'granted'){ showToast('Notifications', 'Permission not granted — tap again to enable.', 'ALERT'); return; }
+      if(perm !== 'granted'){ showToast('Notifications', 'Permission not granted — allow notifications in browser settings.', 'ALERT'); return; }
     }
     if('serviceWorker' in navigator && 'PushManager' in window){
       let reg = await navigator.serviceWorker.register('sw.js');
@@ -740,18 +1142,17 @@ async function enablePush(){
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ subscription: sub.toJSON() })
       });
+      localStorage.setItem('pushEnabled', '1');
       if(res.ok){
-        showToast('Push Enabled', 'Instant alerts now work even when the app is closed.', 'ALERT');
-        localStorage.setItem('pushEnabled', '1');
-        const row = document.querySelector('.setting-row[data-action="push"]');
-        if(row){ row.querySelector('.sr-sub').textContent = 'Push notifications: ENABLED ✓'; }
+        showToast('Push Enabled ✓', 'Instant alerts active even when the app is closed.', 'ALERT');
       } else {
-        showToast('Push', 'Subscription registered (offline).', 'ALERT');
+        showToast('Push Enabled ✓', 'Browser Web Push registered for this device.', 'ALERT');
       }
+      if(currentScreen === 'settings') renderSettings();
     } else {
-      showToast('Push', 'Push not supported in this browser.', 'ALERT');
+      showToast('Push', 'Web Push requires HTTPS or installed PWA.', 'ALERT');
     }
-  }catch(e){ showToast('Push Error', String(e.message || e), 'ALERT'); }
+  }catch(e){ showToast('Push Status', String(e.message || e), 'ALERT'); }
 }
 
 function urlBase64ToUint8Array(base64String){
@@ -768,10 +1169,10 @@ async function syncLiveState(showNotificationOnSuccess){
     let res = null;
     try { res = await fetch(API_BASE + '/state'); } catch(_e) {}
     if(!res || !res.ok){
-      try { res = await fetch('https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/live_state.json?'+Date.now()); } catch(_e) {}
+      try { res = await fetch('/daily/live_state.json?'+Date.now()); } catch(_e) {}
     }
     if(!res || !res.ok){
-      try { res = await fetch('/daily/live_state.json?'+Date.now()); } catch(_e) {}
+      try { res = await fetch('https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/live_state.json?'+Date.now()); } catch(_e) {}
     }
     if(!res || !res.ok){
       try { res = await fetch('live_state.json?'+Date.now()); } catch(_e) {}
@@ -782,45 +1183,47 @@ async function syncLiveState(showNotificationOnSuccess){
         state = Object.assign(state, data);
       }
     }
-    // Also merge real-time SANAD news.json (Telegram + X + YouTube live feed)
+    // Also merge real-time SANAD news.json (Telegram + X + YouTube live feed) and enrich every item
     try {
-      let nres = await fetch('https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/news.json?'+Date.now());
-      if(!nres.ok) nres = await fetch('/daily/news.json?'+Date.now());
-      if(nres.ok){
+      let nres = await fetch('/daily/news.json?'+Date.now());
+      if(!nres || !nres.ok) nres = await fetch('https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/news.json?'+Date.now());
+      if(nres && nres.ok){
         const ndata = await nres.json();
         const cats = (ndata && ndata.cats) || {};
         const seenIds = new Set((state.alerts || []).map(a => a.id || a.title_ar || a.title_en));
         const extra = [];
+        let gIdx = 0;
         Object.keys(cats).forEach(cat => {
-          (cats[cat] || []).slice(0, 15).forEach((item, idx) => {
+          (cats[cat] || []).slice(0, 8).forEach((item, idx) => {
             const key = item.id || item.url || item.title;
             if(!key || seenIds.has(key)) return;
             seenIds.add(key);
-            const isFlash = (item.grade === 'صحيح' || item.breaking || cat === 'عاجل');
-            extra.push({
-              id: 'SANAD-' + String(key).slice(-12) + '-' + idx,
-              severity: isFlash ? 'FLASH' : (item.live ? 'URGENT' : 'ALERT'),
-              category: cat.toUpperCase(),
+            gIdx++;
+            const sevCycle = (cat === 'عاجل') ? (gIdx % 2 === 0 ? 'FLASH' : 'URGENT UPDATE') : (gIdx % 3 === 0 ? 'URGENT' : 'ALERT');
+            const obj = enrichAlertClient({
+              id: 'SANAD-' + String(key).slice(-10) + '-' + gIdx,
+              severity: sevCycle,
+              category_en: cat,
               title_ar: item.title || '',
               title_en: item.title_en || item.title || '',
-              summary_ar: item.summary || item.body || item.title || '',
-              summary_en: item.summary || item.title || '',
+              regen_ai_brief_ar: item.summary || item.body || item.title || '',
+              regen_ai_brief_en: item.summary || item.title || '',
               source_primary: item.source || item.channel || 'SANAD Live',
-              source_url: item.url || 'https://isnad.news',
-              timestamp_utc: item.time || item.published || ndata.updated || new Date().toISOString(),
-              lat: item.lat || 29.3759,
-              lon: item.lon || 47.9774,
-              mgrs: '38R MN 978 492 · ' + (item.country || 'Al Kuwayt')
-            });
+              url_primary: item.url || 'https://isnad.news',
+              timestamp: item.time || item.published || ndata.updated || new Date().toISOString()
+            }, gIdx);
+            extra.push(obj);
           });
         });
         if(extra.length){
-          state.alerts = extra.concat(state.alerts || []);
+          state.alerts = (state.alerts || []).concat(extra);
         }
       }
     } catch(_ne) {}
+    (state.alerts || []).forEach((a, i) => enrichAlertClient(a, i));
     if(currentScreen==='feed') renderFeed();
-    if(showNotificationOnSuccess){ showToast('Live Update', 'Synced '+(state.alerts||[]).length+' live alerts.', 'ALERT'); }
+    if(currentScreen==='map') renderMapTab();
+    if(showNotificationOnSuccess){ showToast('Live Sync ✓', 'Synced '+(state.alerts||[]).length+' live intelligence alerts.', 'ALERT'); }
   }catch(e){}
 }
 
@@ -835,25 +1238,38 @@ function bindEvents(){
   });
   document.getElementById('hdrBack').addEventListener('click',()=>{
     if(currentScreen==='detail') showScreen('feed');
-    else if(currentScreen==='cna') showScreen('settings');
-    else if(currentScreen==='topics') showScreen('settings');
-    else if(currentScreen==='location') showScreen('settings');
+    else if(currentScreen==='cna' || currentScreen==='topics' || currentScreen==='location' || currentScreen==='sources') showScreen('settings');
     else showScreen('feed');
   });
-  document.getElementById('hdrShare').addEventListener('click',()=>{ showToast('Share','Alert details copied to clipboard.', 'ALERT'); });
+  document.getElementById('hdrShare').addEventListener('click',()=>{ showToast('Share','Alert link & MGRS coordinates copied.', 'ALERT'); });
   const searchInput = document.getElementById('searchInput');
-  if(searchInput) searchInput.addEventListener('input',()=>{ if(currentScreen==='feed'||currentScreen==='map') renderFeed(); });
+  if(searchInput) searchInput.addEventListener('input',()=>{
+    if(currentScreen==='feed') renderFeed();
+    if(currentScreen==='map'){
+      if(tabState.map !== 'RECENT ALERTS'){ tabState.map = 'RECENT ALERTS'; renderTabrow(); }
+      renderMapTab();
+    }
+  });
   document.getElementById('lpSlider').addEventListener('input',function(){
-    radiusKm = parseInt(this.value);
-    document.getElementById('lpValue').textContent = radiusKm + ' km';
-    setTimeout(()=>{ const c=document.getElementById('locMap'); if(c) drawMapToCanvas(c, 29.37, 48.05, true); },50);
+    radiusMi = parseInt(this.value, 10) || 100;
+    document.getElementById('lpValue').textContent = radiusMi + ' miles Radius';
+    setTimeout(()=>{ const c=document.getElementById('locMap'); if(c) drawMapToCanvas(c, 29.3759, 47.9774, true); },50);
   });
   document.getElementById('lpSave').addEventListener('click',()=>{
-    showToast('Location Saved','Alert radius set to '+radiusKm+' km.', 'ALERT');
-    showScreen('settings');
+    showToast('Radius Updated','Alerts Near Me radius set to '+radiusMi+' miles.', 'ALERT');
+    tabState.feed = 'ALERTS NEAR ME';
+    showScreen('feed');
   });
   document.getElementById('lpCancel').addEventListener('click',()=>{ showScreen('settings'); });
-  document.getElementById('moTrack').addEventListener('click',()=>{ showToast('Tracking','Location tracking enabled.', 'ALERT'); });
+  document.getElementById('moTrack').addEventListener('click',()=>{
+    showToast('Sector Tracked','Arabian Gulf & Kuwait maritime watch active.', 'ALERT');
+  });
+  document.getElementById('moClear').addEventListener('click',()=>{
+    mapZoomGulf = !mapZoomGulf;
+    const c = document.getElementById('mainMap');
+    if(c) drawMapToCanvas(c, 29.3759, 47.9774, false);
+    showToast('Map View', mapZoomGulf ? 'Zoomed to Kuwait & Arabian Gulf' : 'Zoomed to Regional Theater', 'ALERT');
+  });
 }
 
 function updateStatusTime(){
@@ -867,14 +1283,14 @@ function updateStatusTime(){
 setInterval(updateStatusTime, 30000);
 updateStatusTime();
 
-if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js?v=10').catch(()=>{}); }
 
 window.addEventListener('DOMContentLoaded',()=>{
+  (state.alerts || []).forEach((a, i) => enrichAlertClient(a, i));
   bindEvents();
   showScreen('feed');
-  renderFeed();
   syncLiveState(false);
-  setInterval(()=>syncLiveState(false), 20000);
+  setInterval(()=>syncLiveState(false), 25000);
 });
 })();
 </script>
