@@ -635,6 +635,17 @@ body.map-mode .app{max-width:min(960px,100%)}
       <div class="wave-grid" id="waveGrid"></div>
     </div>
     <div class="viral-strip" id="viralStrip" hidden></div>
+    <div id="earlySignalRadar" style="margin:10px 0 14px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,rgba(201,162,39,.11),rgba(16,185,129,.08));border:1px solid rgba(201,162,39,.35)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+        <div style="display:flex;align-items:center;gap:6px">
+          <span style="font-size:15px">⚡</span>
+          <b style="font-size:13.5px;color:var(--gold)" id="esrTitle">راصد الإشارات المبكرة (قبل القنوات بـ 14 دقيقة · جميع المناطق)</b>
+        </div>
+        <a href="/esnad" style="font-size:11.5px;font-weight:700;color:#10b981;text-decoration:none;padding:3px 9px;border-radius:8px;border:1px solid rgba(16,185,129,.4);background:rgba(16,185,129,.12)">افتح شاشة الـ 23 واجهة ↗</a>
+      </div>
+      <div id="esrRegions" style="display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:8px"></div>
+      <div id="esrCards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px"></div>
+    </div>
     <div id="feed">
       <div class="sk media"></div><div class="sk" style="width:70%"></div><div class="sk" style="width:40%"></div>
       <div class="sk media" style="margin-top:16px"></div><div class="sk" style="width:60%"></div>
@@ -3284,6 +3295,61 @@ window.addEventListener("hashchange",()=>{ try{ applyRoute() }catch(e){} });
 try{ applyChromeI18n(); }catch(e){}
 load(); setInterval(load,10*60*1000);
 setupInstallNudge();
+
+(function initEarlySignalRadar(){
+  let esData = null;
+  let activeEsRegion = "ALL";
+  const regLabels = [
+    {id:"ALL", ar:"🌍 كل المناطق", en:"🌍 All Regions"},
+    {id:"KUWAIT", ar:"🇰🇼 الكويت", en:"🇰🇼 Kuwait"},
+    {id:"GULF", ar:"🌊 الخليج وهرمز", en:"🌊 Gulf & Hormuz"},
+    {id:"IRAN_IRAQ", ar:"⚡ إيران والعراق", en:"⚡ Iran & Iraq"},
+    {id:"RED_SEA", ar:"⚓ البحر الأحمر", en:"⚓ Red Sea"},
+    {id:"LEVANT", ar:"📡 المشرق", en:"📡 Levant"},
+    {id:"GLOBAL", ar:"🌐 عالمي", en:"🌐 Global"},
+    {id:"CYBER", ar:"🛡️ سيبراني", en:"🛡️ Cyber"}
+  ];
+  function renderEsRadar(){
+    if(!esData || !esData.clusters) return;
+    const regEl = document.getElementById("esrRegions");
+    const cardsEl = document.getElementById("esrCards");
+    if(!regEl || !cardsEl) return;
+    const counts = esData.region_counts || {};
+    regEl.innerHTML = regLabels.map(r => {
+      const c = counts[r.id] || 0;
+      const on = activeEsRegion === r.id;
+      return `<button type="button" data-esreg="${r.id}" style="white-space:nowrap;padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:700;cursor:pointer;border:1px solid ${on?'var(--gold)':'rgba(150,150,150,.3)'};background:${on?'rgba(201,162,39,.22)':'transparent'};color:var(--fg)">${(typeof EN!=='undefined'&&EN)?r.en:r.ar} (${c})</button>`;
+    }).join("");
+    regEl.querySelectorAll("button[data-esreg]").forEach(b=>{
+      b.onclick = ()=>{ activeEsRegion = b.getAttribute("data-esreg"); renderEsRadar(); };
+    });
+    let list = esData.clusters || [];
+    if(activeEsRegion !== "ALL") list = list.filter(x => x.macro_region === activeEsRegion);
+    cardsEl.innerHTML = list.slice(0, 4).map(c => {
+      const icons = (c.modalities_icons || ["📲","📹","🧠"]).join(" ");
+      const tl = (c.timeline || []).slice(1, 6).map(t => `<div style="font-size:10.5px;color:var(--mut);padding:2px 0"><b style="color:#10b981;font-family:monospace">${t.offset}</b> ${t.icon} ${t.label_ar||t.label_en}</div>`).join("");
+      return `<div style="padding:10px;border-radius:10px;background:var(--card,rgba(0,0,0,.18));border:1px solid rgba(150,150,150,.22)">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:4px;margin-bottom:5px">
+          <span style="font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;background:rgba(16,185,129,.16);color:#10b981">${c.lead_badge_ar||c.lead_badge_en}</span>
+          <span style="font-size:11px;color:var(--mut)">${icons} · 40s</span>
+        </div>
+        <div style="font-size:12.5px;font-weight:700;line-height:1.4;margin-bottom:4px">${(c.title||"").slice(0,115)}</div>
+        <div style="font-size:11px;color:var(--gold);margin-bottom:6px">📍 ${c.location_ar||c.location_en} · ${c.sources_count||2} إشارات متقاطعة</div>
+        <details style="font-size:11px;cursor:pointer"><summary style="color:var(--mut);font-weight:600">عرض التسلسل بالثواني (00:08 ← 00:40)</summary><div style="margin-top:5px;padding-top:5px;border-top:1px dashed rgba(150,150,150,.25)">${tl}</div></details>
+      </div>`;
+    }).join("");
+  }
+  async function fetchEsRadar(){
+    try {
+      let r = await fetch("/daily/early_signals.json?"+Date.now());
+      if(!r.ok) r = await fetch("https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/early_signals.json?"+Date.now());
+      if(r.ok){ esData = await r.json(); renderEsRadar(); }
+    } catch(_e){}
+  }
+  fetchEsRadar();
+  setInterval(fetchEsRadar, 60000);
+})();
+
 if("serviceWorker" in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("/sw.js").catch(()=>{})});}
 </script>
 </body></html>
