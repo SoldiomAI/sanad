@@ -354,6 +354,7 @@ function haversineMi(lat1, lon1, lat2, lon2){
 
 function enrichAlertClient(a, idx){
   if(!a) return a;
+  if(!a.id) a.id = 'esnad-alert-' + idx;
   ['title_en','title_ar','title'].forEach(k => {
     let v = a[k] || ''; if(v.includes('%')){ try{ v = decodeURIComponent(v); a[k] = v; }catch(_e){} }
     if(/^https?:\/\//i.test(v)){
