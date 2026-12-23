@@ -1,46 +1,89 @@
-/* سَنَد — عاملُ خدمةٍ محافِظ: يجعلُ الموقعَ قابلًا للتثبيت ويعملُ غلافُه دون شبكة،
-   دون المساسِ بطزاجةِ البيانات — بياناتُ الأخبارِ تمرُّ للشبكةِ دائمًا. */
-const SHELL = "sanad-shell-v9";
-const PRECACHE = ["/", "/index.html", "/manifest.webmanifest",
-  "/icons/icon-192.png", "/icons/icon-512.png", "/og-card.png"];
+const CACHE_NAME = 'kcg-esnad-pulse-v5-pwa-v12';
+const CORE_ASSETS = [
+  '/extensions/kcg-esnad-pulse/dashboard.html',
+  '/extensions/kcg-esnad-pulse/app.html',
+  '/extensions/kcg-esnad-pulse/manifest.webmanifest',
+  '/extensions/kcg-esnad-pulse/icon.svg',
+  '/extensions/kcg-esnad-pulse/live_state.json'
+];
 
-self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()).catch(() => {}));
-});
-
-self.addEventListener("activate", (e) => {
-  e.waitUntil(
-    caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== SHELL).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting())
   );
 });
 
-self.addEventListener("fetch", (e) => {
-  const req = e.request;
-  if (req.method !== "GET") return;
-  const url = new URL(req.url);
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) => Promise.all(
+      keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))
+    )).then(() => self.clients.claim())
+  );
+});
 
-  // بياناتٌ حيّة (bundle/json من مستودع البيانات) وأيُّ مصدرٍ خارجيّ: الشبكةُ أولًا دائمًا،
-  // كي لا تتعفّنَ الأخبارُ في الكاش. لا نتدخّل — نتركُها للمتصفّح.
-  if (url.origin !== self.location.origin) return;
-  if (url.pathname.endsWith(".json")) return;
-  // خريطة العالم كبيرة نسبيًا — الشبكة مباشرة دون كاش عامل الخدمة
-  if (url.pathname.endsWith("/assets/world.svg") || url.pathname === "/assets/world.svg") return;
-
-  // تنقّلُ الصفحة: الشبكةُ أولًا، والغلافُ المخبّأُ احتياطًا عند انقطاعها.
-  if (req.mode === "navigate") {
-    e.respondWith(fetch(req).catch(() => caches.match("/index.html").then((r) => r || caches.match("/"))));
+self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
+  if (event.request.url.includes('/sidecar/')) {
+    event.respondWith(
+      fetch(event.request).catch(() => caches.match('/extensions/kcg-esnad-pulse/live_state.json'))
+    );
     return;
   }
-
-  // أصولٌ ساكنةٌ من أصلِنا (أيقونات/بطاقة/manifest): الكاشُ أولًا ثم الشبكة.
-  e.respondWith(
-    caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-      if (res && res.ok && res.type === "basic") {
-        const copy = res.clone();
-        caches.open(SHELL).then((c) => c.put(req, copy)).catch(() => {});
-      }
+  event.respondWith(
+    fetch(event.request).then((res) => {
+      const clone = res.clone();
+      caches.open(CACHE_NAME).then((c) => c.put(event.request, clone));
       return res;
-    }).catch(() => hit)),
+    }).catch(() => caches.match(event.request))
+  );
+});
+
+self.addEventListener('push', (event) => {
+  let payload = {
+    title: '🚨 إنذار سيادي عاجل (FLASH) · KCG Pulse-Ω',
+    body: 'تم رصد حدث استخباراتي جديد عبر شبكة المليون مصدر.',
+    url: '/extensions/kcg-esnad-pulse/dashboard.html'
+  };
+  if (event.data) {
+    try { payload = Object.assign(payload, event.data.json()); }
+    catch (e) { payload.body = event.data.text(); }
+  }
+  event.waitUntil(
+    self.registration.showNotification(payload.title, {
+      body: payload.body,
+      icon: '/extensions/kcg-esnad-pulse/icon.svg',
+      badge: '/extensions/kcg-esnad-pulse/icon.svg',
+      tag: 'kcg-pulse-alert',
+      renotify: true,
+      data: { url: payload.url }
+    })
+  );
+});
+
+self.addEventListener('pushsubscriptionchange', (event) => {
+  event.waitUntil((async () => {
+    try {
+      const sub = await event.newSubscription;
+      if (sub) {
+        await fetch('/api/extensions/kcg-esnad-pulse/sidecar/push_subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ subscription: sub.toJSON() })
+        });
+      }
+    } catch (e) {}
+  })());
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const targetUrl = (event.notification.data && event.notification.data.url) || '/extensions/kcg-esnad-pulse/dashboard.html';
+  event.waitUntil(
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((winList) => {
+      for (const client of winList) {
+        if (client.url.includes('/kcg-esnad-pulse/') && 'focus' in client) return client.focus();
+      }
+      if (clients.openWindow) return clients.openWindow(targetUrl);
+    })
   );
 });
