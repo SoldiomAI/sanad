@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-23T21:30:55Z",
+  "updated_utc": "2026-12-23T21:37:24Z",
   "engine_version": "KCG-EarlySignal-v2.0-Universal",
   "avg_detection_sec": 38,
   "avg_media_lead_min": 14.5,
   "total_zones_monitored": 34,
   "region_counts": {
-    "ALL": 145,
-    "KUWAIT": 9,
-    "GULF": 86,
-    "IRAN_IRAQ": 7,
+    "ALL": 138,
+    "KUWAIT": 10,
+    "GULF": 76,
+    "IRAN_IRAQ": 9,
     "RED_SEA": 1,
     "LEVANT": 18,
     "GLOBAL": 17,
@@ -90,15 +90,584 @@
   ],
   "clusters": [
     {
-      "id": "esig-565e04fa14",
-      "title": "https://ift.tt/0s3gK8R December 23, 2026 at 09:15PM إبهام ترامب وأسطوانة آيزنكوت: فلسطين خارج التسويات؟",
+      "id": "esig-49890522ba",
+      "title": "قتلى ومفقودون وعمال محاصرون..أمطار 'النينيو' تضرب أمريكا الجنوبية",
+      "zone_id": "gl-americas",
+      "location_en": "United States & Americas",
+      "location_ar": "الولايات المتحدة والأمريكتان",
+      "macro_region": "GLOBAL",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "sources_count": 2,
+      "sources_list": [
+        "Al-Quds Newspaper",
+        "Mosaique FM"
+      ],
+      "modalities": [
+        "SENSOR"
+      ],
+      "modalities_icons": [
+        "🛰️"
+      ],
+      "modalities_labels_ar": [
+        "مستشعر فيزيائي مباشر (زلزالي / حراري / جوي)"
+      ],
+      "kinds": [
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 8,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
+      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:30 UTC",
+      "published_ts": 1798061400.0,
+      "url": "https://www.mosaiquefm.net/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/1541361/%D9%82%D8%AA%D9%84%D9%89-%D9%88%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%88%D9%86-%D9%88%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%8A%D9%86%D9%8A%D9%88-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9",
+      "source_primary": "Mosaique FM",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:05:59 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في الولايات المتحدة والأمريكتان",
+          "label_en": "Physical event onset in United States & Americas",
+          "detail": "United States & Americas",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:06:07 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (Al-Quds Newspaper): رصد أولي",
+          "label_en": "Earliest public signal (Al-Quds Newspaper)",
+          "detail": "أمطار النينيو تسبب فيضانات وانهيارات أرضية في دول أمريكا الجنوبية",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:06:14 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Mosaique FM)",
+          "label_en": "Second angle / visual media (Mosaique FM)",
+          "detail": "قتلى ومفقودون وعمال محاصرون..أمطار 'النينيو' تضرب أمريكا الجنوبية",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:06:21 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Mosaique FM)",
+          "label_en": "Independent third source (Mosaique FM)",
+          "detail": "قتلى ومفقودون وعمال محاصرون..أمطار 'النينيو' تضرب أمريكا الجنوبية",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:06:29 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (الولايات المتحدة والأمريكتان)",
+          "label_en": "AI connects observations geographically (United States & Americas)",
+          "detail": "Spatio-Temporal Cluster locked (2 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:06:39 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:20:59 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-3ad1d326f7",
+      "title": "M 4.5 - 96 km S of Adak, Alaska",
+      "zone_id": "gulf-hormuz",
+      "location_en": "Strait of Hormuz & Musandam",
+      "location_ar": "مضيق هرمز وبحر عمان",
+      "macro_region": "GULF",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "sources_count": 3,
+      "sources_list": [
+        "USGS",
+        "USGS M4.5+ day"
+      ],
+      "modalities": [
+        "SENSOR"
+      ],
+      "modalities_icons": [
+        "🛰️"
+      ],
+      "modalities_labels_ar": [
+        "مستشعر فيزيائي مباشر (زلزالي / حراري / جوي)"
+      ],
+      "kinds": [
+        "api",
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_3_CORROBORATED",
+        "badge_ar": "🔥 تقاطع ميداني متعدد الزوايا",
+        "badge_en": "MULTI-ANGLE FIELD CORROBORATION",
+        "confidence": 85,
+        "color": "#f59e0b"
+      },
+      "lead_time_minutes": 20,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 20 دقيقة",
+      "lead_badge_en": "⚡ +20m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:29 UTC",
+      "published_ts": 1798061391.0,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjdtlb",
+      "source_primary": "USGS M4.5+ day",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "20:53:11 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
+          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
+          "detail": "Strait of Hormuz & Musandam",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "20:53:19 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (USGS): رصد أولي",
+          "label_en": "Earliest public signal (USGS)",
+          "detail": "Earthquake M 2.7 - 9 km SSE of Susitna North, Alaska",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "20:53:26 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (USGS)",
+          "label_en": "Second angle / visual media (USGS)",
+          "detail": "Earthquake M 4.5 - 96 km S of Adak, Alaska",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "20:53:33 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (USGS M4.5+ day)",
+          "label_en": "Independent third source (USGS M4.5+ day)",
+          "detail": "M 4.5 - 96 km S of Adak, Alaska",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "20:53:41 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
+          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
+          "detail": "Spatio-Temporal Cluster locked (3 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "20:53:51 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:08:11 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-6a3c693049",
+      "title": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
       "zone_id": "lev-palestine-israel",
       "location_en": "Jerusalem, Tel Aviv, Gaza & Haifa",
       "location_ar": "القدس، غزة، تل أبيب وحيفا",
       "macro_region": "LEVANT",
       "lat": 31.89,
       "lon": 34.85,
+      "sources_count": 2,
+      "sources_list": [
+        "Middle East Eye"
+      ],
+      "modalities": [
+        "ACOUSTIC"
+      ],
+      "modalities_icons": [
+        "🔊"
+      ],
+      "modalities_labels_ar": [
+        "إشارة سمعية (صوت انفجار / صفارات)"
+      ],
+      "kinds": [
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 8,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
+      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:29 UTC",
+      "published_ts": 1798061360.0,
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head",
+      "source_primary": "Middle East Eye",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "20:50:13 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في القدس، غزة، تل أبيب وحيفا",
+          "label_en": "Physical event onset in Jerusalem, Tel Aviv, Gaza & Haifa",
+          "detail": "Jerusalem, Tel Aviv, Gaza & Haifa",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "20:50:21 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (Middle East Eye): رصد أولي",
+          "label_en": "Earliest public signal (Middle East Eye)",
+          "detail": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "20:50:28 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Middle East Eye)",
+          "label_en": "Second angle / visual media (Middle East Eye)",
+          "detail": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "20:50:35 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Middle East Eye)",
+          "label_en": "Independent third source (Middle East Eye)",
+          "detail": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "20:50:43 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (القدس، غزة، تل أبيب وحيفا)",
+          "label_en": "AI connects observations geographically (Jerusalem, Tel Aviv, Gaza & Haifa)",
+          "detail": "Spatio-Temporal Cluster locked (2 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "20:50:53 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:05:13 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-52bb678c63",
+      "title": "بدء هدنة عيد الميلاد بين روسيا وأوكرانيا#LBCINews https://t.co/Yy9qF1PyAk https://x.com/LBCI_NEWS/status/2135848169112215856 December 23, 2026 at 10:21PM",
+      "zone_id": "gl-ukraine-blacksea",
+      "location_en": "Ukraine, Black Sea & Western Russia",
+      "location_ar": "أوكرانيا والبحر الأسود وروسيا",
+      "macro_region": "GLOBAL",
+      "lat": 48.3794,
+      "lon": 31.1656,
       "sources_count": 3,
+      "sources_list": [
+        "tg:AjaNews",
+        "tg:LBCI_NEWS"
+      ],
+      "modalities": [
+        "VISUAL"
+      ],
+      "modalities_icons": [
+        "📹"
+      ],
+      "modalities_labels_ar": [
+        "رصد بصري ميداني (دخان / حريق / فيديو)"
+      ],
+      "kinds": [
+        "telegram"
+      ],
+      "lifecycle": {
+        "code": "STAGE_3_CORROBORATED",
+        "badge_ar": "🔥 تقاطع ميداني متعدد الزوايا",
+        "badge_en": "MULTI-ANGLE FIELD CORROBORATION",
+        "confidence": 85,
+        "color": "#f59e0b"
+      },
+      "lead_time_minutes": 17,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 17 دقيقة",
+      "lead_badge_en": "⚡ +17m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:28 UTC",
+      "published_ts": 1798061293.0,
+      "url": "https://t.me/LBCI_NEWS/329746",
+      "source_primary": "tg:LBCI_NEWS",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:12:50 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في أوكرانيا والبحر الأسود وروسيا",
+          "label_en": "Physical event onset in Ukraine, Black Sea & Western Russia",
+          "detail": "Ukraine, Black Sea & Western Russia",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:12:58 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (tg:AjaNews): رصد أولي",
+          "label_en": "Earliest public signal (tg:AjaNews)",
+          "detail": "عاجل | وزارة الدفاع الروسية: بدء سريان هدنة عيد الميلاد التي تستمر لمدة 48 ساعة بين موسكو وكييف",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:13:05 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:LBCI_NEWS)",
+          "label_en": "Second angle / visual media (tg:LBCI_NEWS)",
+          "detail": "أ.ف.ب: بدء هدنة عيد الميلاد بين روسيا وأوكرانيا https://x.com/LBCI_NEWS/status/2135846096606032181 December 23",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:13:12 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (tg:LBCI_NEWS)",
+          "label_en": "Independent third source (tg:LBCI_NEWS)",
+          "detail": "بدء هدنة عيد الميلاد بين روسيا وأوكرانيا#LBCINews https://t.co/Yy9qF1PyAk https://x.com/LBCI_NEWS/status/21358",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:13:20 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (أوكرانيا والبحر الأسود وروسيا)",
+          "label_en": "AI connects observations geographically (Ukraine, Black Sea & Western Russia)",
+          "detail": "Spatio-Temporal Cluster locked (3 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:13:30 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:27:50 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-45f09bd171",
+      "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+      "zone_id": "gl-americas",
+      "location_en": "United States & Americas",
+      "location_ar": "الولايات المتحدة والأمريكتان",
+      "macro_region": "GLOBAL",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "sources_count": 2,
+      "sources_list": [
+        "U.S. Trade Representative"
+      ],
+      "modalities": [
+        "ACOUSTIC"
+      ],
+      "modalities_icons": [
+        "🔊"
+      ],
+      "modalities_labels_ar": [
+        "إشارة سمعية (صوت انفجار / صفارات)"
+      ],
+      "kinds": [
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 8,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
+      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:26 UTC",
+      "published_ts": 1798061168.0,
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
+      "source_primary": "U.S. Trade Representative",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "20:41:25 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في الولايات المتحدة والأمريكتان",
+          "label_en": "Physical event onset in United States & Americas",
+          "detail": "United States & Americas",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "20:41:33 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (U.S. Trade Representative): رصد أولي",
+          "label_en": "Earliest public signal (U.S. Trade Representative)",
+          "detail": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Javid de Mexico",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "20:41:40 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (U.S. Trade Representative)",
+          "label_en": "Second angle / visual media (U.S. Trade Representative)",
+          "detail": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "20:41:47 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (U.S. Trade Representative)",
+          "label_en": "Independent third source (U.S. Trade Representative)",
+          "detail": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "20:41:55 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (الولايات المتحدة والأمريكتان)",
+          "label_en": "AI connects observations geographically (United States & Americas)",
+          "detail": "Spatio-Temporal Cluster locked (2 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "20:42:05 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "20:56:25 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-de71368092",
+      "title": "https://ift.tt/rSNhzIV December 23, 2026 at 09:24PM آيزنكوت يبحث مع رئيس وزراء بريطانيا ملف إيران وأوضاع غزة والضفة",
+      "zone_id": "lev-palestine-israel",
+      "location_en": "Jerusalem, Tel Aviv, Gaza & Haifa",
+      "location_ar": "القدس، غزة، تل أبيب وحيفا",
+      "macro_region": "LEVANT",
+      "lat": 31.89,
+      "lon": 34.85,
+      "sources_count": 4,
       "sources_list": [
         "tg:LBCI_NEWS",
         "tg:alqudsalarabinews"
@@ -122,16 +691,16 @@
         "code": "STAGE_3_CORROBORATED",
         "badge_ar": "🔥 تقاطع ميداني متعدد الزوايا",
         "badge_en": "MULTI-ANGLE FIELD CORROBORATION",
-        "confidence": 85,
+        "confidence": 88,
         "color": "#f59e0b"
       },
-      "lead_time_minutes": 17,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 17 دقيقة",
-      "lead_badge_en": "⚡ +17m BEFORE MEDIA",
+      "lead_time_minutes": 18,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 18 دقيقة",
+      "lead_badge_en": "⚡ +18m BEFORE MEDIA",
       "detection_latency_sec": 40,
-      "timestamp_utc": "21:20 UTC",
-      "published_ts": 1798060838.0,
-      "url": "https://t.me/alqudsalarabinews/229175",
+      "timestamp_utc": "21:25 UTC",
+      "published_ts": 1798061134.0,
+      "url": "https://t.me/alqudsalarabinews/229177",
       "source_primary": "tg:alqudsalarabinews",
       "timeline": [
         {
@@ -181,7 +750,7 @@
           "icon": "🧠",
           "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (القدس، غزة، تل أبيب وحيفا)",
           "label_en": "AI connects observations geographically (Jerusalem, Tel Aviv, Gaza & Haifa)",
-          "detail": "Spatio-Temporal Cluster locked (3 signals)",
+          "detail": "Spatio-Temporal Cluster locked (4 signals)",
           "status": "VERIFIED"
         },
         {
@@ -207,21 +776,22 @@
       ]
     },
     {
-      "id": "esig-c7cf884c74",
-      "title": "https://ift.tt/zAL9rhW December 23, 2026 at 09:15PM حصاد السينما في 2026… هل تكفي عشرة أفلام؟",
+      "id": "esig-9d47df5a8a",
+      "title": "https://ift.tt/vHleCsf December 23, 2026 at 09:21PM كاثرين بولارد بعد أداء اليمين الدستورية أمينة عامة بالإنابة: تحديات عالمنا تزداد اتساعا وتعقيدا",
       "zone_id": "gulf-hormuz",
       "location_en": "Strait of Hormuz & Musandam",
       "location_ar": "مضيق هرمز وبحر عمان",
       "macro_region": "GULF",
       "lat": 26.5667,
       "lon": 56.25,
-      "sources_count": 71,
+      "sources_count": 74,
       "sources_list": [
         "Asharq Al-Awsat",
         "Mosaique FM",
         "NWS alerts",
+        "tg:AlHadath",
         "tg:LBCI_NEWS",
-        "tg:alqudsalarabinews"
+        "tg:alarabiya"
       ],
       "modalities": [
         "ACOUSTIC",
@@ -256,9 +826,9 @@
       "lead_badge_ar": "⚡ سبق القنوات بـ 20 دقيقة",
       "lead_badge_en": "⚡ +20m BEFORE MEDIA",
       "detection_latency_sec": 40,
-      "timestamp_utc": "21:20 UTC",
-      "published_ts": 1798060837.0,
-      "url": "https://t.me/alqudsalarabinews/229174",
+      "timestamp_utc": "21:25 UTC",
+      "published_ts": 1798061133.0,
+      "url": "https://t.me/alqudsalarabinews/229176",
       "source_primary": "tg:alqudsalarabinews",
       "timeline": [
         {
@@ -308,7 +878,7 @@
           "icon": "🧠",
           "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
           "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (71 signals)",
+          "detail": "Spatio-Temporal Cluster locked (74 signals)",
           "status": "VERIFIED"
         },
         {
@@ -334,18 +904,20 @@
       ]
     },
     {
-      "id": "esig-52bb678c63",
-      "title": "أ.ف.ب: بدء هدنة عيد الميلاد بين روسيا وأوكرانيا https://x.com/LBCI_NEWS/status/2135846096606032181 December 23, 2026 at 10:12PM",
+      "id": "esig-2830e3d1a3",
+      "title": "Russia and Ukraine begin a 48-hour Christmas ceasefire. @PressTV",
       "zone_id": "gl-ukraine-blacksea",
       "location_en": "Ukraine, Black Sea & Western Russia",
       "location_ar": "أوكرانيا والبحر الأسود وروسيا",
       "macro_region": "GLOBAL",
       "lat": 48.3794,
       "lon": 31.1656,
-      "sources_count": 2,
+      "sources_count": 5,
       "sources_list": [
-        "tg:AjaNews",
-        "tg:LBCI_NEWS"
+        "Al Jazeera English",
+        "DW",
+        "YouTube channel (Al Jazeera English)",
+        "tg:PressTV"
       ],
       "modalities": [
         "VISUAL"
@@ -357,27 +929,28 @@
         "رصد بصري ميداني (دخان / حريق / فيديو)"
       ],
       "kinds": [
+        "rss",
         "telegram"
       ],
       "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
+        "code": "STAGE_4_VERIFIED_CLUSTER",
+        "badge_ar": "🛡️ متواتر ومؤكد جغرافياً",
+        "badge_en": "CORROBORATED MULTI-MODAL CLUSTER",
+        "confidence": 96,
+        "color": "#10b981"
       },
-      "lead_time_minutes": 16,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 16 دقيقة",
-      "lead_badge_en": "⚡ +16m BEFORE MEDIA",
+      "lead_time_minutes": 19,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 19 دقيقة",
+      "lead_badge_en": "⚡ +19m BEFORE MEDIA",
       "detection_latency_sec": 40,
-      "timestamp_utc": "21:18 UTC",
-      "published_ts": 1798060700.0,
-      "url": "https://t.me/LBCI_NEWS/329745",
-      "source_primary": "tg:LBCI_NEWS",
+      "timestamp_utc": "21:25 UTC",
+      "published_ts": 1798061132.0,
+      "url": "https://t.me/presstv/220154",
+      "source_primary": "tg:PressTV",
       "timeline": [
         {
           "offset": "T+00:00",
-          "time_utc": "21:12:50 UTC",
+          "time_utc": "20:42:35 UTC",
           "stage": "EVENT_ONSET",
           "icon": "💥",
           "label_ar": "بداية الحدث الميداني في أوكرانيا والبحر الأسود وروسيا",
@@ -387,47 +960,47 @@
         },
         {
           "offset": "T+00:08",
-          "time_utc": "21:12:58 UTC",
+          "time_utc": "20:42:43 UTC",
           "stage": "FIRST_SIGNAL",
           "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (tg:AjaNews): رصد أولي",
-          "label_en": "Earliest public signal (tg:AjaNews)",
-          "detail": "عاجل | وزارة الدفاع الروسية: بدء سريان هدنة عيد الميلاد التي تستمر لمدة 48 ساعة بين موسكو وكييف",
+          "label_ar": "أول إشارة مبكرة (YouTube channel (Al Jazeera English)): رصد أولي",
+          "label_en": "Earliest public signal (YouTube channel (Al Jazeera English))",
+          "detail": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:15",
-          "time_utc": "21:13:05 UTC",
+          "time_utc": "20:42:50 UTC",
           "stage": "VISUAL_CORROBORATION",
           "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:LBCI_NEWS)",
-          "label_en": "Second angle / visual media (tg:LBCI_NEWS)",
-          "detail": "أ.ف.ب: بدء هدنة عيد الميلاد بين روسيا وأوكرانيا https://x.com/LBCI_NEWS/status/2135846096606032181 December 23",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Al Jazeera English)",
+          "label_en": "Second angle / visual media (Al Jazeera English)",
+          "detail": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:22",
-          "time_utc": "21:13:12 UTC",
+          "time_utc": "20:42:57 UTC",
           "stage": "MULTI_ANGLE",
           "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (tg:LBCI_NEWS)",
-          "label_en": "Independent third source (tg:LBCI_NEWS)",
-          "detail": "أ.ف.ب: بدء هدنة عيد الميلاد بين روسيا وأوكرانيا https://x.com/LBCI_NEWS/status/2135846096606032181 December 23",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Al Jazeera English)",
+          "label_en": "Independent third source (Al Jazeera English)",
+          "detail": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:30",
-          "time_utc": "21:13:20 UTC",
+          "time_utc": "20:43:05 UTC",
           "stage": "GEO_FUSION",
           "icon": "🧠",
           "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (أوكرانيا والبحر الأسود وروسيا)",
           "label_en": "AI connects observations geographically (Ukraine, Black Sea & Western Russia)",
-          "detail": "Spatio-Temporal Cluster locked (2 signals)",
+          "detail": "Spatio-Temporal Cluster locked (5 signals)",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:40",
-          "time_utc": "21:13:30 UTC",
+          "time_utc": "20:43:15 UTC",
           "stage": "PRELIMINARY_ALERT",
           "icon": "⚡",
           "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
@@ -437,7 +1010,120 @@
         },
         {
           "offset": "T+15:00",
-          "time_utc": "21:27:50 UTC",
+          "time_utc": "20:57:35 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-9c394cdf3e",
+      "title": "Tornado Warning: Berrien, GA",
+      "zone_id": "gulf-hormuz",
+      "location_en": "Strait of Hormuz & Musandam",
+      "location_ar": "مضيق هرمز وبحر عمان",
+      "macro_region": "GULF",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "sources_count": 2,
+      "sources_list": [
+        "NWS"
+      ],
+      "modalities": [
+        "SENSOR"
+      ],
+      "modalities_icons": [
+        "🛰️"
+      ],
+      "modalities_labels_ar": [
+        "مستشعر فيزيائي مباشر (زلزالي / حراري / جوي)"
+      ],
+      "kinds": [
+        "api"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 19,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 19 دقيقة",
+      "lead_badge_en": "⚡ +19m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:23 UTC",
+      "published_ts": 1798060980.0,
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87a8adbcdf5c497fde3ecd9b39f4f5cb1a5b757d.001.1",
+      "source_primary": "NWS",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:13:00 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
+          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
+          "detail": "Strait of Hormuz & Musandam",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:13:08 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (NWS): رصد أولي",
+          "label_en": "Earliest public signal (NWS)",
+          "detail": "Tornado Warning: Berrien, GA",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:13:15 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (NWS)",
+          "label_en": "Second angle / visual media (NWS)",
+          "detail": "Tornado Warning: Berrien, GA",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:13:22 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (NWS)",
+          "label_en": "Independent third source (NWS)",
+          "detail": "Tornado Warning: Berrien, GA",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:13:30 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
+          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
+          "detail": "Spatio-Temporal Cluster locked (2 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:13:40 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:28:00 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -1134,132 +1820,17 @@
       ]
     },
     {
-      "id": "esig-49caef9af3",
-      "title": "الأمم المتحدة تعين كاثرين بولارد أميناً عاماً مؤقتاً https://hdth.tv/uocc6",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
+      "id": "esig-2b75285a89",
+      "title": "تضامن عربي مع الكويت عقب إحباطها مخططين \"إرهابيين\" (محصلة) - Anadolu Ajansı",
+      "zone_id": "kw-capital-salmiya",
+      "location_en": "Kuwait City, Salmiya & Hawalli",
+      "location_ar": "مدينة الكويت والسالمية وحولي",
+      "macro_region": "KUWAIT",
+      "lat": 29.3759,
+      "lon": 47.9774,
       "sources_count": 2,
       "sources_list": [
-        "tg:AlHadath",
-        "tg:alarabiya"
-      ],
-      "modalities": [
-        "VISUAL"
-      ],
-      "modalities_icons": [
-        "📹"
-      ],
-      "modalities_labels_ar": [
-        "رصد بصري ميداني (دخان / حريق / فيديو)"
-      ],
-      "kinds": [
-        "telegram"
-      ],
-      "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
-      },
-      "lead_time_minutes": 16,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 16 دقيقة",
-      "lead_badge_en": "⚡ +16m BEFORE MEDIA",
-      "detection_latency_sec": 40,
-      "timestamp_utc": "21:10 UTC",
-      "published_ts": 1798060204.0,
-      "url": "https://t.me/alhadath/55045",
-      "source_primary": "tg:AlHadath",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "21:10:03 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "21:10:11 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (tg:alarabiya): رصد أولي",
-          "label_en": "Earliest public signal (tg:alarabiya)",
-          "detail": "لأول مرة في تاريخها.. الأمم المتحدة تعين أميناً عاماً مؤقتاً https://ara.tv/3m35z",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "21:10:18 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:AlHadath)",
-          "label_en": "Second angle / visual media (tg:AlHadath)",
-          "detail": "الأمم المتحدة تعين كاثرين بولارد أميناً عاماً مؤقتاً https://hdth.tv/uocc6",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "21:10:25 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (tg:AlHadath)",
-          "label_en": "Independent third source (tg:AlHadath)",
-          "detail": "الأمم المتحدة تعين كاثرين بولارد أميناً عاماً مؤقتاً https://hdth.tv/uocc6",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "21:10:33 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (2 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "21:10:43 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "21:25:03 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-38a6966ac2",
-      "title": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "sources_count": 2,
-      "sources_list": [
-        "Cumhuriyet",
-        "Infobae Americas"
+        "Google News Kuwait Arabic"
       ],
       "modalities": [
         "ACOUSTIC"
@@ -1284,64 +1855,64 @@
       "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
       "lead_badge_en": "⚡ +8m BEFORE MEDIA",
       "detection_latency_sec": 40,
-      "timestamp_utc": "21:10 UTC",
-      "published_ts": 1798060200.0,
-      "url": "https://www.cumhuriyet.com.tr/dunya/bm-nin-gecici-lideri-catherine-pollard-oldu-bm-tarihinin-ilk-kadin-genel-sekreteri-2567656",
-      "source_primary": "Cumhuriyet",
+      "timestamp_utc": "21:05 UTC",
+      "published_ts": 1798059908.0,
+      "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxQR0d2Zjl5VzJ2d21NbWthTlVrVEd2TjhMdGJSWkhCVEdOUjFvc1BTUURZNXhvS1VUZW1ad0RpQWFRVUFLd1AwZ0Q3NWNJU0ZvSy1xdHFkcTY4Tjc5SnFvWjdpQ2J0ZzBkeUVsRmtpU1VXc2hxSnZyanNBUGwyZTJ1T0k5VkFPeUpqX0QtOHQ4b3RRS1FWSk1nakZRVEhtcUlISUhlVkI1ZkVRUnVXT2hWMFp5MENLSkg4STk1ZVJJT3dsbWZSZlVLZk9OaVlaUk9IdWNXOHRZMUZxRXNUcUFub3BmOGlrVmxrWjNIcEdGQ1VUOTQ0M1lISGZyRWlvV1JRRE12MXJDWGpyV1Jjc1hlZjRJT2VnYlNNaC1TaWwwQlg4SHhfVVIyd0Y0Vi1pNTNBd2gyT1Z2TUUyal9zR3g2YmlzRVBSNEc4SC1BcV9MMVhFZk5zb0VPOFRtN2U4RlMtMEZJZDZHbEF3TS0yUGVGWmJJa09temFVQVlOc3hoaGJBaWZteDNJTUIwNkVvckV3ck8wOHhTbnAtYUd4TUI5ZFNTTEtVQWJZRGx1MjA5a0laRl90cVFfTUMyNkhRY3o3ZFAyemJna2ZHYmMtT2s3c21WSVdqVGlqZFFaMEQ5a0VvVER1ZE1IUE1IUUtNRDJ0SHo5YUZKdG5zQzZXM1V1MmtCSDBEdnJnaTA4VVpjdVotTk9QZHB6MWNJYzZWeF81UEdnMHJ3?oc=5",
+      "source_primary": "Google News Kuwait Arabic",
       "timeline": [
         {
           "offset": "T+00:00",
-          "time_utc": "20:30:45 UTC",
+          "time_utc": "20:32:11 UTC",
           "stage": "EVENT_ONSET",
           "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
+          "label_ar": "بداية الحدث الميداني في مدينة الكويت والسالمية وحولي",
+          "label_en": "Physical event onset in Kuwait City, Salmiya & Hawalli",
+          "detail": "Kuwait City, Salmiya & Hawalli",
           "status": "DETECTED"
         },
         {
           "offset": "T+00:08",
-          "time_utc": "20:30:53 UTC",
+          "time_utc": "20:32:19 UTC",
           "stage": "FIRST_SIGNAL",
           "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Infobae Americas): رصد أولي",
-          "label_en": "Earliest public signal (Infobae Americas)",
-          "detail": "La Asamblea General de la ONU nombra a Catherine Pollard secretaria general interina",
+          "label_ar": "أول إشارة مبكرة (Google News Kuwait Arabic): رصد أولي",
+          "label_en": "Earliest public signal (Google News Kuwait Arabic)",
+          "detail": "الكويت تحبط مخططين إرهابيين - الشرق الأوسط",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:15",
-          "time_utc": "20:31:00 UTC",
+          "time_utc": "20:32:26 UTC",
           "stage": "VISUAL_CORROBORATION",
           "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Cumhuriyet)",
-          "label_en": "Second angle / visual media (Cumhuriyet)",
-          "detail": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Google News Kuwait Arabic)",
+          "label_en": "Second angle / visual media (Google News Kuwait Arabic)",
+          "detail": "تضامن عربي مع الكويت عقب إحباطها مخططين \"إرهابيين\" (محصلة) - Anadolu Ajansı",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:22",
-          "time_utc": "20:31:07 UTC",
+          "time_utc": "20:32:33 UTC",
           "stage": "MULTI_ANGLE",
           "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Cumhuriyet)",
-          "label_en": "Independent third source (Cumhuriyet)",
-          "detail": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Google News Kuwait Arabic)",
+          "label_en": "Independent third source (Google News Kuwait Arabic)",
+          "detail": "تضامن عربي مع الكويت عقب إحباطها مخططين \"إرهابيين\" (محصلة) - Anadolu Ajansı",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:30",
-          "time_utc": "20:31:15 UTC",
+          "time_utc": "20:32:41 UTC",
           "stage": "GEO_FUSION",
           "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مدينة الكويت والسالمية وحولي)",
+          "label_en": "AI connects observations geographically (Kuwait City, Salmiya & Hawalli)",
           "detail": "Spatio-Temporal Cluster locked (2 signals)",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:40",
-          "time_utc": "20:31:25 UTC",
+          "time_utc": "20:32:51 UTC",
           "stage": "PRELIMINARY_ALERT",
           "icon": "⚡",
           "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
@@ -1351,7 +1922,7 @@
         },
         {
           "offset": "T+15:00",
-          "time_utc": "20:45:45 UTC",
+          "time_utc": "20:47:11 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -2051,120 +2622,6 @@
       ]
     },
     {
-      "id": "esig-27d1e61ff0",
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "zone_id": "gl-ukraine-blacksea",
-      "location_en": "Ukraine, Black Sea & Western Russia",
-      "location_ar": "أوكرانيا والبحر الأسود وروسيا",
-      "macro_region": "GLOBAL",
-      "lat": 48.3794,
-      "lon": 31.1656,
-      "sources_count": 3,
-      "sources_list": [
-        "Al Jazeera English",
-        "YouTube channel (Al Jazeera English)"
-      ],
-      "modalities": [
-        "VISUAL"
-      ],
-      "modalities_icons": [
-        "📹"
-      ],
-      "modalities_labels_ar": [
-        "رصد بصري ميداني (دخان / حريق / فيديو)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_3_CORROBORATED",
-        "badge_ar": "🔥 تقاطع ميداني متعدد الزوايا",
-        "badge_en": "MULTI-ANGLE FIELD CORROBORATION",
-        "confidence": 85,
-        "color": "#f59e0b"
-      },
-      "lead_time_minutes": 9,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 9 دقيقة",
-      "lead_badge_en": "⚡ +9m BEFORE MEDIA",
-      "detection_latency_sec": 40,
-      "timestamp_utc": "20:45 UTC",
-      "published_ts": 1798058707.0,
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "source_primary": "Al Jazeera English",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:42:35 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في أوكرانيا والبحر الأسود وروسيا",
-          "label_en": "Physical event onset in Ukraine, Black Sea & Western Russia",
-          "detail": "Ukraine, Black Sea & Western Russia",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:42:43 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (YouTube channel (Al Jazeera English)): رصد أولي",
-          "label_en": "Earliest public signal (YouTube channel (Al Jazeera English))",
-          "detail": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:42:50 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Al Jazeera English)",
-          "label_en": "Second angle / visual media (Al Jazeera English)",
-          "detail": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:42:57 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Al Jazeera English)",
-          "label_en": "Independent third source (Al Jazeera English)",
-          "detail": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:43:05 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (أوكرانيا والبحر الأسود وروسيا)",
-          "label_en": "AI connects observations geographically (Ukraine, Black Sea & Western Russia)",
-          "detail": "Spatio-Temporal Cluster locked (3 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:43:15 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:57:35 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
       "id": "esig-21126cf8f7",
       "title": "Cristiano Ronaldo scores to move closer to 1,000 goals as Al-Nassr wins Saudi Super Cup - Medicine Hat News",
       "zone_id": "kw-capital-salmiya",
@@ -2173,7 +2630,7 @@
       "macro_region": "KUWAIT",
       "lat": 29.3759,
       "lon": 47.9774,
-      "sources_count": 3,
+      "sources_count": 2,
       "sources_list": [
         "Google News Kuwait query"
       ],
@@ -2190,15 +2647,15 @@
         "rss"
       ],
       "lifecycle": {
-        "code": "STAGE_3_CORROBORATED",
-        "badge_ar": "🔥 تقاطع ميداني متعدد الزوايا",
-        "badge_en": "MULTI-ANGLE FIELD CORROBORATION",
-        "confidence": 85,
-        "color": "#f59e0b"
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
       },
-      "lead_time_minutes": 9,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 9 دقيقة",
-      "lead_badge_en": "⚡ +9m BEFORE MEDIA",
+      "lead_time_minutes": 8,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
+      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
       "detection_latency_sec": 40,
       "timestamp_utc": "20:44 UTC",
       "published_ts": 1798058688.0,
@@ -2232,7 +2689,7 @@
           "icon": "📹",
           "label_ar": "إشارة ثانية / وسائط ميدانية (Google News Kuwait query)",
           "label_en": "Second angle / visual media (Google News Kuwait query)",
-          "detail": "Cristiano Ronaldo scores to move closer to 1,000 goals as Al-Nassr wins Saudi Super Cup - The Killeen Daily He",
+          "detail": "Cristiano Ronaldo scores to move closer to 1,000 goals as Al-Nassr wins Saudi Super Cup - Medicine Hat News",
           "status": "VERIFIED"
         },
         {
@@ -2252,7 +2709,7 @@
           "icon": "🧠",
           "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مدينة الكويت والسالمية وحولي)",
           "label_en": "AI connects observations geographically (Kuwait City, Salmiya & Hawalli)",
-          "detail": "Spatio-Temporal Cluster locked (3 signals)",
+          "detail": "Spatio-Temporal Cluster locked (2 signals)",
           "status": "VERIFIED"
         },
         {
@@ -2620,119 +3077,6 @@
       ]
     },
     {
-      "id": "esig-36a3a088fa",
-      "title": "Bonnie St. Claire wil voor haar dood nog één keer aan de alcohol",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "sources_count": 2,
-      "sources_list": [
-        "RTL Nieuws"
-      ],
-      "modalities": [
-        "ACOUSTIC"
-      ],
-      "modalities_icons": [
-        "🔊"
-      ],
-      "modalities_labels_ar": [
-        "إشارة سمعية (صوت انفجار / صفارات)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
-      },
-      "lead_time_minutes": 8,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
-      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
-      "detection_latency_sec": 40,
-      "timestamp_utc": "20:32 UTC",
-      "published_ts": 1798057920.0,
-      "url": "https://www.rtl.nl/boulevard/artikel/5672296/bonnie-st-claire-wil-voor-haar-dood-nog-een-keer-aan-de-alcohol",
-      "source_primary": "RTL Nieuws",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:30:34 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:30:42 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (RTL Nieuws): رصد أولي",
-          "label_en": "Earliest public signal (RTL Nieuws)",
-          "detail": "Bonnie St. Claire vertelt over nachtelijke drang naar alcohol: ‘Heeft drie jaar geduurd’",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:30:49 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (RTL Nieuws)",
-          "label_en": "Second angle / visual media (RTL Nieuws)",
-          "detail": "Bonnie St. Claire wil voor haar dood nog één keer aan de alcohol",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:30:56 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (RTL Nieuws)",
-          "label_en": "Independent third source (RTL Nieuws)",
-          "detail": "Bonnie St. Claire wil voor haar dood nog één keer aan de alcohol",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:31:04 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (2 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:31:14 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:45:34 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
       "id": "esig-e6a7ad379f",
       "title": "Nataša Pirc Musar bo znova kandidirala za predsednico države",
       "zone_id": "gulf-hormuz",
@@ -2855,7 +3199,7 @@
       "macro_region": "CYBER",
       "lat": 29.3759,
       "lon": 47.9774,
-      "sources_count": 3,
+      "sources_count": 2,
       "sources_list": [
         "Ransomware.live"
       ],
@@ -2872,15 +3216,15 @@
         "rss"
       ],
       "lifecycle": {
-        "code": "STAGE_3_CORROBORATED",
-        "badge_ar": "🔥 تقاطع ميداني متعدد الزوايا",
-        "badge_en": "MULTI-ANGLE FIELD CORROBORATION",
-        "confidence": 85,
-        "color": "#f59e0b"
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
       },
-      "lead_time_minutes": 9,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 9 دقيقة",
-      "lead_badge_en": "⚡ +9m BEFORE MEDIA",
+      "lead_time_minutes": 8,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
+      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
       "detection_latency_sec": 40,
       "timestamp_utc": "20:31 UTC",
       "published_ts": 1798057893.0,
@@ -2889,7 +3233,7 @@
       "timeline": [
         {
           "offset": "T+00:00",
-          "time_utc": "20:30:22 UTC",
+          "time_utc": "20:30:59 UTC",
           "stage": "EVENT_ONSET",
           "icon": "💥",
           "label_ar": "بداية الحدث الميداني في البنية السيبرانية وشبكات الاتصالات العالمية",
@@ -2899,27 +3243,27 @@
         },
         {
           "offset": "T+00:08",
-          "time_utc": "20:30:30 UTC",
+          "time_utc": "20:31:07 UTC",
           "stage": "FIRST_SIGNAL",
           "icon": "📲",
           "label_ar": "أول إشارة مبكرة (Ransomware.live): رصد أولي",
           "label_en": "Earliest public signal (Ransomware.live)",
-          "detail": "🏴‍☠️ Play has just published a new victim : EZ Pay Buildings",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:30:37 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Ransomware.live)",
-          "label_en": "Second angle / visual media (Ransomware.live)",
           "detail": "🏴‍☠️ Play has just published a new victim : Green Newton Jamison",
           "status": "VERIFIED"
         },
         {
+          "offset": "T+00:15",
+          "time_utc": "20:31:14 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Ransomware.live)",
+          "label_en": "Second angle / visual media (Ransomware.live)",
+          "detail": "🏴‍☠️ Play has just published a new victim : Ivandafish",
+          "status": "VERIFIED"
+        },
+        {
           "offset": "T+00:22",
-          "time_utc": "20:30:44 UTC",
+          "time_utc": "20:31:21 UTC",
           "stage": "MULTI_ANGLE",
           "icon": "📸",
           "label_ar": "تقاطع مصدر ثالث مستقل (Ransomware.live)",
@@ -2929,17 +3273,17 @@
         },
         {
           "offset": "T+00:30",
-          "time_utc": "20:30:52 UTC",
+          "time_utc": "20:31:29 UTC",
           "stage": "GEO_FUSION",
           "icon": "🧠",
           "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (البنية السيبرانية وشبكات الاتصالات العالمية)",
           "label_en": "AI connects observations geographically (Global Cyber & Telecom Infrastructure)",
-          "detail": "Spatio-Temporal Cluster locked (3 signals)",
+          "detail": "Spatio-Temporal Cluster locked (2 signals)",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:40",
-          "time_utc": "20:31:02 UTC",
+          "time_utc": "20:31:39 UTC",
           "stage": "PRELIMINARY_ALERT",
           "icon": "⚡",
           "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
@@ -2949,7 +3293,7 @@
         },
         {
           "offset": "T+15:00",
-          "time_utc": "20:45:22 UTC",
+          "time_utc": "20:45:59 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -3073,18 +3417,17 @@
       ]
     },
     {
-      "id": "esig-6f82c0d1c8",
-      "title": "„Suntem oameni serioși”. Anunțul lui Nicușor Dan după ce Rusia a trimis la ONU un document referitor la cobeligeranța României",
+      "id": "esig-889671a62d",
+      "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
       "zone_id": "gulf-hormuz",
       "location_en": "Strait of Hormuz & Musandam",
       "location_ar": "مضيق هرمز وبحر عمان",
       "macro_region": "GULF",
       "lat": 26.5667,
       "lon": 56.25,
-      "sources_count": 2,
+      "sources_count": 1,
       "sources_list": [
-        "G4Media",
-        "HotNews"
+        "Techmeme"
       ],
       "modalities": [
         "ACOUSTIC"
@@ -3099,24 +3442,24 @@
         "rss"
       ],
       "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
+        "code": "STAGE_1_FIRST_WITNESS",
+        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
+        "badge_en": "FIRST-WITNESS SIGNAL",
+        "confidence": 58,
+        "color": "#38bdf8"
       },
-      "lead_time_minutes": 8,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
-      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
-      "detection_latency_sec": 40,
-      "timestamp_utc": "20:30 UTC",
-      "published_ts": 1798057850.0,
-      "url": "https://hotnews.ro/suntem-oameni-seriosi-anuntul-lui-nicusor-dan-dupa-ce-rusia-a-trimis-la-onu-un-document-referitor-la-cobeligeranta-romaniei-2441091",
-      "source_primary": "HotNews",
+      "lead_time_minutes": 7,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
+      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:30 UTC",
+      "published_ts": 1798061401.0,
+      "url": "https://www.techmeme.com/261223/p31#a261223p31",
+      "source_primary": "Techmeme",
       "timeline": [
         {
           "offset": "T+00:00",
-          "time_utc": "20:30:30 UTC",
+          "time_utc": "21:30:01 UTC",
           "stage": "EVENT_ONSET",
           "icon": "💥",
           "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
@@ -3126,47 +3469,47 @@
         },
         {
           "offset": "T+00:08",
-          "time_utc": "20:30:38 UTC",
+          "time_utc": "21:30:09 UTC",
           "stage": "FIRST_SIGNAL",
           "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (G4Media): رصد أولي",
-          "label_en": "Earliest public signal (G4Media)",
-          "detail": "Nicușor Dan avertizează că Rusia ar putea încerca să influențeze alegerile din 2028: „Sigur se va întâmpla”",
+          "label_ar": "أول إشارة مبكرة (Techmeme): رصد أولي",
+          "label_en": "Earliest public signal (Techmeme)",
+          "detail": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and lim",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:15",
-          "time_utc": "20:30:45 UTC",
+          "time_utc": "21:30:16 UTC",
           "stage": "VISUAL_CORROBORATION",
           "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (HotNews)",
-          "label_en": "Second angle / visual media (HotNews)",
-          "detail": "„Suntem oameni serioși”. Anunțul lui Nicușor Dan după ce Rusia a trimis la ONU un document referitor la cobeli",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Techmeme)",
+          "label_en": "Second angle / visual media (Techmeme)",
+          "detail": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and lim",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:22",
-          "time_utc": "20:30:52 UTC",
+          "time_utc": "21:30:23 UTC",
           "stage": "MULTI_ANGLE",
           "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (HotNews)",
-          "label_en": "Independent third source (HotNews)",
-          "detail": "„Suntem oameni serioși”. Anunțul lui Nicușor Dan după ce Rusia a trimis la ONU un document referitor la cobeli",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Techmeme)",
+          "label_en": "Independent third source (Techmeme)",
+          "detail": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and lim",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:30",
-          "time_utc": "20:31:00 UTC",
+          "time_utc": "21:30:31 UTC",
           "stage": "GEO_FUSION",
           "icon": "🧠",
           "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
           "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (2 signals)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:40",
-          "time_utc": "20:31:10 UTC",
+          "time_utc": "21:30:41 UTC",
           "stage": "PRELIMINARY_ALERT",
           "icon": "⚡",
           "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
@@ -3176,7 +3519,7 @@
         },
         {
           "offset": "T+15:00",
-          "time_utc": "20:45:30 UTC",
+          "time_utc": "21:45:01 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -3187,17 +3530,17 @@
       ]
     },
     {
-      "id": "esig-38c2a3ba30",
-      "title": "Crescendo International Choir welcomes new singers in Los Montesinos this January",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "sources_count": 2,
+      "id": "esig-d1065c3ebf",
+      "title": "The postage is due.",
+      "zone_id": "gl-cyber-grid",
+      "location_en": "Global Cyber & Telecom Infrastructure",
+      "location_ar": "البنية السيبرانية وشبكات الاتصالات العالمية",
+      "macro_region": "CYBER",
+      "lat": 29.3759,
+      "lon": 47.9774,
+      "sources_count": 1,
       "sources_list": [
-        "Euro Weekly News Spain"
+        "CyberWire Daily"
       ],
       "modalities": [
         "ACOUSTIC"
@@ -3212,74 +3555,74 @@
         "rss"
       ],
       "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
+        "code": "STAGE_1_FIRST_WITNESS",
+        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
+        "badge_en": "FIRST-WITNESS SIGNAL",
+        "confidence": 58,
+        "color": "#38bdf8"
       },
-      "lead_time_minutes": 8,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 8 دقيقة",
-      "lead_badge_en": "⚡ +8m BEFORE MEDIA",
-      "detection_latency_sec": 40,
-      "timestamp_utc": "20:30 UTC",
-      "published_ts": 1798057838.9823236,
-      "url": "https://euroweeklynews.com/regional-news/costa-blanca-south/crescendo-international-choir-welcomes-new-singers-in-los-montesinos-this-january.html",
-      "source_primary": "Euro Weekly News Spain",
+      "lead_time_minutes": 7,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
+      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:30 UTC",
+      "published_ts": 1798061400.0,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2703/notes",
+      "source_primary": "CyberWire Daily",
       "timeline": [
         {
           "offset": "T+00:00",
-          "time_utc": "20:30:38 UTC",
+          "time_utc": "21:30:00 UTC",
           "stage": "EVENT_ONSET",
           "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
+          "label_ar": "بداية الحدث الميداني في البنية السيبرانية وشبكات الاتصالات العالمية",
+          "label_en": "Physical event onset in Global Cyber & Telecom Infrastructure",
+          "detail": "Global Cyber & Telecom Infrastructure",
           "status": "DETECTED"
         },
         {
           "offset": "T+00:08",
-          "time_utc": "20:30:46 UTC",
+          "time_utc": "21:30:08 UTC",
           "stage": "FIRST_SIGNAL",
           "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Euro Weekly News Spain): رصد أولي",
-          "label_en": "Earliest public signal (Euro Weekly News Spain)",
-          "detail": "Free concerts, sailing and spectacular displays coming to Alicante this January",
+          "label_ar": "أول إشارة مبكرة (CyberWire Daily): رصد أولي",
+          "label_en": "Earliest public signal (CyberWire Daily)",
+          "detail": "The postage is due.",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:15",
-          "time_utc": "20:30:53 UTC",
+          "time_utc": "21:30:15 UTC",
           "stage": "VISUAL_CORROBORATION",
           "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Euro Weekly News Spain)",
-          "label_en": "Second angle / visual media (Euro Weekly News Spain)",
-          "detail": "Crescendo International Choir welcomes new singers in Los Montesinos this January",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (CyberWire Daily)",
+          "label_en": "Second angle / visual media (CyberWire Daily)",
+          "detail": "The postage is due.",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:22",
-          "time_utc": "20:31:00 UTC",
+          "time_utc": "21:30:22 UTC",
           "stage": "MULTI_ANGLE",
           "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Euro Weekly News Spain)",
-          "label_en": "Independent third source (Euro Weekly News Spain)",
-          "detail": "Crescendo International Choir welcomes new singers in Los Montesinos this January",
+          "label_ar": "تقاطع مصدر ثالث مستقل (CyberWire Daily)",
+          "label_en": "Independent third source (CyberWire Daily)",
+          "detail": "The postage is due.",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:30",
-          "time_utc": "20:31:08 UTC",
+          "time_utc": "21:30:30 UTC",
           "stage": "GEO_FUSION",
           "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (2 signals)",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (البنية السيبرانية وشبكات الاتصالات العالمية)",
+          "label_en": "AI connects observations geographically (Global Cyber & Telecom Infrastructure)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:40",
-          "time_utc": "20:31:18 UTC",
+          "time_utc": "21:30:40 UTC",
           "stage": "PRELIMINARY_ALERT",
           "icon": "⚡",
           "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
@@ -3289,7 +3632,572 @@
         },
         {
           "offset": "T+15:00",
-          "time_utc": "20:45:38 UTC",
+          "time_utc": "21:45:00 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-d9f45366e0",
+      "title": "بدء هدنة عيد الميلاد.. وزيلينسكي مستعد لتمديدها",
+      "zone_id": "gulf-hormuz",
+      "location_en": "Strait of Hormuz & Musandam",
+      "location_ar": "مضيق هرمز وبحر عمان",
+      "macro_region": "GULF",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "sources_count": 1,
+      "sources_list": [
+        "Sky News Arabia"
+      ],
+      "modalities": [
+        "ACOUSTIC"
+      ],
+      "modalities_icons": [
+        "🔊"
+      ],
+      "modalities_labels_ar": [
+        "إشارة سمعية (صوت انفجار / صفارات)"
+      ],
+      "kinds": [
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_1_FIRST_WITNESS",
+        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
+        "badge_en": "FIRST-WITNESS SIGNAL",
+        "confidence": 58,
+        "color": "#38bdf8"
+      },
+      "lead_time_minutes": 7,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
+      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:26 UTC",
+      "published_ts": 1798061207.0,
+      "url": "https://www.skynewsarabia.com/world/1913258-%D8%A8%D8%AF%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%85%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%AA%D9%85%D8%AF%D9%8A%D8%AF%D9%87%D8%A7",
+      "source_primary": "Sky News Arabia",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:26:47 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
+          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
+          "detail": "Strait of Hormuz & Musandam",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:26:55 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (Sky News Arabia): رصد أولي",
+          "label_en": "Earliest public signal (Sky News Arabia)",
+          "detail": "بدء هدنة عيد الميلاد.. وزيلينسكي مستعد لتمديدها",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:27:02 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Sky News Arabia)",
+          "label_en": "Second angle / visual media (Sky News Arabia)",
+          "detail": "بدء هدنة عيد الميلاد.. وزيلينسكي مستعد لتمديدها",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:27:09 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Sky News Arabia)",
+          "label_en": "Independent third source (Sky News Arabia)",
+          "detail": "بدء هدنة عيد الميلاد.. وزيلينسكي مستعد لتمديدها",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:27:17 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
+          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:27:27 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:41:47 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-c2f0e34065",
+      "title": "🇦🇪 🇮🇱 🇧🇭 ⚡️ UAE-owned cargo planes go for a second trip between Tel Aviv and Al Sakhir Air Base in Bahrain. @MenchOsint",
+      "zone_id": "gulf-uae",
+      "location_en": "UAE (Dubai, Jebel Ali & Abu Dhabi)",
+      "location_ar": "الإمارات (دبي، جبل علي، أبوظبي)",
+      "macro_region": "GULF",
+      "lat": 25.0657,
+      "lon": 55.1713,
+      "sources_count": 1,
+      "sources_list": [
+        "tg:MenchOsint"
+      ],
+      "modalities": [
+        "VISUAL"
+      ],
+      "modalities_icons": [
+        "📹"
+      ],
+      "modalities_labels_ar": [
+        "رصد بصري ميداني (دخان / حريق / فيديو)"
+      ],
+      "kinds": [
+        "telegram"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 15,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 15 دقيقة",
+      "lead_badge_en": "⚡ +15m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:25 UTC",
+      "published_ts": 1798061122.0,
+      "url": "https://t.me/MenchOsint/1503",
+      "source_primary": "tg:MenchOsint",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:25:22 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في الإمارات (دبي، جبل علي، أبوظبي)",
+          "label_en": "Physical event onset in UAE (Dubai, Jebel Ali & Abu Dhabi)",
+          "detail": "UAE (Dubai, Jebel Ali & Abu Dhabi)",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:25:30 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (tg:MenchOsint): رصد أولي",
+          "label_en": "Earliest public signal (tg:MenchOsint)",
+          "detail": "🇦🇪 🇮🇱 🇧🇭 ⚡️ UAE-owned cargo planes go for a second trip between Tel Aviv and Al Sakhir Air Base in Bahrain. @M",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:25:37 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:MenchOsint)",
+          "label_en": "Second angle / visual media (tg:MenchOsint)",
+          "detail": "🇦🇪 🇮🇱 🇧🇭 ⚡️ UAE-owned cargo planes go for a second trip between Tel Aviv and Al Sakhir Air Base in Bahrain. @M",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:25:44 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (tg:MenchOsint)",
+          "label_en": "Independent third source (tg:MenchOsint)",
+          "detail": "🇦🇪 🇮🇱 🇧🇭 ⚡️ UAE-owned cargo planes go for a second trip between Tel Aviv and Al Sakhir Air Base in Bahrain. @M",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:25:52 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (الإمارات (دبي، جبل علي، أبوظبي))",
+          "label_en": "AI connects observations geographically (UAE (Dubai, Jebel Ali & Abu Dhabi))",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:26:02 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:40:22 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-c4f2ed4540",
+      "title": "أصدرت محكمة جنايات نينوى حكماً بالسجن لمدة سبع سنوات بحق مدان بالتزوير والتلاعب بملفات تقطيع الأراضي وتوزيعها في مدينة الموصل، بعد ثبوت عمله واجهةً لأحد المكاتب الاقتصادية المرتبطة بحزب سياسي، فيما يواجه أحكاماً قضائية أخرى في قضايا مماثلة‏",
+      "zone_id": "iq-baghdad-north",
+      "location_en": "Baghdad, Erbil & Central/Northern Iraq",
+      "location_ar": "بغداد وأربيل والأنبار، العراق",
+      "macro_region": "IRAN_IRAQ",
+      "lat": 33.3152,
+      "lon": 44.3661,
+      "sources_count": 1,
+      "sources_list": [
+        "tg:shafaaqnews"
+      ],
+      "modalities": [
+        "VISUAL"
+      ],
+      "modalities_icons": [
+        "📹"
+      ],
+      "modalities_labels_ar": [
+        "رصد بصري ميداني (دخان / حريق / فيديو)"
+      ],
+      "kinds": [
+        "telegram"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 15,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 15 دقيقة",
+      "lead_badge_en": "⚡ +15m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:24 UTC",
+      "published_ts": 1798061094.0,
+      "url": "https://t.me/shafaaqnews/171476",
+      "source_primary": "tg:shafaaqnews",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:24:54 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في بغداد وأربيل والأنبار، العراق",
+          "label_en": "Physical event onset in Baghdad, Erbil & Central/Northern Iraq",
+          "detail": "Baghdad, Erbil & Central/Northern Iraq",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:25:02 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (tg:shafaaqnews): رصد أولي",
+          "label_en": "Earliest public signal (tg:shafaaqnews)",
+          "detail": "أصدرت محكمة جنايات نينوى حكماً بالسجن لمدة سبع سنوات بحق مدان بالتزوير والتلاعب بملفات تقطيع الأراضي وتوزيعها ",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:25:09 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:shafaaqnews)",
+          "label_en": "Second angle / visual media (tg:shafaaqnews)",
+          "detail": "أصدرت محكمة جنايات نينوى حكماً بالسجن لمدة سبع سنوات بحق مدان بالتزوير والتلاعب بملفات تقطيع الأراضي وتوزيعها ",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:25:16 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (tg:shafaaqnews)",
+          "label_en": "Independent third source (tg:shafaaqnews)",
+          "detail": "أصدرت محكمة جنايات نينوى حكماً بالسجن لمدة سبع سنوات بحق مدان بالتزوير والتلاعب بملفات تقطيع الأراضي وتوزيعها ",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:25:24 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (بغداد وأربيل والأنبار، العراق)",
+          "label_en": "AI connects observations geographically (Baghdad, Erbil & Central/Northern Iraq)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:25:34 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:39:54 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-008b32c95c",
+      "title": "نقابة الموسيقيين تطالب أصالة باعتذار رسمي لمحمد منير https://ara.tv/mf56s",
+      "zone_id": "gulf-hormuz",
+      "location_en": "Strait of Hormuz & Musandam",
+      "location_ar": "مضيق هرمز وبحر عمان",
+      "macro_region": "GULF",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "sources_count": 1,
+      "sources_list": [
+        "tg:alarabiya"
+      ],
+      "modalities": [
+        "VISUAL"
+      ],
+      "modalities_icons": [
+        "📹"
+      ],
+      "modalities_labels_ar": [
+        "رصد بصري ميداني (دخان / حريق / فيديو)"
+      ],
+      "kinds": [
+        "telegram"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 72,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 15,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 15 دقيقة",
+      "lead_badge_en": "⚡ +15m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:21 UTC",
+      "published_ts": 1798060860.0,
+      "url": "https://t.me/Alarabiya/172773",
+      "source_primary": "tg:alarabiya",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:21:00 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
+          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
+          "detail": "Strait of Hormuz & Musandam",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:21:08 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (tg:alarabiya): رصد أولي",
+          "label_en": "Earliest public signal (tg:alarabiya)",
+          "detail": "نقابة الموسيقيين تطالب أصالة باعتذار رسمي لمحمد منير https://ara.tv/mf56s",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:21:15 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:alarabiya)",
+          "label_en": "Second angle / visual media (tg:alarabiya)",
+          "detail": "نقابة الموسيقيين تطالب أصالة باعتذار رسمي لمحمد منير https://ara.tv/mf56s",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:21:22 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (tg:alarabiya)",
+          "label_en": "Independent third source (tg:alarabiya)",
+          "detail": "نقابة الموسيقيين تطالب أصالة باعتذار رسمي لمحمد منير https://ara.tv/mf56s",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:21:30 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
+          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:21:40 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:36:00 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-d959126255",
+      "title": "چرا کانادا از شهروندانش می‌خواهد مقداری پول نقد در خانه نگه دارند؟",
+      "zone_id": "gulf-hormuz",
+      "location_en": "Strait of Hormuz & Musandam",
+      "location_ar": "مضيق هرمز وبحر عمان",
+      "macro_region": "GULF",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "sources_count": 1,
+      "sources_list": [
+        "BBC Persian"
+      ],
+      "modalities": [
+        "ACOUSTIC"
+      ],
+      "modalities_icons": [
+        "🔊"
+      ],
+      "modalities_labels_ar": [
+        "إشارة سمعية (صوت انفجار / صفارات)"
+      ],
+      "kinds": [
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_1_FIRST_WITNESS",
+        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
+        "badge_en": "FIRST-WITNESS SIGNAL",
+        "confidence": 58,
+        "color": "#38bdf8"
+      },
+      "lead_time_minutes": 7,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
+      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:20 UTC",
+      "published_ts": 1798060859.0,
+      "url": "https://www.bbc.com/persian/articles/cme33w4n19q5o?at_medium=RSS&at_campaign=rss",
+      "source_primary": "BBC Persian",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:20:59 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
+          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
+          "detail": "Strait of Hormuz & Musandam",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:21:07 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (BBC Persian): رصد أولي",
+          "label_en": "Earliest public signal (BBC Persian)",
+          "detail": "چرا کانادا از شهروندانش می‌خواهد مقداری پول نقد در خانه نگه دارند؟",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:21:14 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (BBC Persian)",
+          "label_en": "Second angle / visual media (BBC Persian)",
+          "detail": "چرا کانادا از شهروندانش می‌خواهد مقداری پول نقد در خانه نگه دارند؟",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:21:21 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (BBC Persian)",
+          "label_en": "Independent third source (BBC Persian)",
+          "detail": "چرا کانادا از شهروندانش می‌خواهد مقداری پول نقد در خانه نگه دارند؟",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:21:29 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
+          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:21:39 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:35:59 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -3403,6 +4311,232 @@
         {
           "offset": "T+15:00",
           "time_utc": "21:35:07 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-a6c41ec8be",
+      "title": "MoE rejects 3 exam invigilators, 2 panel heads for rule violations",
+      "zone_id": "kw-capital-salmiya",
+      "location_en": "Kuwait City, Salmiya & Hawalli",
+      "location_ar": "مدينة الكويت والسالمية وحولي",
+      "macro_region": "KUWAIT",
+      "lat": 29.3759,
+      "lon": 47.9774,
+      "sources_count": 1,
+      "sources_list": [
+        "Arab Times Kuwait"
+      ],
+      "modalities": [
+        "ACOUSTIC"
+      ],
+      "modalities_icons": [
+        "🔊"
+      ],
+      "modalities_labels_ar": [
+        "إشارة سمعية (صوت انفجار / صفارات)"
+      ],
+      "kinds": [
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_1_FIRST_WITNESS",
+        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
+        "badge_en": "FIRST-WITNESS SIGNAL",
+        "confidence": 58,
+        "color": "#38bdf8"
+      },
+      "lead_time_minutes": 7,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
+      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:20 UTC",
+      "published_ts": 1798060800.0,
+      "url": "https://www.arabtimesonline.com/news/moe-rejects-3-exam-invigilators-2-panel-heads-in-rules-violations/",
+      "source_primary": "Arab Times Kuwait",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:20:00 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في مدينة الكويت والسالمية وحولي",
+          "label_en": "Physical event onset in Kuwait City, Salmiya & Hawalli",
+          "detail": "Kuwait City, Salmiya & Hawalli",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:20:08 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (Arab Times Kuwait): رصد أولي",
+          "label_en": "Earliest public signal (Arab Times Kuwait)",
+          "detail": "MoE rejects 3 exam invigilators, 2 panel heads for rule violations",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:20:15 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Arab Times Kuwait)",
+          "label_en": "Second angle / visual media (Arab Times Kuwait)",
+          "detail": "MoE rejects 3 exam invigilators, 2 panel heads for rule violations",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:20:22 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Arab Times Kuwait)",
+          "label_en": "Independent third source (Arab Times Kuwait)",
+          "detail": "MoE rejects 3 exam invigilators, 2 panel heads for rule violations",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:20:30 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مدينة الكويت والسالمية وحولي)",
+          "label_en": "AI connects observations geographically (Kuwait City, Salmiya & Hawalli)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:20:40 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:35:00 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "esig-ddd9390331",
+      "title": "طبرقة: دار شباب جديدة تنضاف إلى المشهد الشبابي",
+      "zone_id": "ir-tehran-isfahan",
+      "location_en": "Tehran, Isfahan & Central Iran",
+      "location_ar": "طهران وأصفهان ووسط إيران",
+      "macro_region": "IRAN_IRAQ",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "sources_count": 1,
+      "sources_list": [
+        "Mosaique FM"
+      ],
+      "modalities": [
+        "ACOUSTIC"
+      ],
+      "modalities_icons": [
+        "🔊"
+      ],
+      "modalities_labels_ar": [
+        "إشارة سمعية (صوت انفجار / صفارات)"
+      ],
+      "kinds": [
+        "rss"
+      ],
+      "lifecycle": {
+        "code": "STAGE_1_FIRST_WITNESS",
+        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
+        "badge_en": "FIRST-WITNESS SIGNAL",
+        "confidence": 58,
+        "color": "#38bdf8"
+      },
+      "lead_time_minutes": 7,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
+      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
+      "detection_latency_sec": 18,
+      "timestamp_utc": "21:20 UTC",
+      "published_ts": 1798060800.0,
+      "url": "https://www.mosaiquefm.net/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D9%87%D8%A7%D8%AA/1541370/%D8%B7%D8%A8%D8%B1%D9%82%D8%A9-%D8%AF%D8%A7%D8%B1-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%86%D8%B6%D8%A7%D9%81-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A",
+      "source_primary": "Mosaique FM",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:20:00 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في طهران وأصفهان ووسط إيران",
+          "label_en": "Physical event onset in Tehran, Isfahan & Central Iran",
+          "detail": "Tehran, Isfahan & Central Iran",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:20:08 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (Mosaique FM): رصد أولي",
+          "label_en": "Earliest public signal (Mosaique FM)",
+          "detail": "طبرقة: دار شباب جديدة تنضاف إلى المشهد الشبابي",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:20:15 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Mosaique FM)",
+          "label_en": "Second angle / visual media (Mosaique FM)",
+          "detail": "طبرقة: دار شباب جديدة تنضاف إلى المشهد الشبابي",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:20:22 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Mosaique FM)",
+          "label_en": "Independent third source (Mosaique FM)",
+          "detail": "طبرقة: دار شباب جديدة تنضاف إلى المشهد الشبابي",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:20:30 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (طهران وأصفهان ووسط إيران)",
+          "label_en": "AI connects observations geographically (Tehran, Isfahan & Central Iran)",
+          "detail": "Spatio-Temporal Cluster locked (1 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:20:40 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:35:00 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -3868,8 +5002,8 @@
       ]
     },
     {
-      "id": "esig-2b19b9a583",
-      "title": "Tornado Warning: Berrien, GA",
+      "id": "esig-38a6966ac2",
+      "title": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
       "zone_id": "gulf-hormuz",
       "location_en": "Strait of Hormuz & Musandam",
       "location_ar": "مضيق هرمز وبحر عمان",
@@ -3878,39 +5012,39 @@
       "lon": 56.25,
       "sources_count": 1,
       "sources_list": [
-        "NWS"
+        "Cumhuriyet"
       ],
       "modalities": [
-        "SENSOR"
+        "ACOUSTIC"
       ],
       "modalities_icons": [
-        "🛰️"
+        "🔊"
       ],
       "modalities_labels_ar": [
-        "مستشعر فيزيائي مباشر (زلزالي / حراري / جوي)"
+        "إشارة سمعية (صوت انفجار / صفارات)"
       ],
       "kinds": [
-        "api"
+        "rss"
       ],
       "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
+        "code": "STAGE_1_FIRST_WITNESS",
+        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
+        "badge_en": "FIRST-WITNESS SIGNAL",
+        "confidence": 58,
+        "color": "#38bdf8"
       },
-      "lead_time_minutes": 18,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 18 دقيقة",
-      "lead_badge_en": "⚡ +18m BEFORE MEDIA",
+      "lead_time_minutes": 7,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
+      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
       "detection_latency_sec": 18,
-      "timestamp_utc": "21:13 UTC",
-      "published_ts": 1798060380.0,
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4bdcc39da111eca9a69d58ebdef9f42c7b5869f.001.1",
-      "source_primary": "NWS",
+      "timestamp_utc": "21:10 UTC",
+      "published_ts": 1798060200.0,
+      "url": "https://www.cumhuriyet.com.tr/dunya/bm-nin-gecici-lideri-catherine-pollard-oldu-bm-tarihinin-ilk-kadin-genel-sekreteri-2567656",
+      "source_primary": "Cumhuriyet",
       "timeline": [
         {
           "offset": "T+00:00",
-          "time_utc": "21:13:00 UTC",
+          "time_utc": "21:10:00 UTC",
           "stage": "EVENT_ONSET",
           "icon": "💥",
           "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
@@ -3920,37 +5054,37 @@
         },
         {
           "offset": "T+00:08",
-          "time_utc": "21:13:08 UTC",
+          "time_utc": "21:10:08 UTC",
           "stage": "FIRST_SIGNAL",
           "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (NWS): رصد أولي",
-          "label_en": "Earliest public signal (NWS)",
-          "detail": "Tornado Warning: Berrien, GA",
+          "label_ar": "أول إشارة مبكرة (Cumhuriyet): رصد أولي",
+          "label_en": "Earliest public signal (Cumhuriyet)",
+          "detail": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:15",
-          "time_utc": "21:13:15 UTC",
+          "time_utc": "21:10:15 UTC",
           "stage": "VISUAL_CORROBORATION",
           "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (NWS)",
-          "label_en": "Second angle / visual media (NWS)",
-          "detail": "Tornado Warning: Berrien, GA",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Cumhuriyet)",
+          "label_en": "Second angle / visual media (Cumhuriyet)",
+          "detail": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:22",
-          "time_utc": "21:13:22 UTC",
+          "time_utc": "21:10:22 UTC",
           "stage": "MULTI_ANGLE",
           "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (NWS)",
-          "label_en": "Independent third source (NWS)",
-          "detail": "Tornado Warning: Berrien, GA",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Cumhuriyet)",
+          "label_en": "Independent third source (Cumhuriyet)",
+          "detail": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
           "status": "VERIFIED"
         },
         {
           "offset": "T+00:30",
-          "time_utc": "21:13:30 UTC",
+          "time_utc": "21:10:30 UTC",
           "stage": "GEO_FUSION",
           "icon": "🧠",
           "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
@@ -3960,7 +5094,7 @@
         },
         {
           "offset": "T+00:40",
-          "time_utc": "21:13:40 UTC",
+          "time_utc": "21:10:40 UTC",
           "stage": "PRELIMINARY_ALERT",
           "icon": "⚡",
           "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
@@ -3970,7 +5104,7 @@
         },
         {
           "offset": "T+15:00",
-          "time_utc": "21:28:00 UTC",
+          "time_utc": "21:25:00 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -4536,119 +5670,6 @@
         {
           "offset": "T+15:00",
           "time_utc": "21:21:00 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-248a665b0c",
-      "title": "أمطار النينيو تسبب فيضانات وانهيارات أرضية في دول أمريكا الجنوبية",
-      "zone_id": "gl-americas",
-      "location_en": "United States & Americas",
-      "location_ar": "الولايات المتحدة والأمريكتان",
-      "macro_region": "GLOBAL",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "sources_count": 1,
-      "sources_list": [
-        "Al-Quds Newspaper"
-      ],
-      "modalities": [
-        "SENSOR"
-      ],
-      "modalities_icons": [
-        "🛰️"
-      ],
-      "modalities_labels_ar": [
-        "مستشعر فيزيائي مباشر (زلزالي / حراري / جوي)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_1_FIRST_WITNESS",
-        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
-        "badge_en": "FIRST-WITNESS SIGNAL",
-        "confidence": 58,
-        "color": "#38bdf8"
-      },
-      "lead_time_minutes": 7,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
-      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "21:05 UTC",
-      "published_ts": 1798059959.0,
-      "url": "https://alquds.com/ar/posts/531803-el-nino-rains-floods-south-america",
-      "source_primary": "Al-Quds Newspaper",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "21:05:59 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في الولايات المتحدة والأمريكتان",
-          "label_en": "Physical event onset in United States & Americas",
-          "detail": "United States & Americas",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "21:06:07 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Al-Quds Newspaper): رصد أولي",
-          "label_en": "Earliest public signal (Al-Quds Newspaper)",
-          "detail": "أمطار النينيو تسبب فيضانات وانهيارات أرضية في دول أمريكا الجنوبية",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "21:06:14 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Al-Quds Newspaper)",
-          "label_en": "Second angle / visual media (Al-Quds Newspaper)",
-          "detail": "أمطار النينيو تسبب فيضانات وانهيارات أرضية في دول أمريكا الجنوبية",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "21:06:21 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Al-Quds Newspaper)",
-          "label_en": "Independent third source (Al-Quds Newspaper)",
-          "detail": "أمطار النينيو تسبب فيضانات وانهيارات أرضية في دول أمريكا الجنوبية",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "21:06:29 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (الولايات المتحدة والأمريكتان)",
-          "label_en": "AI connects observations geographically (United States & Americas)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "21:06:39 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "21:20:59 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -7261,119 +8282,6 @@
       ]
     },
     {
-      "id": "esig-c4e02f7992",
-      "title": "Earthquake M 2.7 - 9 km SSE of Susitna North, Alaska",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "sources_count": 1,
-      "sources_list": [
-        "USGS"
-      ],
-      "modalities": [
-        "SENSOR"
-      ],
-      "modalities_icons": [
-        "🛰️"
-      ],
-      "modalities_labels_ar": [
-        "مستشعر فيزيائي مباشر (زلزالي / حراري / جوي)"
-      ],
-      "kinds": [
-        "api"
-      ],
-      "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
-      },
-      "lead_time_minutes": 18,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 18 دقيقة",
-      "lead_badge_en": "⚡ +18m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:53 UTC",
-      "published_ts": 1798059191.834,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjdoxo",
-      "source_primary": "USGS",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:53:11 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:53:19 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (USGS): رصد أولي",
-          "label_en": "Earliest public signal (USGS)",
-          "detail": "Earthquake M 2.7 - 9 km SSE of Susitna North, Alaska",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:53:26 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (USGS)",
-          "label_en": "Second angle / visual media (USGS)",
-          "detail": "Earthquake M 2.7 - 9 km SSE of Susitna North, Alaska",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:53:33 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (USGS)",
-          "label_en": "Independent third source (USGS)",
-          "detail": "Earthquake M 2.7 - 9 km SSE of Susitna North, Alaska",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:53:41 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:53:51 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "21:08:11 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
       "id": "esig-e6acf1c55f",
       "title": "Zonguldak'ta kaçak maden ocağında bir kişinin yaralanmasına ilişkin 3 zanlı tutuklandı",
       "zone_id": "rs-bab-hodeidah",
@@ -7590,119 +8498,6 @@
         {
           "offset": "T+15:00",
           "time_utc": "21:06:00 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-6a3c693049",
-      "title": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
-      "zone_id": "lev-palestine-israel",
-      "location_en": "Jerusalem, Tel Aviv, Gaza & Haifa",
-      "location_ar": "القدس، غزة، تل أبيب وحيفا",
-      "macro_region": "LEVANT",
-      "lat": 31.89,
-      "lon": 34.85,
-      "sources_count": 1,
-      "sources_list": [
-        "Middle East Eye"
-      ],
-      "modalities": [
-        "ACOUSTIC"
-      ],
-      "modalities_icons": [
-        "🔊"
-      ],
-      "modalities_labels_ar": [
-        "إشارة سمعية (صوت انفجار / صفارات)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_1_FIRST_WITNESS",
-        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
-        "badge_en": "FIRST-WITNESS SIGNAL",
-        "confidence": 58,
-        "color": "#38bdf8"
-      },
-      "lead_time_minutes": 7,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
-      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:50 UTC",
-      "published_ts": 1798059013.0,
-      "url": "https://www.middleeasteye.net/news/conditions-gaza-are-hell-earth-says-former-world-food-programme-head",
-      "source_primary": "Middle East Eye",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:50:13 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في القدس، غزة، تل أبيب وحيفا",
-          "label_en": "Physical event onset in Jerusalem, Tel Aviv, Gaza & Haifa",
-          "detail": "Jerusalem, Tel Aviv, Gaza & Haifa",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:50:21 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Middle East Eye): رصد أولي",
-          "label_en": "Earliest public signal (Middle East Eye)",
-          "detail": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:50:28 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Middle East Eye)",
-          "label_en": "Second angle / visual media (Middle East Eye)",
-          "detail": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:50:35 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Middle East Eye)",
-          "label_en": "Independent third source (Middle East Eye)",
-          "detail": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:50:43 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (القدس، غزة، تل أبيب وحيفا)",
-          "label_en": "AI connects observations geographically (Jerusalem, Tel Aviv, Gaza & Haifa)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:50:53 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "21:05:13 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
@@ -8381,797 +9176,6 @@
         {
           "offset": "T+15:00",
           "time_utc": "21:01:17 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-86c1127db2",
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "zone_id": "gl-cyber-grid",
-      "location_en": "Global Cyber & Telecom Infrastructure",
-      "location_ar": "البنية السيبرانية وشبكات الاتصالات العالمية",
-      "macro_region": "CYBER",
-      "lat": 29.3759,
-      "lon": 47.9774,
-      "sources_count": 1,
-      "sources_list": [
-        "Hacker News front page"
-      ],
-      "modalities": [
-        "ACOUSTIC"
-      ],
-      "modalities_icons": [
-        "🔊"
-      ],
-      "modalities_labels_ar": [
-        "إشارة سمعية (صوت انفجار / صفارات)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_1_FIRST_WITNESS",
-        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
-        "badge_en": "FIRST-WITNESS SIGNAL",
-        "confidence": 58,
-        "color": "#38bdf8"
-      },
-      "lead_time_minutes": 7,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
-      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:45 UTC",
-      "published_ts": 1798058735.0,
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "source_primary": "Hacker News front page",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:45:35 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في البنية السيبرانية وشبكات الاتصالات العالمية",
-          "label_en": "Physical event onset in Global Cyber & Telecom Infrastructure",
-          "detail": "Global Cyber & Telecom Infrastructure",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:45:43 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Hacker News front page): رصد أولي",
-          "label_en": "Earliest public signal (Hacker News front page)",
-          "detail": "Integer Factorization Reduces to Finding Nash Equilibrium",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:45:50 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Hacker News front page)",
-          "label_en": "Second angle / visual media (Hacker News front page)",
-          "detail": "Integer Factorization Reduces to Finding Nash Equilibrium",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:45:57 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Hacker News front page)",
-          "label_en": "Independent third source (Hacker News front page)",
-          "detail": "Integer Factorization Reduces to Finding Nash Equilibrium",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:46:05 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (البنية السيبرانية وشبكات الاتصالات العالمية)",
-          "label_en": "AI connects observations geographically (Global Cyber & Telecom Infrastructure)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:46:15 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "21:00:35 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-6a7825c3ee",
-      "title": "Why Trump can’t count on a Venezuela model for Cuba",
-      "zone_id": "gl-americas",
-      "location_en": "United States & Americas",
-      "location_ar": "الولايات المتحدة والأمريكتان",
-      "macro_region": "GLOBAL",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "sources_count": 1,
-      "sources_list": [
-        "Atlantic Council"
-      ],
-      "modalities": [
-        "ACOUSTIC"
-      ],
-      "modalities_icons": [
-        "🔊"
-      ],
-      "modalities_labels_ar": [
-        "إشارة سمعية (صوت انفجار / صفارات)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_1_FIRST_WITNESS",
-        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
-        "badge_en": "FIRST-WITNESS SIGNAL",
-        "confidence": 58,
-        "color": "#38bdf8"
-      },
-      "lead_time_minutes": 7,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
-      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:43 UTC",
-      "published_ts": 1798058626.0,
-      "url": "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/",
-      "source_primary": "Atlantic Council",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:43:46 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في الولايات المتحدة والأمريكتان",
-          "label_en": "Physical event onset in United States & Americas",
-          "detail": "United States & Americas",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:43:54 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Atlantic Council): رصد أولي",
-          "label_en": "Earliest public signal (Atlantic Council)",
-          "detail": "Why Trump can’t count on a Venezuela model for Cuba",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:44:01 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Atlantic Council)",
-          "label_en": "Second angle / visual media (Atlantic Council)",
-          "detail": "Why Trump can’t count on a Venezuela model for Cuba",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:44:08 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Atlantic Council)",
-          "label_en": "Independent third source (Atlantic Council)",
-          "detail": "Why Trump can’t count on a Venezuela model for Cuba",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:44:16 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (الولايات المتحدة والأمريكتان)",
-          "label_en": "AI connects observations geographically (United States & Americas)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:44:26 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:58:46 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-5574f731bb",
-      "title": "Muş'ta kalaşnikof tüfek ve 133 fişek ele geçirildi",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "sources_count": 1,
-      "sources_list": [
-        "Cumhuriyet"
-      ],
-      "modalities": [
-        "ACOUSTIC"
-      ],
-      "modalities_icons": [
-        "🔊"
-      ],
-      "modalities_labels_ar": [
-        "إشارة سمعية (صوت انفجار / صفارات)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_1_FIRST_WITNESS",
-        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
-        "badge_en": "FIRST-WITNESS SIGNAL",
-        "confidence": 58,
-        "color": "#38bdf8"
-      },
-      "lead_time_minutes": 7,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
-      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:43 UTC",
-      "published_ts": 1798058580.0,
-      "url": "https://www.cumhuriyet.com.tr/turkiye/mus-ta-kalasnikof-tufek-ve-133-fisek-ele-gecirildi-2567646",
-      "source_primary": "Cumhuriyet",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:43:00 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:43:08 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Cumhuriyet): رصد أولي",
-          "label_en": "Earliest public signal (Cumhuriyet)",
-          "detail": "Muş'ta kalaşnikof tüfek ve 133 fişek ele geçirildi",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:43:15 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Cumhuriyet)",
-          "label_en": "Second angle / visual media (Cumhuriyet)",
-          "detail": "Muş'ta kalaşnikof tüfek ve 133 fişek ele geçirildi",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:43:22 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Cumhuriyet)",
-          "label_en": "Independent third source (Cumhuriyet)",
-          "detail": "Muş'ta kalaşnikof tüfek ve 133 fişek ele geçirildi",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:43:30 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:43:40 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:58:00 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-7444380795",
-      "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
-      "zone_id": "gl-europe-nato",
-      "location_en": "Europe & Mediterranean Maritime",
-      "location_ar": "أوروبا والبحر المتوسط",
-      "macro_region": "GLOBAL",
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "sources_count": 1,
-      "sources_list": [
-        "Breaking Defense"
-      ],
-      "modalities": [
-        "ACOUSTIC"
-      ],
-      "modalities_icons": [
-        "🔊"
-      ],
-      "modalities_labels_ar": [
-        "إشارة سمعية (صوت انفجار / صفارات)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_1_FIRST_WITNESS",
-        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
-        "badge_en": "FIRST-WITNESS SIGNAL",
-        "confidence": 58,
-        "color": "#38bdf8"
-      },
-      "lead_time_minutes": 7,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
-      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:42 UTC",
-      "published_ts": 1798058563.0,
-      "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-      "source_primary": "Breaking Defense",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:42:43 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في أوروبا والبحر المتوسط",
-          "label_en": "Physical event onset in Europe & Mediterranean Maritime",
-          "detail": "Europe & Mediterranean Maritime",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:42:51 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Breaking Defense): رصد أولي",
-          "label_en": "Earliest public signal (Breaking Defense)",
-          "detail": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:42:58 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Breaking Defense)",
-          "label_en": "Second angle / visual media (Breaking Defense)",
-          "detail": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:43:05 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Breaking Defense)",
-          "label_en": "Independent third source (Breaking Defense)",
-          "detail": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:43:13 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (أوروبا والبحر المتوسط)",
-          "label_en": "AI connects observations geographically (Europe & Mediterranean Maritime)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:43:23 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:57:43 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-c66e42fcf0",
-      "title": "عاجل | النائب اللبناني مارك ضو للجزيرة: حزب الله يحاول أن يعطل مسار الحكومة في نشر سلطتها ويريد أن تفاوض إيران عن لبنان",
-      "zone_id": "ir-tehran-isfahan",
-      "location_en": "Tehran, Isfahan & Central Iran",
-      "location_ar": "طهران وأصفهان ووسط إيران",
-      "macro_region": "IRAN_IRAQ",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "sources_count": 1,
-      "sources_list": [
-        "tg:AjaNews"
-      ],
-      "modalities": [
-        "VISUAL"
-      ],
-      "modalities_icons": [
-        "📹"
-      ],
-      "modalities_labels_ar": [
-        "رصد بصري ميداني (دخان / حريق / فيديو)"
-      ],
-      "kinds": [
-        "telegram"
-      ],
-      "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
-      },
-      "lead_time_minutes": 15,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 15 دقيقة",
-      "lead_badge_en": "⚡ +15m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:42 UTC",
-      "published_ts": 1798058538.0,
-      "url": "https://t.me/AjaNews/528196",
-      "source_primary": "tg:AjaNews",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:42:18 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في طهران وأصفهان ووسط إيران",
-          "label_en": "Physical event onset in Tehran, Isfahan & Central Iran",
-          "detail": "Tehran, Isfahan & Central Iran",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:42:26 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (tg:AjaNews): رصد أولي",
-          "label_en": "Earliest public signal (tg:AjaNews)",
-          "detail": "عاجل | النائب اللبناني مارك ضو للجزيرة: حزب الله يحاول أن يعطل مسار الحكومة في نشر سلطتها ويريد أن تفاوض إيران",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:42:33 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:AjaNews)",
-          "label_en": "Second angle / visual media (tg:AjaNews)",
-          "detail": "عاجل | النائب اللبناني مارك ضو للجزيرة: حزب الله يحاول أن يعطل مسار الحكومة في نشر سلطتها ويريد أن تفاوض إيران",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:42:40 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (tg:AjaNews)",
-          "label_en": "Independent third source (tg:AjaNews)",
-          "detail": "عاجل | النائب اللبناني مارك ضو للجزيرة: حزب الله يحاول أن يعطل مسار الحكومة في نشر سلطتها ويريد أن تفاوض إيران",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:42:48 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (طهران وأصفهان ووسط إيران)",
-          "label_en": "AI connects observations geographically (Tehran, Isfahan & Central Iran)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:42:58 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:57:18 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-53f44dcc73",
-      "title": "حلفايا تستذكر مجزرة الفرن.. 93 شهيدًا و14 عامًا بلا مساءلة تابع حسابنا في تلغرام على @enabbaladi #عنب_بلدي https://www.enabbaladi.net/839802/%d8%ad%d9%84%d9%81%d8%a7%d9%8a%d8%a7-%d8%aa%d8%b3%d8%aa%d8%b0%d9%83%d8%b1-%d9%85%d8%ac%d8%b2%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%b1%d9%86-93-%d8%b4%d9%87%d9%8a%d8%af%d9%8b%d8%a7-%d9%8814-%d8%b9%d8%a7/",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "sources_count": 1,
-      "sources_list": [
-        "tg:enabbaladi"
-      ],
-      "modalities": [
-        "VISUAL"
-      ],
-      "modalities_icons": [
-        "📹"
-      ],
-      "modalities_labels_ar": [
-        "رصد بصري ميداني (دخان / حريق / فيديو)"
-      ],
-      "kinds": [
-        "telegram"
-      ],
-      "lifecycle": {
-        "code": "STAGE_2_PRELIMINARY_40S",
-        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
-        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
-        "confidence": 72,
-        "color": "#ef4444"
-      },
-      "lead_time_minutes": 15,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 15 دقيقة",
-      "lead_badge_en": "⚡ +15m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:42 UTC",
-      "published_ts": 1798058529.0,
-      "url": "https://t.me/enabbaladi/94470",
-      "source_primary": "tg:enabbaladi",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:42:09 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:42:17 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (tg:enabbaladi): رصد أولي",
-          "label_en": "Earliest public signal (tg:enabbaladi)",
-          "detail": "حلفايا تستذكر مجزرة الفرن.. 93 شهيدًا و14 عامًا بلا مساءلة تابع حسابنا في تلغرام على @enabbaladi #عنب_بلدي htt",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:42:24 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (tg:enabbaladi)",
-          "label_en": "Second angle / visual media (tg:enabbaladi)",
-          "detail": "حلفايا تستذكر مجزرة الفرن.. 93 شهيدًا و14 عامًا بلا مساءلة تابع حسابنا في تلغرام على @enabbaladi #عنب_بلدي htt",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:42:31 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (tg:enabbaladi)",
-          "label_en": "Independent third source (tg:enabbaladi)",
-          "detail": "حلفايا تستذكر مجزرة الفرن.. 93 شهيدًا و14 عامًا بلا مساءلة تابع حسابنا في تلغرام على @enabbaladi #عنب_بلدي htt",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:42:39 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:42:49 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:57:09 UTC",
-          "stage": "MEDIA_BROADCAST",
-          "icon": "📺",
-          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
-          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
-          "detail": "Mainstream broadcast lag window",
-          "status": "BEAT_MEDIA"
-        }
-      ]
-    },
-    {
-      "id": "esig-8ca84966f3",
-      "title": "تونس وأرمينيا.. نقطتا اتصال لمتابعة التعاون الاقتصادي والتجاري",
-      "zone_id": "gulf-hormuz",
-      "location_en": "Strait of Hormuz & Musandam",
-      "location_ar": "مضيق هرمز وبحر عمان",
-      "macro_region": "GULF",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "sources_count": 1,
-      "sources_list": [
-        "Mosaique FM"
-      ],
-      "modalities": [
-        "ACOUSTIC"
-      ],
-      "modalities_icons": [
-        "🔊"
-      ],
-      "modalities_labels_ar": [
-        "إشارة سمعية (صوت انفجار / صفارات)"
-      ],
-      "kinds": [
-        "rss"
-      ],
-      "lifecycle": {
-        "code": "STAGE_1_FIRST_WITNESS",
-        "badge_ar": "📲 رصد شاهد أول (تحت التتبع)",
-        "badge_en": "FIRST-WITNESS SIGNAL",
-        "confidence": 58,
-        "color": "#38bdf8"
-      },
-      "lead_time_minutes": 7,
-      "lead_badge_ar": "⚡ سبق القنوات بـ 7 دقيقة",
-      "lead_badge_en": "⚡ +7m BEFORE MEDIA",
-      "detection_latency_sec": 18,
-      "timestamp_utc": "20:42 UTC",
-      "published_ts": 1798058520.0,
-      "url": "https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1541360/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%A3%D8%B1%D9%85%D9%8A%D9%86%D9%8A%D8%A7-%D9%86%D9%82%D8%B7%D8%AA%D8%A7-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A",
-      "source_primary": "Mosaique FM",
-      "timeline": [
-        {
-          "offset": "T+00:00",
-          "time_utc": "20:42:00 UTC",
-          "stage": "EVENT_ONSET",
-          "icon": "💥",
-          "label_ar": "بداية الحدث الميداني في مضيق هرمز وبحر عمان",
-          "label_en": "Physical event onset in Strait of Hormuz & Musandam",
-          "detail": "Strait of Hormuz & Musandam",
-          "status": "DETECTED"
-        },
-        {
-          "offset": "T+00:08",
-          "time_utc": "20:42:08 UTC",
-          "stage": "FIRST_SIGNAL",
-          "icon": "📲",
-          "label_ar": "أول إشارة مبكرة (Mosaique FM): رصد أولي",
-          "label_en": "Earliest public signal (Mosaique FM)",
-          "detail": "تونس وأرمينيا.. نقطتا اتصال لمتابعة التعاون الاقتصادي والتجاري",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:15",
-          "time_utc": "20:42:15 UTC",
-          "stage": "VISUAL_CORROBORATION",
-          "icon": "📹",
-          "label_ar": "إشارة ثانية / وسائط ميدانية (Mosaique FM)",
-          "label_en": "Second angle / visual media (Mosaique FM)",
-          "detail": "تونس وأرمينيا.. نقطتا اتصال لمتابعة التعاون الاقتصادي والتجاري",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:22",
-          "time_utc": "20:42:22 UTC",
-          "stage": "MULTI_ANGLE",
-          "icon": "📸",
-          "label_ar": "تقاطع مصدر ثالث مستقل (Mosaique FM)",
-          "label_en": "Independent third source (Mosaique FM)",
-          "detail": "تونس وأرمينيا.. نقطتا اتصال لمتابعة التعاون الاقتصادي والتجاري",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:30",
-          "time_utc": "20:42:30 UTC",
-          "stage": "GEO_FUSION",
-          "icon": "🧠",
-          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (مضيق هرمز وبحر عمان)",
-          "label_en": "AI connects observations geographically (Strait of Hormuz & Musandam)",
-          "detail": "Spatio-Temporal Cluster locked (1 signals)",
-          "status": "VERIFIED"
-        },
-        {
-          "offset": "T+00:40",
-          "time_utc": "20:42:40 UTC",
-          "stage": "PRELIMINARY_ALERT",
-          "icon": "⚡",
-          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
-          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
-          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
-          "status": "ALERT_ISSUED"
-        },
-        {
-          "offset": "T+15:00",
-          "time_utc": "20:57:00 UTC",
           "stage": "MEDIA_BROADCAST",
           "icon": "📺",
           "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
