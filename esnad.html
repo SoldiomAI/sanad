@@ -355,7 +355,18 @@ function getAlertText(a, field){
 
 function renderFeed(){
   const container = document.getElementById('feedContainer');
-  const alerts = state.alerts || [];
+  let alerts = state.alerts || [];
+  
+  // Filter alerts based on activeTab
+  if(activeTab === 'ALERTS NEAR ME'){
+    alerts = alerts.filter(a => (a.mgrs || '').includes('Kuwayt') || (a.lat && Math.abs(a.lat - 29.37) < 3.0));
+  } else if(activeTab === 'TOP ALERTS'){
+    alerts = alerts.filter(a => (a.severity||'').toUpperCase() === 'FLASH' || (a.severity||'').toUpperCase() === 'URGENT');
+  } else {
+    // NOTIFICATIONS / ALL ALERTS
+    // keep all or unread
+  }
+
   const q = (document.getElementById('searchInput')?.value||'').trim().toLowerCase();
   const filtered = alerts.filter(a=>{
     if(q){
@@ -365,7 +376,7 @@ function renderFeed(){
     return true;
   });
   if(filtered.length === 0){
-    container.innerHTML = '<div class="empty-feed">No alerts match your current filters.<br>Adjust your search or topic preferences.</div>';
+    container.innerHTML = `<div class="empty-feed">No alerts match tab "${activeTab}".<br>Switch tabs or adjust filters.</div>`;
     return;
   }
   container.innerHTML = filtered.slice(0,40).map(a=>{
