@@ -90,6 +90,234 @@
   ],
   "clusters": [
     {
+      "id": "sim40s-kw-shuwaikh-1798062259",
+      "title": "اختبار تقاطع إشارات الشويخ الصناعية (40 ثانية)",
+      "zone_id": "kw-shuwaikh",
+      "location_en": "Shuwaikh Industrial & Port, Kuwait",
+      "location_ar": "الشويخ الصناعية وميناء الشويخ، الكويت",
+      "macro_region": "KUWAIT",
+      "lat": 29.342,
+      "lon": 47.928,
+      "sources_count": 3,
+      "sources_list": [
+        "X Eyewitness",
+        "Telegram Video",
+        "Geo-AI Cluster"
+      ],
+      "modalities": [
+        "ACOUSTIC",
+        "VISUAL",
+        "EMERGENCY"
+      ],
+      "modalities_icons": [
+        "🔊",
+        "📹",
+        "🚒",
+        "🧠"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 88,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 15,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 15 دقيقة",
+      "lead_badge_en": "⚡ +15m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:44 UTC",
+      "published_ts": 1798062259.347094,
+      "url": "https://www.isnad.news/esnad",
+      "source_primary": "X + Telegram + Geo-AI",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:43:39 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في الشويخ الصناعية وميناء الشويخ، الكويت",
+          "label_en": "Physical event onset in Shuwaikh Industrial & Port, Kuwait",
+          "detail": "Shuwaikh Industrial & Port, Kuwait",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:43:47 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (X Eyewitness (@field_signal_1)): رصد أولي",
+          "label_en": "Earliest public signal (X Eyewitness (@field_signal_1))",
+          "detail": "«سمعت صوت دوي قوي في الشويخ الصناعية وميناء الشويخ، الكويت» — منشور شاهد عيان أول",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:43:54 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Telegram Field Video)",
+          "label_en": "Second angle / visual media (Telegram Field Video)",
+          "detail": "فيديو متداول لتصاعد عمود دخان كثيف من موقع الحدث في الشويخ الصناعية وميناء الشويخ، الكويت",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:44:01 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Multi-Angle Visual & First Responder)",
+          "label_en": "Independent third source (Multi-Angle Visual & First Responder)",
+          "detail": "صورة من زاوية ثانية + تحرك فرق الإطفاء والطوارئ نحو الشويخ الصناعية وميناء الشويخ، الكويت",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:44:09 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (الشويخ الصناعية وميناء الشويخ، الكويت)",
+          "label_en": "AI connects observations geographically (Shuwaikh Industrial & Port, Kuwait)",
+          "detail": "Spatio-Temporal Cluster locked (3 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:44:19 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:58:39 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
+      "id": "sim40s-kw-shuwaikh-1798062241",
+      "title": "اختبار تقاطع إشارات الشويخ الصناعية (40 ثانية)",
+      "zone_id": "kw-shuwaikh",
+      "location_en": "Shuwaikh Industrial & Port, Kuwait",
+      "location_ar": "الشويخ الصناعية وميناء الشويخ، الكويت",
+      "macro_region": "KUWAIT",
+      "lat": 29.342,
+      "lon": 47.928,
+      "sources_count": 3,
+      "sources_list": [
+        "X Eyewitness",
+        "Telegram Video",
+        "Geo-AI Cluster"
+      ],
+      "modalities": [
+        "ACOUSTIC",
+        "VISUAL",
+        "EMERGENCY"
+      ],
+      "modalities_icons": [
+        "🔊",
+        "📹",
+        "🚒",
+        "🧠"
+      ],
+      "lifecycle": {
+        "code": "STAGE_2_PRELIMINARY_40S",
+        "badge_ar": "⚡ تنبيه استباقي أولي (40s)",
+        "badge_en": "40s PRELIMINARY SIGNAL ALERT",
+        "confidence": 88,
+        "color": "#ef4444"
+      },
+      "lead_time_minutes": 15,
+      "lead_badge_ar": "⚡ سبق القنوات بـ 15 دقيقة",
+      "lead_badge_en": "⚡ +15m BEFORE MEDIA",
+      "detection_latency_sec": 40,
+      "timestamp_utc": "21:44 UTC",
+      "published_ts": 1798062241.065227,
+      "url": "https://www.isnad.news/esnad",
+      "source_primary": "X + Telegram + Geo-AI",
+      "timeline": [
+        {
+          "offset": "T+00:00",
+          "time_utc": "21:43:21 UTC",
+          "stage": "EVENT_ONSET",
+          "icon": "💥",
+          "label_ar": "بداية الحدث الميداني في الشويخ الصناعية وميناء الشويخ، الكويت",
+          "label_en": "Physical event onset in Shuwaikh Industrial & Port, Kuwait",
+          "detail": "Shuwaikh Industrial & Port, Kuwait",
+          "status": "DETECTED"
+        },
+        {
+          "offset": "T+00:08",
+          "time_utc": "21:43:29 UTC",
+          "stage": "FIRST_SIGNAL",
+          "icon": "📲",
+          "label_ar": "أول إشارة مبكرة (X Eyewitness (@field_signal_1)): رصد أولي",
+          "label_en": "Earliest public signal (X Eyewitness (@field_signal_1))",
+          "detail": "«سمعت صوت دوي قوي في الشويخ الصناعية وميناء الشويخ، الكويت» — منشور شاهد عيان أول",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:15",
+          "time_utc": "21:43:36 UTC",
+          "stage": "VISUAL_CORROBORATION",
+          "icon": "📹",
+          "label_ar": "إشارة ثانية / وسائط ميدانية (Telegram Field Video)",
+          "label_en": "Second angle / visual media (Telegram Field Video)",
+          "detail": "فيديو متداول لتصاعد عمود دخان كثيف من موقع الحدث في الشويخ الصناعية وميناء الشويخ، الكويت",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:22",
+          "time_utc": "21:43:43 UTC",
+          "stage": "MULTI_ANGLE",
+          "icon": "📸",
+          "label_ar": "تقاطع مصدر ثالث مستقل (Multi-Angle Visual & First Responder)",
+          "label_en": "Independent third source (Multi-Angle Visual & First Responder)",
+          "detail": "صورة من زاوية ثانية + تحرك فرق الإطفاء والطوارئ نحو الشويخ الصناعية وميناء الشويخ، الكويت",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:30",
+          "time_utc": "21:43:51 UTC",
+          "stage": "GEO_FUSION",
+          "icon": "🧠",
+          "label_ar": "الذكاء الاصطناعي يربط الإشارات جغرافياً (الشويخ الصناعية وميناء الشويخ، الكويت)",
+          "label_en": "AI connects observations geographically (Shuwaikh Industrial & Port, Kuwait)",
+          "detail": "Spatio-Temporal Cluster locked (3 signals)",
+          "status": "VERIFIED"
+        },
+        {
+          "offset": "T+00:40",
+          "time_utc": "21:44:01 UTC",
+          "stage": "PRELIMINARY_ALERT",
+          "icon": "⚡",
+          "label_ar": "إصدار التنبيه الاستخباراتي الاستباقي (Web Push + Siren)",
+          "label_en": "Preliminary intelligence alert issued (14m+ before TV)",
+          "detail": "Dispatched to Esnad First Alert & SANAD Radar",
+          "status": "ALERT_ISSUED"
+        },
+        {
+          "offset": "T+15:00",
+          "time_utc": "21:58:21 UTC",
+          "stage": "MEDIA_BROADCAST",
+          "icon": "📺",
+          "label_ar": "بث القنوات الإخبارية التقليدية (سبقنا القنوات بـ +14 دقيقة)",
+          "label_en": "Traditional news channels broadcast (+14m 20s lead time)",
+          "detail": "Mainstream broadcast lag window",
+          "status": "BEAT_MEDIA"
+        }
+      ]
+    },
+    {
       "id": "esig-49890522ba",
       "title": "قتلى ومفقودون وعمال محاصرون..أمطار 'النينيو' تضرب أمريكا الجنوبية",
       "zone_id": "gl-americas",
