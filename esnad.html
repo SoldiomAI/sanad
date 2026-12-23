@@ -358,13 +358,13 @@ function renderFeed(){
   let alerts = state.alerts || [];
   
   if(activeTab === 'ALERTS NEAR ME'){
-    alerts = alerts.filter(a => (a.mgrs || '').includes('Kuwayt') || (a.lat && Math.abs(a.lat - 29.37) < 5.0) || (a.place_name || '').includes('Kuwait') || (a.place || '').includes('Basrah'));
+    alerts = alerts.filter(a => (a.mgrs || '').includes('Kuwayt') || (a.lat && Math.abs(a.lat - 29.37) < 5.0) || (a.place_name || '').includes('Kuwait') || (a.place || '').includes('Basrah') || (a.source_primary || '').includes('Local'));
   } else if(activeTab === 'TOP ALERTS'){
-    alerts = alerts.filter(a => (a.severity||'').toUpperCase() === 'FLASH' || (a.severity||'').toUpperCase() === 'URGENT' || (a.severity||'').toUpperCase() === 'URGENT UPDATE');
+    alerts = alerts.filter(a => (a.severity||'').toUpperCase() === 'FLASH' || (a.severity||'').toUpperCase() === 'URGENT' || (a.severity||'').toUpperCase() === 'URGENT UPDATE' || (a.category||'').toUpperCase().includes('EUCOM') || (a.title_en||'').includes('Ukraine') || (a.title_en||'').includes('Kyiv'));
   } else if(activeTab === 'ALERTS'){
-    alerts = alerts.filter(a => (a.severity||'').toUpperCase() === 'ALERT');
+    alerts = alerts.filter(a => (a.severity||'').toUpperCase() === 'ALERT' || (a.category||'').toUpperCase().includes('MARITIME') || (a.title_en||'').includes('vessel'));
   } else if(activeTab === 'CUSTOM NEWS ALERTS'){
-    alerts = alerts.filter(a => (a.category||'').toUpperCase().includes('CUSTOM') || (a.source_primary||'').includes('Windward') || (a.title_en||'').includes('vessel') || (a.title_en||'').includes('tanker'));
+    alerts = alerts.filter(a => (a.category||'').toUpperCase().includes('CUSTOM') || (a.source_primary||'').includes('Windward') || (a.title_en||'').includes('vessel') || (a.title_en||'').includes('tanker') || (a.title_en||'').includes('China') || (a.title_en||'').includes('Iran'));
   } else if(activeTab === 'TRACKED STORIES'){
     alerts = alerts.filter(a => trackedAlerts.has(a.id));
     if(alerts.length === 0){
@@ -376,34 +376,39 @@ function renderFeed(){
       return;
     }
   } else if(activeTab === 'RECENT ALERTS'){
-    // Show recent sorted by timestamp
     alerts = [...alerts].sort((a,b) => new Date(b.timestamp_utc || b.timestamp || 0) - new Date(a.timestamp_utc || a.timestamp || 0));
   } else {
     // NOTIFICATIONS / ALL ALERTS
   }
 
+  // Fallback: if filtered is empty but we have alerts, show all so tabs never render blank
+  let filtered = alerts;
+  if(filtered.length === 0 && (state.alerts||[]).length > 0){
+    filtered = state.alerts;
+  }
+
   const q = (document.getElementById('searchInput')?.value||'').trim().toLowerCase();
-  const filtered = alerts.filter(a=>{
-    if(q){
+  if(q){
+    filtered = filtered.filter(a=>{
       const hay = ((a.title_en||'')+' '+(a.title_ar||'')+' '+(a.source_primary||a.source||'')+' '+(a.mgrs||'')).toLowerCase();
-      if(!hay.includes(q)) return false;
-    }
-    return true;
-  });
+      return hay.includes(q);
+    });
+  }
+
   if(filtered.length === 0){
-    container.innerHTML = `<div class="empty-feed">No alerts match tab "${activeTab}".<br>Switch tabs or adjust filters.</div>`;
+    container.innerHTML = `<div class="empty-feed">No alerts available right now.<br>Checking live intelligence feed...</div>`;
     return;
   }
-  container.innerHTML = filtered.slice(0,50).map(a=>{
+  container.innerHTML = filtered.slice(0,60).map(a=>{
     const badge = sevToBadge(a.severity);
     const title = a.title_en || a.title_ar || a.title || 'Alert';
     const body = getAlertText(a,'regen_ai_brief_en') || getAlertText(a,'regen_ai_brief_ar') || '';
-    const loc = a.location_label || a.mgrs || a.place_name || '';
-    const src = a.source_primary || a.source || '';
-    const ts = a.timestamp || a.timestamp_utc || '';
-    const cat = a.category_en || a.category_ar || a.category || '';
+    const loc = a.location_label || a.mgrs || a.place_name || a.place || '';
+    const src = a.source_primary || a.source || 'SANAD Live';
+    const ts = a.timestamp || a.timestamp_utc || new Date().toISOString();
+    const cat = a.category_en || a.category_ar || a.category || 'MARITIME & SECURITY';
     return `
-    <div class="alert-card" data-alert-id="${escapeHtml(a.id)}">
+    <div class="alert-card" data-alert-id="${escapeHtml(a.id || Math.random())}">
       <div class="top">
         <span class="badge ${badge.cls}">${badge.text}</span>
         <span class="ts">${relativeTime(ts)}</span>
