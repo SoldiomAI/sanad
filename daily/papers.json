@@ -1,105 +1,102 @@
 {
- "updated": "2026-12-23T09:37+00:00",
+ "updated": "2026-12-23T22:04+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.30107",
-   "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
-   "abstract": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For K candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and n observations per model. The reference loss has a bo",
+   "id": "2612.35528",
+   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+   "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down",
    "authors": [
-    "Tenghan Zhong"
+    "Alexander Pondaven",
+    "Jenny Seidenschwarz",
+    "Sirish Srinivasan",
+    "Philip Torr"
    ],
-   "link": "https://huggingface.co/papers/2612.30107",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-18T00:00",
-   "title_ar": "عندما تمنع المدخلات المشتركة الذيول الثقيلة من إبطاء اختيار النماذج: فصل المينيماكس",
-   "summary_ar": "قد يتطلب الاختيار بين نماذج ذات أداء متقارب تقييمات عديدة، لا سيما عندما تؤثر الخسائر الكبيرة النادرة على ترتيبها. تدرس الورقة كيف يغير تقييم النماذج على مدخلات مشتركة المعدل الأمثل للاختيار عبر العجز المتوقع، وهو متوسط الخسارة عبر نسبة مئوية ثابتة من الذيل العلوي."
-  },
-  {
-   "id": "2612.37516",
-   "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-   "abstract": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episode",
-   "authors": [
-    "Xingwu Zhang",
-    "Jingyi Zhang",
-    "Yuxi Wei",
-    "Fan Feng"
-   ],
-   "link": "https://huggingface.co/papers/2612.37516",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-22T00:00",
-   "title_ar": "RUA-Arena: قياس التحسين الذاتي التكراري للوكلاء المعتمدين على الروبوت",
-   "summary_ar": "يربط الوكلاء المعتمدون على الروبوت النموذج التأسيسي بأطر برمجية من التعليمات والمهارات والذاكرة، مما يتيح التحسين الذاتي التكراري عبر التجربة والخطأ الفيزيائيين. تقارن معايير الروبوتات الحالية النماذج أساساً ضمن إطار ثابت واحد أو تفحص التحسين الذاتي داخل نظام مفرد."
-  },
-  {
-   "id": "2612.30616",
-   "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
-   "abstract": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, identifying omissions, inaccurate descriptions, and unsupported claims; it evaluates what agents write, not their internal states. Across four models, errors vary by model and change type; even explicitly reported changes are sometimes misdescribed. To t",
-   "authors": [
-    "Jin Nakamura",
-    "Naoki Takahashi",
-    "Yoshihide Sawada",
-    "Fumiya Uchiyama"
-   ],
-   "link": "https://huggingface.co/papers/2612.30616",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-18T00:00",
-   "title_ar": "THIRD-ARC: تشخيص الاختناقات الإدراكية لوكلاء النماذج اللغوية الكبيرة في الألعاب التفاعلية ذات القواعد المجهولة",
-   "summary_ar": "تقدم الورقة THIRD-ARC، وهو إطار لتقييم إدراك وكلاء النماذج اللغوية الكبيرة عبر تقارير اختيار أفعالهم، باستخدام ملاحظات شبكية رقمية نصية في ARC-AGI-3 كمعيار لألعاب تفاعلية بقواعد وعناصر تحكم وأهداف مجهولة. يعمل الإطار على تصنيف تغيرات الشاشة تلقائياً واستخدام نموذج لغوي كبير."
-  },
-  {
-   "id": "2612.36561",
-   "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
-   "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each resp",
-   "authors": [
-    "Yifan Lu",
-    "Haolin Yang",
-    "Ziyun Zou",
-    "Adinath Madhavrao Dukre"
-   ],
-   "link": "https://huggingface.co/papers/2612.36561",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-22T00:00",
-   "title_ar": "MedTrace: بيانات قابلة للتحقق خطوة بخطوة وتعلم تعزيزي للاستدلال بالصور الطبية",
-   "summary_ar": "طوّر التعلم التعزيزي بمكافآت قابلة للتحقق النماذج البصرية اللغوية الطبية، غير أن الإشراف المقتصر على النتيجة يترك الاستدلال البصري الوسيط دون تحقق. يتطلب التشخيص الموثوق مساراً سريرياً دقيقاً قبل التوصل إلى استنتاج."
-  },
-  {
-   "id": "2612.36271",
-   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-   "abstract": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. In constrast, we find that a desirable kernel that aggregates LR features by semantic coherence is a",
-   "authors": [
-    "MinKyu Lee",
-    "Eunseo Koh",
-    "Kangmin Seo",
-    "Hyun-Cheol Kim"
-   ],
-   "link": "https://huggingface.co/papers/2612.36271",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-22T00:00",
-   "title_ar": "RwR: إعادة بناء ميزات عالية الدقة دون خسارة إعادة البناء",
-   "summary_ar": "تستعيد رافعات الدقة الشاملة للميزات ميزات عالية الدقة من نماذج الرؤية التأسيسية عبر تجميع الميزات منخفضة الدقة بنواة متوقعة. تحدد النواة وحدها كيفية تجميع الميزات منخفضة الدقة، مما يجعلها مكوناً رئيسياً في النماذج الشاملة."
-  },
-  {
-   "id": "2612.34425",
-   "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
-   "abstract": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Me",
-   "authors": [
-    "Yifan Song",
-    "Zhicheng Yang",
-    "Yihong Luo",
-    "Jing Tang"
-   ],
-   "link": "https://huggingface.co/papers/2612.34425",
+   "link": "https://huggingface.co/papers/2612.35528",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-21T00:00",
-   "title_ar": "تعزيز وكلاء البحث المعتمدين على الذاكرة عبر إسناد الفضل للحالات المحتفظ بها",
-   "summary_ar": "يضغط وكلاء البحث المعتمدون على الذاكرة تواريخ التفاعل في ذواكر مدمجة، مما يحد من نمو السياق أثناء البحث متعدد الجولات. مع ذلك، قد تُحذف الأدلة المفيدة أو تُشوّه أثناء تحديثات الذاكرة، لذا فإن الاسترجاع الناجح وحده لا يضمن قدرة الجولات اللاحقة على استخدامه."
+   "title_ar": "أطلس: ذاكرة مكانية مستمرة لتوليد العوالم المرتكزة على الخرائط",
+   "summary_ar": "تتيح التطورات الأخيرة في نمذجة عوالم الفيديو استكشاف البيئات المُولَّدة بصورة تفاعلية. ومع ذلك، تواجه هذه النماذج صعوبة في الحفاظ على ذاكرة متسقة للعالم، حيث تُولِّد عالمًا مختلفًا عند العودة إلى منطقة استُكشفت سابقًا."
+  },
+  {
+   "id": "2612.23584",
+   "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+   "abstract": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gate",
+   "authors": [
+    "Brandon Hsu"
+   ],
+   "link": "https://huggingface.co/papers/2612.23584",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-20T00:00",
+   "title_ar": "بيرسيبترون متعدد الطبقات ذو بوابات هو خليط من خبراء من الرتبة الأولى",
+   "summary_ar": "يوضح البحث أن البيرسيبترونات متعددة الطبقات ذات البوابات وطبقات خليط الخبراء ترتبطان ارتباطًا أوثق مما هو معروف، إذ تُعد الأولى حالة خاصة من الأخيرة. وعلى وجه التحديد، فإن البيرسيبترون ذو العرض الخفي m يكافئ وظيفيًا خليط خبراء."
+  },
+  {
+   "id": "2612.32866",
+   "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+   "abstract": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage",
+   "authors": [
+    "Lngel Kyo"
+   ],
+   "link": "https://huggingface.co/papers/2612.32866",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-20T00:00",
+   "title_ar": "ZipSRAdamW: مُحسِّن AdamW رباعي البتات بدون نسخة رئيسية عبر حماية Emb32/LN32 والتقريب العشوائي في فضاء المكيِّف الخالي من القسمة على الصفر ونوى Triton مدمجة أحادية التمرير",
+   "summary_ar": "تُقلِّص معظم مُحسِّنات AdamW رباعية البتات حالات المُحسِّن مع الاحتفاظ بنسخة رئيسية بدقة FP32 بحجم 4.0 بايت/معلمة، مما يُبقي الذاكرة الدائمة مرتفعة. يقدم البحث ZipSRAdamW، وهو مُحسِّن مكتوب بلغتَي Python وTriton يحذف النسخة الرئيسية ذات دقة FP32."
+  },
+  {
+   "id": "2612.37697",
+   "title": "VoxWM: A Self-Evolving Voxel World Model",
+   "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via di",
+   "authors": [
+    "Xingjian Tian",
+    "Zhehan Tan",
+    "Hongyi Chen",
+    "Guohuan Xie"
+   ],
+   "link": "https://huggingface.co/papers/2612.37697",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-22T00:00",
+   "title_ar": "VoxWM: نموذج عالم فوكسل ذاتي التطور",
+   "summary_ar": "تواجه نماذج العوالم التفاعلية صعوبة في الجمع بين الاستمرارية المكانية غير المحدودة والتحرير الدقيق والديناميكيات الذاتية والملاحظة الخالية من الانجراف؛ نظراً لتشابك الذاكرة والفيزياء والمظهر في مسارات العمل الحالية. ولحل ذلك، يُقدِّم البحث نموذج VoxWM."
+  },
+  {
+   "id": "2612.29375",
+   "title": "WAMology: What Matters in World Action Modeling",
+   "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint v",
+   "authors": [
+    "Elie Aljalbout",
+    "Moritz Reuss",
+    "Alperen Degirmenci",
+    "Jenai Xuning Yang"
+   ],
+   "link": "https://huggingface.co/papers/2612.29375",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-17T18:47",
+   "title_ar": "علم WAM: ما يهم في نمذجة أفعال العالم",
+   "summary_ar": "تتنبأ نماذج أفعال العالم (WAMs) بالفيديو المستقبلي والأفعال معاً، وتعتمد عادةً على نماذج الفيديو المشروطة باللغة لإنتاج سياسات روبوتية عامة. ونظراً لتكلفتها العالية في التدريب، لا تزال خيارات تصميمها العديدة غير مدروسة بشكل كافٍ وغالباً ما تتوارثها النماذج الجديدة."
+  },
+  {
+   "id": "2612.18237",
+   "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+   "abstract": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation, we propose SAFARI, a zero-shot ObjectNav framework for target-adaptive search over functional regio",
+   "authors": [
+    "Kaibo Jin",
+    "Yun Pei",
+    "Minghang Zhu",
+    "Yuxin Guo"
+   ],
+   "link": "https://huggingface.co/papers/2612.18237",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-17T00:00",
+   "title_ar": "SAFARI: بحث متكيف مع الهدف عبر المناطق الوظيفية للملاحة نحو الأهداف بدون تدريب مسبق",
+   "summary_ar": "تتطلب الملاحة نحو هدف محدد من الوكيل العثور على غرض مستهدف في بيئة غير معروفة. تُوجِّه الطرق الحالية ذات التخصيص الصفري الاستكشاف نحو المناطق غير المستكشفة، بينما يُطبَّق تحسين زاوية الرؤية عادةً فقط بعد رصد المرشح المستهدف."
   }
  ],
  "n": 6
