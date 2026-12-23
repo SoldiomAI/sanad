@@ -1,108 +1,105 @@
 {
- "updated": "2026-12-22T17:26+00:00",
+ "updated": "2026-12-23T09:37+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.24815",
-   "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
-   "abstract": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy quality at the cost of speed. In their standard form, however, both axes meet the same bottleneck: only the partially unmasked sequence passes from one denoising step to the next, while the final hidden states and predictions at the positions that stay masked, and the state of the ",
+   "id": "2612.30107",
+   "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+   "abstract": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For K candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and n observations per model. The reference loss has a bo",
    "authors": [
-    "Emmanouil Angelis",
-    "Tobias Höppe",
-    "Vincent Pauline",
-    "Kalyan Varma Nadimpalli"
+    "Tenghan Zhong"
    ],
-   "link": "https://huggingface.co/papers/2612.24815",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-15T00:00",
-   "title_ar": "لا تُعِد تشغيل الحلقة: نقل الحالة في نماذج اللغة التكثيفية الحلقية",
-   "summary_ar": "تجمع نماذج اللغة التكثيفية الحلقية بين التكثيف المُقنَّع، الذي يكشف التسلسل عبر خطوات إزالة تشويش متعددة، ومحولات الحلقات التي تطبق كتلة الطبقات نفسها عدة مرات. وهي تتكرر عبر محورين: خطوات إزالة التشويش وتكرارات الحلقة داخل كل خطوة."
-  },
-  {
-   "id": "2612.35519",
-   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-   "abstract": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unifie",
-   "authors": [
-    "Jingbo Zhou",
-    "Huan Ma",
-    "Xinjiang Lu",
-    "Yihao Lv"
-   ],
-   "link": "https://huggingface.co/papers/2612.35519",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-21T00:00",
-   "title_ar": "أوميغا لوب: نحو تكرار حلقي عميق وقابل للتوسع في نماذج اللغة",
-   "summary_ar": "تزيد محولات الحلقات من العمق الفعلي لنماذج اللغة الكبيرة دون إضافة معلمات جديدة. ورغم النتائج الواعدة للأعمال السابقة، لم يثبت عمق الحلقة (أي عدد التكرارات) بعدُ أنه محور توسيع موثوق وفعال لنماذج اللغة الكبيرة."
-  },
-  {
-   "id": "2612.35428",
-   "title": "Intellect-4",
-   "abstract": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it ope",
-   "authors": [
-    "Prime Intellect Team",
-    "Konstantin Ntounas",
-    "Mika Senghaas",
-    "Daniel Auras"
-   ],
-   "link": "https://huggingface.co/papers/2612.35428",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-21T00:00",
-   "title_ar": "إنتلكت-4",
-   "summary_ar": "تعتمد جودة تعامل النماذج مفتوحة الأوزان مع المهام الوكيلة طويلة الأمد على التصميم المشترك لبيانات ما بعد التدريب، والبيئات، وهياكل الوكلاء، وبنية التعلم المعزز التحتية. يقدّم العمل نموذج INTELLECT-4، وهو نموذج خبير مدمج (MoE) يضم 284 مليار معلمة خضع لما بعد التدريب انطلاقاً من DeepSeek-V4-Flash-Base."
-  },
-  {
-   "id": "2612.33998",
-   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-   "abstract": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the ru",
-   "authors": [
-    "Runyang Xia",
-    "Ziyi Zhang",
-    "Zihan Zhang",
-    "Linan Yue"
-   ],
-   "link": "https://huggingface.co/papers/2612.33998",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-21T00:00",
-   "title_ar": "حيث يلتقي الفكر بالعالم: تشريح هياكل تشغيل الوكلاء المجسَّدين",
-   "summary_ar": "وسّعت النماذج التأسيسية، كالنصوص والرؤية والحركة ونماذج الفعل-العالم، قدرات الأنظمة الروبوتية بشكل كبير. ومع ذلك، يعتمد تحويل تنبؤات النماذج الشرطية إلى تشغيل فيزيائي موثوق على نظام التشغيل المحيط بها."
-  },
-  {
-   "id": "2612.29217",
-   "title": "Large language models tailor political information to users' stated and inferred beliefs",
-   "abstract": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the many claims a model can include in its responses, we measure how often each claim appears across groups of responses (about 54.9 million checks in total) and test whether this depends on the user's political ideology, across six LLMs. We find that models more often sample politically congenial claims,",
-   "authors": [
-    "Mostafa Miandari Hossein",
-    "Victoria Oldemburgo de Mello",
-    "Jay J. Van Bavel",
-    "Michael Inzlicht"
-   ],
-   "link": "https://huggingface.co/papers/2612.29217",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T00:00",
-   "title_ar": "نماذج اللغة الكبيرة تفصّل المعلومات السياسية وفقاً لمعتقدات المستخدمين المصرّح بها والمستنتجة",
-   "summary_ar": "مع استبدال محركات البحث بنماذج اللغة الكبيرة كبوابات للمعلومات، باتت هذه النماذج تشكل على نحو متزايد نوعية الحقائق التي يتلقاها الناس. يقيّم البحث هذه النماذج كغرف صدى محتملة توفر حقائق وآراء تتوافق مع توجهات المستخدمين."
-  },
-  {
-   "id": "2612.30011",
-   "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
-   "abstract": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capaci",
-   "authors": [
-    "Guoxi Huang",
-    "Ge Gao",
-    "Zipeng Qi",
-    "Haoran Wang"
-   ],
-   "link": "https://huggingface.co/papers/2612.30011",
+   "link": "https://huggingface.co/papers/2612.30107",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-18T00:00",
-   "title_ar": "فلاش فور دي جي إس: ترشيش غاوسي رباعي الأبعاد سريع ومدمج لتصيير المشاهد الديناميكية",
-   "summary_ar": "قد يكون التقاط المظهر المعتمد على زاوية الرؤية والزمن مكلفاً في نماذج غاوس الصريحة عند منح كل عنصر أساساً زاويّاً وزمنياً كاملاً. ونظراً لتفاوت إسهام عناصر غاوس واختلاف احتياجاتها للتغير الزاوي والزمني، يؤدي التوزيع المتساوي إلى هدر الموارد."
+   "title_ar": "عندما تمنع المدخلات المشتركة الذيول الثقيلة من إبطاء اختيار النماذج: فصل المينيماكس",
+   "summary_ar": "قد يتطلب الاختيار بين نماذج ذات أداء متقارب تقييمات عديدة، لا سيما عندما تؤثر الخسائر الكبيرة النادرة على ترتيبها. تدرس الورقة كيف يغير تقييم النماذج على مدخلات مشتركة المعدل الأمثل للاختيار عبر العجز المتوقع، وهو متوسط الخسارة عبر نسبة مئوية ثابتة من الذيل العلوي."
+  },
+  {
+   "id": "2612.37516",
+   "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+   "abstract": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episode",
+   "authors": [
+    "Xingwu Zhang",
+    "Jingyi Zhang",
+    "Yuxi Wei",
+    "Fan Feng"
+   ],
+   "link": "https://huggingface.co/papers/2612.37516",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-22T00:00",
+   "title_ar": "RUA-Arena: قياس التحسين الذاتي التكراري للوكلاء المعتمدين على الروبوت",
+   "summary_ar": "يربط الوكلاء المعتمدون على الروبوت النموذج التأسيسي بأطر برمجية من التعليمات والمهارات والذاكرة، مما يتيح التحسين الذاتي التكراري عبر التجربة والخطأ الفيزيائيين. تقارن معايير الروبوتات الحالية النماذج أساساً ضمن إطار ثابت واحد أو تفحص التحسين الذاتي داخل نظام مفرد."
+  },
+  {
+   "id": "2612.30616",
+   "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+   "abstract": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, identifying omissions, inaccurate descriptions, and unsupported claims; it evaluates what agents write, not their internal states. Across four models, errors vary by model and change type; even explicitly reported changes are sometimes misdescribed. To t",
+   "authors": [
+    "Jin Nakamura",
+    "Naoki Takahashi",
+    "Yoshihide Sawada",
+    "Fumiya Uchiyama"
+   ],
+   "link": "https://huggingface.co/papers/2612.30616",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-18T00:00",
+   "title_ar": "THIRD-ARC: تشخيص الاختناقات الإدراكية لوكلاء النماذج اللغوية الكبيرة في الألعاب التفاعلية ذات القواعد المجهولة",
+   "summary_ar": "تقدم الورقة THIRD-ARC، وهو إطار لتقييم إدراك وكلاء النماذج اللغوية الكبيرة عبر تقارير اختيار أفعالهم، باستخدام ملاحظات شبكية رقمية نصية في ARC-AGI-3 كمعيار لألعاب تفاعلية بقواعد وعناصر تحكم وأهداف مجهولة. يعمل الإطار على تصنيف تغيرات الشاشة تلقائياً واستخدام نموذج لغوي كبير."
+  },
+  {
+   "id": "2612.36561",
+   "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+   "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each resp",
+   "authors": [
+    "Yifan Lu",
+    "Haolin Yang",
+    "Ziyun Zou",
+    "Adinath Madhavrao Dukre"
+   ],
+   "link": "https://huggingface.co/papers/2612.36561",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-22T00:00",
+   "title_ar": "MedTrace: بيانات قابلة للتحقق خطوة بخطوة وتعلم تعزيزي للاستدلال بالصور الطبية",
+   "summary_ar": "طوّر التعلم التعزيزي بمكافآت قابلة للتحقق النماذج البصرية اللغوية الطبية، غير أن الإشراف المقتصر على النتيجة يترك الاستدلال البصري الوسيط دون تحقق. يتطلب التشخيص الموثوق مساراً سريرياً دقيقاً قبل التوصل إلى استنتاج."
+  },
+  {
+   "id": "2612.36271",
+   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+   "abstract": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. In constrast, we find that a desirable kernel that aggregates LR features by semantic coherence is a",
+   "authors": [
+    "MinKyu Lee",
+    "Eunseo Koh",
+    "Kangmin Seo",
+    "Hyun-Cheol Kim"
+   ],
+   "link": "https://huggingface.co/papers/2612.36271",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-22T00:00",
+   "title_ar": "RwR: إعادة بناء ميزات عالية الدقة دون خسارة إعادة البناء",
+   "summary_ar": "تستعيد رافعات الدقة الشاملة للميزات ميزات عالية الدقة من نماذج الرؤية التأسيسية عبر تجميع الميزات منخفضة الدقة بنواة متوقعة. تحدد النواة وحدها كيفية تجميع الميزات منخفضة الدقة، مما يجعلها مكوناً رئيسياً في النماذج الشاملة."
+  },
+  {
+   "id": "2612.34425",
+   "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+   "abstract": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Me",
+   "authors": [
+    "Yifan Song",
+    "Zhicheng Yang",
+    "Yihong Luo",
+    "Jing Tang"
+   ],
+   "link": "https://huggingface.co/papers/2612.34425",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-21T00:00",
+   "title_ar": "تعزيز وكلاء البحث المعتمدين على الذاكرة عبر إسناد الفضل للحالات المحتفظ بها",
+   "summary_ar": "يضغط وكلاء البحث المعتمدون على الذاكرة تواريخ التفاعل في ذواكر مدمجة، مما يحد من نمو السياق أثناء البحث متعدد الجولات. مع ذلك، قد تُحذف الأدلة المفيدة أو تُشوّه أثناء تحديثات الذاكرة، لذا فإن الاسترجاع الناجح وحده لا يضمن قدرة الجولات اللاحقة على استخدامه."
   }
  ],
  "n": 6
