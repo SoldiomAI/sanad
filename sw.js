@@ -1,15 +1,13 @@
-const CACHE_NAME = 'kcg-esnad-pulse-v5-pwa-v12';
+const CACHE_NAME = 'kcg-esnad-pulse-v5-pwa-v16';
 const CORE_ASSETS = [
-  '/extensions/kcg-esnad-pulse/dashboard.html',
-  '/extensions/kcg-esnad-pulse/app.html',
-  '/extensions/kcg-esnad-pulse/manifest.webmanifest',
-  '/extensions/kcg-esnad-pulse/icon.svg',
-  '/extensions/kcg-esnad-pulse/live_state.json'
+  '/esnad',
+  '/esnad.webmanifest',
+  '/icon.svg'
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME).then((cache) => Promise.allSettled(CORE_ASSETS.map((u) => cache.add(u)))).then(() => self.skipWaiting())
   );
 });
 
@@ -25,7 +23,7 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   if (event.request.url.includes('/sidecar/')) {
     event.respondWith(
-      fetch(event.request).catch(() => caches.match('/extensions/kcg-esnad-pulse/live_state.json'))
+      fetch(event.request).catch(() => caches.match('/daily/live_state.json'))
     );
     return;
   }
@@ -40,9 +38,9 @@ self.addEventListener('fetch', (event) => {
 
 self.addEventListener('push', (event) => {
   let payload = {
-    title: '🚨 إنذار سيادي عاجل (FLASH) · KCG Pulse-Ω',
-    body: 'تم رصد حدث استخباراتي جديد عبر شبكة المليون مصدر.',
-    url: '/extensions/kcg-esnad-pulse/dashboard.html'
+    title: '🚨 FIRST ALERT · ESNAD Instant Intelligence',
+    body: 'New critical early-signal alert detected matching your watch profile.',
+    url: '/esnad'
   };
   if (event.data) {
     try { payload = Object.assign(payload, event.data.json()); }
@@ -51,13 +49,31 @@ self.addEventListener('push', (event) => {
   event.waitUntil(
     self.registration.showNotification(payload.title, {
       body: payload.body,
-      icon: '/extensions/kcg-esnad-pulse/icon.svg',
-      badge: '/extensions/kcg-esnad-pulse/icon.svg',
-      tag: 'kcg-pulse-alert',
+      icon: '/icons/icon-192.png',
+      badge: '/icons/icon-192.png',
+      tag: payload.tag || ('esnad-push-' + Date.now()),
       renotify: true,
-      data: { url: payload.url }
+      vibrate: [200, 100, 200, 100, 300],
+      data: { url: payload.url || '/esnad' }
     })
   );
+});
+
+self.addEventListener('message', (event) => {
+  const msg = event.data || {};
+  if (msg.type === 'SHOW_USER_NOTIFICATION') {
+    event.waitUntil(
+      self.registration.showNotification(msg.title || '🚨 FIRST ALERT · Custom Rule Match', {
+        body: msg.body || 'New early signal matched your personal alert rule.',
+        icon: '/icons/icon-192.png',
+        badge: '/icons/icon-192.png',
+        tag: msg.tag || ('esnad-user-' + Date.now()),
+        renotify: true,
+        vibrate: [200, 100, 200],
+        data: { url: msg.url || '/esnad', alertId: msg.alertId || '' }
+      })
+    );
+  }
 });
 
 self.addEventListener('pushsubscriptionchange', (event) => {
@@ -77,11 +93,11 @@ self.addEventListener('pushsubscriptionchange', (event) => {
 
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
-  const targetUrl = (event.notification.data && event.notification.data.url) || '/extensions/kcg-esnad-pulse/dashboard.html';
+  const targetUrl = (event.notification.data && event.notification.data.url) || '/esnad';
   event.waitUntil(
     clients.matchAll({ type: 'window', includeUncontrolled: true }).then((winList) => {
       for (const client of winList) {
-        if (client.url.includes('/kcg-esnad-pulse/') && 'focus' in client) return client.focus();
+        if ((client.url.includes('/esnad') || client.url.includes('/kcg-esnad-pulse/')) && 'focus' in client) return client.focus();
       }
       if (clients.openWindow) return clients.openWindow(targetUrl);
     })
