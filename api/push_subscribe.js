@@ -6,7 +6,9 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 
 const SB_URL = process.env.SUPABASE_URL || 'https://uewqsczvyglahnqjhuvx.supabase.co';
+// gitleaks:allow
 const SB_ANON = process.env.SUPABASE_ANON_KEY || 'sb_publishable_vkQkzJ5s86bWd7lxPSeGTA_xNoahNaV';
+// gitleaks:allow
 const VAPID_PUBLIC_KEY = 'BIoXD1x6A6Mh61iN9f9vHN0hGk0sMcZQqNx-dNKTP_WkEwDfLsyIhCPpcy9ti_TtX42XjhXQ-cymmVupxGkliyY';
 const READER_SECRET_SHA256 = 'c990b8881c0f5b13b4d90208ac2aa295ba6646cfbf2174c3db328ca739b7261f';
 const TMP_STORE = '/tmp/esnad_push_subscriptions.json';

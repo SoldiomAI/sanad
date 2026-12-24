@@ -1,0 +1,12 @@
+title = "SANAD / ESNAD Gitleaks Configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Public Web Push VAPID public key, public Supabase publishable anon key, and SHA-256 hash of reader secret"
+regexes = [
+  '''BIoXD1x6A6Mh61iN9f9vHN0hGk0sMcZQqNx-dNKTP_WkEwDfLsyIhCPpcy9ti_TtX42XjhXQ-cymmVupxGkliyY''',
+  '''sb_publishable_vkQkzJ5s86bWd7lxPSeGTA_xNoahNaV''',
+  '''c990b8881c0f5b13b4d90208ac2aa295ba6646cfbf2174c3db328ca739b7261f'''
+]

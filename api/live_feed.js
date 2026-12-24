@@ -209,9 +209,13 @@ export default async function handler(req, res) {
       return tb - ta;
     });
 
+    const newestItemUtc = merged.length ? (merged[0].timestamp || merged[0].timestamp_utc || null) : null;
+
     return res.status(200).json({
       ok: true,
-      updated_utc: new Date().toISOString(),
+      updated_utc: newestItemUtc || new Date().toISOString(),
+      ingested_utc: new Date().toISOString(),
+      newest_item_utc: newestItemUtc,
       live_harvested_count: enrichedLive.length,
       total_alerts: merged.length,
       alerts: merged.slice(0, 115)
