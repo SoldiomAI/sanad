@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kcg-esnad-pulse-v5-pwa-v17';
+const CACHE_NAME = 'kcg-esnad-pulse-v5-pwa-v18';
 const RULES_CACHE_KEY = '/__esnad_user_push_rules__';
 const CORE_ASSETS = [
   '/esnad',
@@ -40,10 +40,9 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
-  if (event.request.url.includes('/sidecar/')) {
-    event.respondWith(
-      fetch(event.request).catch(() => caches.match('/daily/live_state.json'))
-    );
+  const u = event.request.url;
+  if (u.includes('/api/live_feed') || u.includes('live_state.json') || u.includes('news.json')) {
+    event.respondWith(fetch(event.request, { cache: 'no-store' }).catch(() => caches.match(event.request)));
     return;
   }
   event.respondWith(

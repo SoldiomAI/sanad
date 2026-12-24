@@ -204,6 +204,42 @@
           "value": "public, max-age=86400, stale-while-revalidate=604800"
         }
       ]
+    },
+    {
+      "source": "/esnad",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, no-cache, must-revalidate, max-age=0, s-maxage=0"
+        }
+      ]
+    },
+    {
+      "source": "/esnad.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, no-cache, must-revalidate, max-age=0, s-maxage=0"
+        }
+      ]
+    },
+    {
+      "source": "/daily/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, no-cache, must-revalidate, max-age=0, s-maxage=0"
+        }
+      ]
+    },
+    {
+      "source": "/api/live_feed",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, no-cache, must-revalidate, max-age=0, s-maxage=0"
+        }
+      ]
     }
   ]
 }

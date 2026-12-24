@@ -121,7 +121,7 @@ async function scrapeTelegramChannel(ch) {
 
 export default async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Cache-Control", "s-maxage=30, stale-while-revalidate=60");
+  res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, max-age=0");
 
   try {
     // 1. Fetch base state from sanad-data GitHub + scrape live Telegram channels in parallel
