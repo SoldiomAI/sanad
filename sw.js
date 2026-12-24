@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kcg-esnad-pulse-v5-pwa-v18';
+const CACHE_NAME = 'kcg-esnad-pulse-v5-pwa-v19';
 const RULES_CACHE_KEY = '/__esnad_user_push_rules__';
 const CORE_ASSETS = [
   '/esnad',
@@ -6,13 +6,72 @@ const CORE_ASSETS = [
   '/icon.svg'
 ];
 
+const ARABIC_DIGITS_SRC = '٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹';
+const ARABIC_DIGITS_DST = '01234567890123456789';
+
+function normalizePushTextSw(text) {
+  if (!text) return '';
+  let s = String(text).normalize('NFKC');
+  s = s.replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, '');
+  s = s.replace(/[\u064b-\u065f\u0670\u0640]/g, '');
+  let out = '';
+  for (let i = 0; i < s.length; i++) {
+    const idx = ARABIC_DIGITS_SRC.indexOf(s[i]);
+    out += idx !== -1 ? ARABIC_DIGITS_DST[idx] : s[i];
+  }
+  return out
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function escapeRegExpSw(s) {
+  return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function matchKeywordBoundarySw(text, rawKw) {
+  const normText = normalizePushTextSw(text);
+  const normKw = normalizePushTextSw(rawKw);
+  if (!normText || normKw.length < 2) return false;
+  const tokens = normKw.split(' ').filter(Boolean);
+  if (!tokens.length) return false;
+  const isAr = /[\u0600-\u06ff]/.test(normKw);
+  let bodyPat = '';
+  if (isAr) {
+    const first = tokens[0];
+    const bare = (first.startsWith('ال') && first.length >= 4) ? first.slice(2) : first;
+    const stemAlts = first === bare ? escapeRegExpSw(first) : `(?:${escapeRegExpSw(first)}|${escapeRegExpSw(bare)})`;
+    const procPat = '(?:وبال|فبال|وكال|فكال|ولل|فلل|وال|بال|كال|فال|لل|ال|و|ف|ب|ل|ك)?';
+    if (tokens.length === 1) {
+      bodyPat = `${procPat}${stemAlts}`;
+    } else {
+      const rest = tokens.slice(1).map(escapeRegExpSw).join('\\s+');
+      bodyPat = `${procPat}${stemAlts}\\s+${rest}`;
+    }
+  } else {
+    bodyPat = tokens.map(escapeRegExpSw).join('\\s+');
+  }
+  try {
+    const re = new RegExp(`(?<![\\p{L}\\p{N}_])${bodyPat}(?![\\p{L}\\p{N}_])`, 'u');
+    return re.test(normText);
+  } catch (_e) {
+    return (' ' + normText + ' ').includes(' ' + normKw + ' ');
+  }
+}
+
+self.normalizePushTextSw = normalizePushTextSw;
+self.matchKeywordBoundarySw = matchKeywordBoundarySw;
+
 async function getSavedPushRules() {
   try {
     const cache = await caches.open(CACHE_NAME);
     const res = await cache.match(RULES_CACHE_KEY);
     if (res) return await res.json();
   } catch (e) {}
-  return { keywords: [], match_mode: 'keyword_or_flash' };
+  return { keywords: [], match_mode: 'keywords_only', flash_opt_in: false };
 }
 
 async function savePushRulesInSw(rules) {
@@ -57,8 +116,8 @@ self.addEventListener('fetch', (event) => {
 self.addEventListener('push', (event) => {
   event.waitUntil((async () => {
     let payload = {
-      title: '🚨 FIRST ALERT · ESNAD Instant Intelligence',
-      body: 'New critical early-signal alert detected matching your watch profile.',
+      title: '🎯 تنبيه فوري · ESNAD Instant Intelligence',
+      body: '',
       url: '/esnad'
     };
     if (event.data) {
@@ -66,13 +125,29 @@ self.addEventListener('push', (event) => {
       catch (e) { payload.body = event.data.text(); }
     }
     const rules = await getSavedPushRules();
-    const kws = Array.isArray(rules.keywords) ? rules.keywords : [];
-    const hay = ((payload.title || '') + ' ' + (payload.body || '')).toLowerCase();
-    for (const kw of kws) {
-      if (kw && hay.includes(String(kw).toLowerCase())) {
-        payload.title = '🎯 تنبيه كلمة مفتاحية [' + kw + '] · ESNAD';
-        break;
+    const kws = Array.isArray(rules.keywords) ? rules.keywords.filter(Boolean) : [];
+    const flashOptIn = Boolean(rules.flash_opt_in);
+    const isTestTag = String(payload.tag || '').startsWith('esnad-real-push-') || String(payload.tag || '').startsWith('esnad-test-');
+
+    let matchedKw = payload.matched_keyword || '';
+    const primaryText = (payload.title || '') + ' ' + (payload.body || '') + ' ' + (payload.evidence_quote || '');
+
+    if (!isTestTag && kws.length > 0) {
+      let verifiedOnDevice = false;
+      for (const kw of kws) {
+        if ((matchedKw && normalizePushTextSw(matchedKw) === normalizePushTextSw(kw)) || matchKeywordBoundarySw(primaryText, kw)) {
+          matchedKw = kw;
+          verifiedOnDevice = true;
+          break;
+        }
       }
+      if (!verifiedOnDevice && !flashOptIn) {
+        return;
+      }
+    }
+
+    if (matchedKw) {
+      payload.title = '🎯 تنبيه كلمة مفتاحية [' + matchedKw + '] · ESNAD';
     }
     await self.registration.showNotification(payload.title, {
       body: payload.body,
@@ -81,7 +156,7 @@ self.addEventListener('push', (event) => {
       tag: payload.tag || ('esnad-push-' + Date.now()),
       renotify: true,
       vibrate: [200, 100, 200, 100, 300],
-      data: { url: payload.url || '/esnad' }
+      data: { url: payload.url || '/esnad', receiptId: payload.receipt_id || '', matchedKeyword: matchedKw }
     });
   })());
 });
