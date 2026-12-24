@@ -1,102 +1,100 @@
 {
- "updated": "2026-12-23T22:04+00:00",
+ "updated": "2026-12-24T17:04+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.35528",
-   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-   "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down",
+   "id": "2612.37874",
+   "title": "Neural Cellular Automata for Combinatorial Optimization",
+   "abstract": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we inv",
    "authors": [
-    "Alexander Pondaven",
-    "Jenny Seidenschwarz",
-    "Sirish Srinivasan",
-    "Philip Torr"
+    "Idriss Malek",
+    "Abdessalam Ed-dib"
    ],
-   "link": "https://huggingface.co/papers/2612.35528",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-21T00:00",
-   "title_ar": "أطلس: ذاكرة مكانية مستمرة لتوليد العوالم المرتكزة على الخرائط",
-   "summary_ar": "تتيح التطورات الأخيرة في نمذجة عوالم الفيديو استكشاف البيئات المُولَّدة بصورة تفاعلية. ومع ذلك، تواجه هذه النماذج صعوبة في الحفاظ على ذاكرة متسقة للعالم، حيث تُولِّد عالمًا مختلفًا عند العودة إلى منطقة استُكشفت سابقًا."
-  },
-  {
-   "id": "2612.23584",
-   "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
-   "abstract": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gate",
-   "authors": [
-    "Brandon Hsu"
-   ],
-   "link": "https://huggingface.co/papers/2612.23584",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-20T00:00",
-   "title_ar": "بيرسيبترون متعدد الطبقات ذو بوابات هو خليط من خبراء من الرتبة الأولى",
-   "summary_ar": "يوضح البحث أن البيرسيبترونات متعددة الطبقات ذات البوابات وطبقات خليط الخبراء ترتبطان ارتباطًا أوثق مما هو معروف، إذ تُعد الأولى حالة خاصة من الأخيرة. وعلى وجه التحديد، فإن البيرسيبترون ذو العرض الخفي m يكافئ وظيفيًا خليط خبراء."
-  },
-  {
-   "id": "2612.32866",
-   "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
-   "abstract": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage",
-   "authors": [
-    "Lngel Kyo"
-   ],
-   "link": "https://huggingface.co/papers/2612.32866",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-20T00:00",
-   "title_ar": "ZipSRAdamW: مُحسِّن AdamW رباعي البتات بدون نسخة رئيسية عبر حماية Emb32/LN32 والتقريب العشوائي في فضاء المكيِّف الخالي من القسمة على الصفر ونوى Triton مدمجة أحادية التمرير",
-   "summary_ar": "تُقلِّص معظم مُحسِّنات AdamW رباعية البتات حالات المُحسِّن مع الاحتفاظ بنسخة رئيسية بدقة FP32 بحجم 4.0 بايت/معلمة، مما يُبقي الذاكرة الدائمة مرتفعة. يقدم البحث ZipSRAdamW، وهو مُحسِّن مكتوب بلغتَي Python وTriton يحذف النسخة الرئيسية ذات دقة FP32."
-  },
-  {
-   "id": "2612.37697",
-   "title": "VoxWM: A Self-Evolving Voxel World Model",
-   "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via di",
-   "authors": [
-    "Xingjian Tian",
-    "Zhehan Tan",
-    "Hongyi Chen",
-    "Guohuan Xie"
-   ],
-   "link": "https://huggingface.co/papers/2612.37697",
+   "link": "https://huggingface.co/papers/2612.37874",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-22T00:00",
-   "title_ar": "VoxWM: نموذج عالم فوكسل ذاتي التطور",
-   "summary_ar": "تواجه نماذج العوالم التفاعلية صعوبة في الجمع بين الاستمرارية المكانية غير المحدودة والتحرير الدقيق والديناميكيات الذاتية والملاحظة الخالية من الانجراف؛ نظراً لتشابك الذاكرة والفيزياء والمظهر في مسارات العمل الحالية. ولحل ذلك، يُقدِّم البحث نموذج VoxWM."
+   "title_ar": "الأوتوماتا الخلوية العصبية للتحسين التوافقي",
+   "summary_ar": "تعتمد الأساليب الحدسية الشائعة لحل مشكلات التحسين التوافقي على الرسوم البيانية، مثل الانحدار الجشع والتلدين المحاكى وأخذ العينات المستند إلى لانجفان، غالبًا على طرق البحث المحلي وأخذ العينات. تستخدم هذه الطرق قواعد مصممة يدويًا لاستكشاف فضاء الحلول الممكنة، وذلك على النقيض من الطرق العصبية."
   },
   {
-   "id": "2612.29375",
-   "title": "WAMology: What Matters in World Action Modeling",
-   "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint v",
+   "id": "2612.35372",
+   "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+   "abstract": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretrain dense synchronization across image regions. A query-based decoder then enables end-to-end speake",
    "authors": [
-    "Elie Aljalbout",
-    "Moritz Reuss",
-    "Alperen Degirmenci",
-    "Jenai Xuning Yang"
+    "Zhongrui Gui",
+    "Junyu Xie",
+    "Tengda Han",
+    "Weidi Xie"
    ],
-   "link": "https://huggingface.co/papers/2612.29375",
+   "link": "https://huggingface.co/papers/2612.35372",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T18:47",
-   "title_ar": "علم WAM: ما يهم في نمذجة أفعال العالم",
-   "summary_ar": "تتنبأ نماذج أفعال العالم (WAMs) بالفيديو المستقبلي والأفعال معاً، وتعتمد عادةً على نماذج الفيديو المشروطة باللغة لإنتاج سياسات روبوتية عامة. ونظراً لتكلفتها العالية في التدريب، لا تزال خيارات تصميمها العديدة غير مدروسة بشكل كافٍ وغالباً ما تتوارثها النماذج الجديدة."
+   "published": "2026-12-21T00:00",
+   "title_ar": "OmniSpeak: تأصيل شامل للمتحدث يحدد مَن وأين ومتى في البيئات الطبيعية",
+   "summary_ar": "يحدد كشف المتحدث النشط نشاط التحدث من مسارات الوجوه المستخرجة مسبقًا، بينما يحدد تحديد موقع المتحدث النشط موقعه بالإضافة إلى ذلك عبر مسار متتابع من الكشف والتتبع والتصنيف. نقدم OmniSpeak، وهو إطار عمل موحد يحدد بشكل مشترك موقع المتحدثين المرئيين."
   },
   {
-   "id": "2612.18237",
-   "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
-   "abstract": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation, we propose SAFARI, a zero-shot ObjectNav framework for target-adaptive search over functional regio",
+   "id": "2612.28568",
+   "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+   "abstract": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83% to",
    "authors": [
-    "Kaibo Jin",
-    "Yun Pei",
-    "Minghang Zhu",
-    "Yuxin Guo"
+    "Keisuke Watanabe"
    ],
-   "link": "https://huggingface.co/papers/2612.18237",
+   "link": "https://huggingface.co/papers/2612.28568",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-17T00:00",
-   "title_ar": "SAFARI: بحث متكيف مع الهدف عبر المناطق الوظيفية للملاحة نحو الأهداف بدون تدريب مسبق",
-   "summary_ar": "تتطلب الملاحة نحو هدف محدد من الوكيل العثور على غرض مستهدف في بيئة غير معروفة. تُوجِّه الطرق الحالية ذات التخصيص الصفري الاستكشاف نحو المناطق غير المستكشفة، بينما يُطبَّق تحسين زاوية الرؤية عادةً فقط بعد رصد المرشح المستهدف."
+   "title_ar": "ماذا تثبت علامة utm_source=chatgpt.com في الزيارة؟ قياسات على موقع واحد، ديسمبر 2026",
+   "summary_ar": "تعتبر المصادر العامة علامة العنوان utm_source=chatgpt.com في الزيارة دلالة على استخدام شات جي بي تي للصفحة كمصدر، أو دليلاً على أن الرابط جاء من إجابته. اختبرنا ما إذا كان شات جي بي تي يضيف العلامة إلى الروابط التي يعرضها في ظل شروط محددة مسبقًا، وذلك باستخدام نقرات أجريناها بأنفسنا."
+  },
+  {
+   "id": "2612.38888",
+   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+   "abstract": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Usi",
+   "authors": [
+    "Thomas De Min",
+    "Dawid J. Kopiczko",
+    "Stéphane Lathuilière",
+    "Elisa Ricci"
+   ],
+   "link": "https://huggingface.co/papers/2612.38888",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-23T00:00",
+   "title_ar": "هل نسي نموذجك اللغوي الكبير حقًا؟ قياس الاسترجاع الواقعي أثناء مرحلة ما بعد تدريب النماذج اللغوية الكبيرة",
+   "summary_ar": "تُشكّل مرحلة ما بعد التدريب سلوك النماذج اللغوية الكبيرة، مثل مواءمتها مع تفضيلات المستخدمين وزيادة الحوسبة وقت الاختبار عبر مسارات تفكير طويلة. ورغم أن ما بعد التدريب نادرًا ما يعلم النماذج حقائق جديدة عن العالم، إلا أنه قد يؤدي إلى نسيان المعرفة الواقعية المكتسبة أثناء التدريب المسبق."
+  },
+  {
+   "id": "2612.36801",
+   "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+   "abstract": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement tra",
+   "authors": [
+    "Francesca Stefano",
+    "Francesco Zanichelli",
+    "Dietmar Jannach"
+   ],
+   "link": "https://huggingface.co/papers/2612.36801",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-22T00:00",
+   "title_ar": "B2B-Parts-Rec: مجموعة بيانات جديدة لدراسة مشكلات التوصية بين الشركات",
+   "summary_ar": "تهيمن معايير الشركات الموجهة للمستهلكين، مثل التجارة الإلكترونية وبث الوسائط، بالكامل تقريبًا على أبحاث أنظمة التوصية، ويعود ذلك جزئيًا إلى التوافر الواسع لمجموعات البيانات العامة في هذه المجالات. وبالمقارنة، يظل مجال الشركات الموجهة للشركات غير مستكشف إلى حد كبير."
+  },
+  {
+   "id": "2612.23287",
+   "title": "Meta-Learning Adaptations for Pretrained Language Models",
+   "abstract": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval 0.8 to 8.7). A linear classifier on features from the same layer reaches 77.8%, although it loses m",
+   "authors": [
+    "Mohammed Mazin",
+    "Mishal Muneer"
+   ],
+   "link": "https://huggingface.co/papers/2612.23287",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-14T00:00",
+   "title_ar": "تكييفات التعلم التعاقبي للنماذج اللغوية المدربة مسبقًا",
+   "summary_ar": "هل يستطيع النموذج اللغوي تعلم مهمة تصنيف من الأمثلة لمرة واحدة ثم تصنيف الحالات الجديدة دون إعادة قراءة تلك الأمثلة؟ نقوم بتدريب \"مُحدِّث الخبرة\"، وهو شبكة مكوّنة من 7.9 مليون معلَمة تتنبأ بكيفية تعديل كل مثال لطبقة واحدة من نموذج لغوي مجمّد، إلى جانب انحدار ريدج."
   }
  ],
  "n": 6
