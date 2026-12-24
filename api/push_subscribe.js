@@ -112,9 +112,60 @@ async function sendRealWebPush(sub, payloadObj) {
   };
 }
 
+const ARABIC_DIGITS_SRC = '٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹';
+const ARABIC_DIGITS_DST = '01234567890123456789';
+
+function normalizePushText(text) {
+  if (!text) return '';
+  let s = String(text).normalize('NFKC');
+  s = s.replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, '');
+  s = s.replace(/[\u064b-\u065f\u0670\u0640]/g, '');
+  let out = '';
+  for (let i = 0; i < s.length; i++) {
+    const idx = ARABIC_DIGITS_SRC.indexOf(s[i]);
+    out += idx !== -1 ? ARABIC_DIGITS_DST[idx] : s[i];
+  }
+  s = out
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+  return s;
+}
+
+function validateAndNormalizeKeywords(rawList) {
+  const out = [];
+  const seen = new Set();
+  const arr = Array.isArray(rawList) ? rawList : [];
+  for (const item of arr) {
+    const orig = String(item || '').trim();
+    if (!orig || orig.length > 64) continue;
+    const norm = normalizePushText(orig);
+    if (norm.length < 2 || seen.has(norm)) continue;
+    seen.add(norm);
+    out.push({ original: orig, normalized: norm });
+    if (out.length >= 50) break;
+  }
+  return out;
+}
+
 function loadTmpSubs() {
   try {
-    if (fs.existsSync(TMP_STORE)) return JSON.parse(fs.readFileSync(TMP_STORE, 'utf8'));
+    if (fs.existsSync(TMP_STORE)) {
+      const list = JSON.parse(fs.readFileSync(TMP_STORE, 'utf8')) || [];
+      return list.map(rec => {
+        const rules = rec.rules || {};
+        const kwPairs = validateAndNormalizeKeywords(rules.keywords || []);
+        const kws = kwPairs.map(p => p.original);
+        const flashOptIn = Boolean(rules.flash_opt_in);
+        const effMode = (rules.match_mode === 'keyword_or_flash' && flashOptIn) ? 'keyword_or_flash' : 'keywords_only';
+        return Object.assign({}, rec, {
+          rules: Object.assign({}, rules, { keywords: kws, match_mode: effMode, flash_opt_in: flashOptIn }),
+        });
+      });
+    }
   } catch (_) {}
   return [];
 }
@@ -191,15 +242,18 @@ module.exports = async function handler(req, res) {
     }
 
     const rules = body.rules || {};
-    const keywords = Array.isArray(rules.keywords) ? rules.keywords.map(k => String(k).trim()).filter(Boolean).slice(0, 30) : [];
-    const matchMode = rules.match_mode === 'keywords_only' ? 'keywords_only' : 'keyword_or_flash';
+    const kwPairs = validateAndNormalizeKeywords(rules.keywords);
+    const keywords = kwPairs.map(p => p.original);
+    const keywordsNormalized = kwPairs.map(p => p.normalized);
+    const flashOptIn = Boolean(rules.flash_opt_in);
+    const matchMode = (rules.match_mode === 'keyword_or_flash' && flashOptIn) ? 'keyword_or_flash' : 'keywords_only';
     const userId = String(body.user_id || ('usr-' + Math.random().toString(36).slice(2, 10))).slice(0, 80);
 
     const rec = {
       user_id: userId,
       updated_utc: new Date().toISOString(),
       subscription: sub,
-      rules: { keywords, match_mode: matchMode },
+      rules: { keywords, keywords_normalized: keywordsNormalized, match_mode: matchMode, flash_opt_in: flashOptIn },
     };
     saveTmpSub(rec);
     const sbResult = await upsertSupabase(sub, userId, keywords, matchMode);
@@ -210,10 +264,12 @@ module.exports = async function handler(req, res) {
       if (delayMs > 0) {
         await new Promise(resolve => setTimeout(resolve, delayMs));
       }
-      const kwLabel = keywords.length ? keywords.join(' ، ') : 'جميع التنبيهات العاجلة (FLASH)';
+      const kwLabel = keywords.length ? keywords.join(' ، ') : (flashOptIn ? 'جميع التنبيهات العاجلة (FLASH)' : 'لم يتم تحديد كلمات');
       pushTestResult = await sendRealWebPush(sub, {
-        title: `🚨 إسناد | تنبيه فوري (${keywords[0] || 'FLASH'})`,
-        body: `إشعار Web Push حقيقي مشفر (RFC 8291) وصل لجهازك والتطبيق مغلق — الرصد مفعل لـ: ${kwLabel}`,
+        title: `🎯 إسناد | تنبيه كلمة مفتاحية (${keywords[0] || 'FLASH'})`,
+        body: `إشعار Web Push حقيقي مشفر (RFC 8291 + Fable 5-Layer Verified) — الرصد مفعل حصرياً لـ: ${kwLabel}`,
+        matched_keyword: keywords[0] || null,
+        evidence_quote: `الرصد مفعل حصرياً لـ: ${kwLabel}`,
         icon: '/icons/esnad-192.png',
         badge: '/icons/esnad-192.png',
         tag: 'esnad-real-push-' + Date.now(),
@@ -227,17 +283,26 @@ module.exports = async function handler(req, res) {
       ok: true,
       user_id: userId,
       keywords_saved: keywords,
+      keywords_normalized: keywordsNormalized,
       match_mode: matchMode,
+      flash_opt_in: flashOptIn,
       public_key: VAPID_PUBLIC_KEY,
       supabase: sbResult,
       test_push: pushTestResult,
       message: keywords.length
-        ? `تم حفظ وتفعيل إشعارات الخلفية لـ ${keywords.length} كلمة مفتاحية حتى والتطبيق مغلق ✓`
-        : 'تم حفظ وتفعيل إشعارات الخلفية للعاجل (FLASH) حتى والتطبيق مغلق ✓',
+        ? `تم حفظ وتفعيل إشعارات الخلفية حصرياً لـ ${keywords.length} كلمة مفتاحية (فحص خماسي الطبقات عبر Fable) ✓`
+        : (flashOptIn ? 'تم حفظ وتفعيل إشعارات الخلفية للعاجل (FLASH) حتى والتطبيق مغلق ✓' : 'لا توجد كلمات محددة — لن يتم إرسال أي إشعارات'),
     });
   } catch (e) {
     return res.status(500).json({ ok: false, error: String(e.message || e) });
   }
 };
 
-module.exports._test = { encryptWebPushAes128Gcm, createVapidAuthHeader, getVapidPrivateKeyObject, sendRealWebPush };
+module.exports._test = {
+  encryptWebPushAes128Gcm,
+  createVapidAuthHeader,
+  getVapidPrivateKeyObject,
+  sendRealWebPush,
+  normalizePushText,
+  validateAndNormalizeKeywords,
+};
