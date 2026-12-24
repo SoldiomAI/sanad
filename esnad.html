@@ -623,7 +623,7 @@ function buildTabSubheader(tabName, count){
     <div class="tab-subbar">
       <div class="tsb-left"><span class="unread-dot"></span><span>Push Notifications · ${count} Live (${unreadCount} new)</span></div>
       <div style="display:flex;gap:6px;">
-        <div class="tsb-btn" id="btnPullLiveNow" style="background:rgba(52,211,153,.16);color:#34d399;border-color:rgba(52,211,153,.4);">🔄 PULL LIVE</div>
+        <div class="tsb-btn" id="liveAutoBadge" style="background:rgba(52,211,153,.14);color:#34d399;border-color:rgba(52,211,153,.35);cursor:default;pointer-events:none;">⚡ AUTO-LIVE · 10s</div>
         <div class="tsb-btn" id="btnMarkRead">MARK READ</div>
         <div class="tsb-btn" id="btnPushCfg">PUSH SETTINGS</div>
       </div>
@@ -1886,18 +1886,42 @@ function openPushSettingsModal(){
         await Notification.requestPermission();
       }
       if('serviceWorker' in navigator){
-        const reg = await navigator.serviceWorker.register('sw.js?v=17');
+        const reg = await navigator.serviceWorker.register('sw.js?v=18');
         await navigator.serviceWorker.ready;
         if(reg.active){
           reg.active.postMessage({
             type: 'SCHEDULE_BACKGROUND_TEST_PUSH',
-            delayMs: 4000,
+            delayMs: 4500,
             keyword: testKw,
             body: 'تم رصد خبر عاجل يحتوي على الكلمة المفتاحية (' + testKw + ') — وصلك الإشعار حتى والتطبيق مغلق ✓'
           });
         }
+        try {
+          let vapidKey = 'BIoXD1x6A6Mh61iN9f9vHN0hGk0sMcZQqNx-dNKTP_WkEwDfLsyIhCPpcy9ti_TtX42XjhXQ-cymmVupxGkliyY';
+          let keys = urlBase64ToUint8Array(vapidKey);
+          let sub = null;
+          try {
+            sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keys });
+          } catch(_e) {
+            sub = await reg.pushManager.getSubscription();
+          }
+          if(sub){
+            fetch('/api/push_subscribe', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                user_id: userProfile.userId,
+                subscription: sub.toJSON(),
+                rules: { keywords: kws, match_mode: matchMode },
+                send_test: true,
+                delay_ms: 4500
+              }),
+              keepalive: true
+            }).catch(()=>{});
+          }
+        } catch(_pe){}
       }
-      showToast('⏳ أُرسل اختبار الخلفية (4 ثوانٍ)', 'أغلق التطبيق أو اخرج للشاشة الرئيسية الآن — سيصلك إشعار الكلمة المفتاحية [' + testKw + '] خلال 4 ثوانٍ!', 'FLASH');
+      showToast('⏳ أُرسل إشعار Web Push حقيقي (4.5 ثوانٍ)', 'أغلق التطبيق أو اقفل شاشة جوالك الآن — سيصلك إشعار Web Push حقيقي للكلمة [' + testKw + '] والتطبيق مغلق!', 'FLASH');
       modal.remove();
     };
   }
@@ -1915,7 +1939,7 @@ async function performWebPushSubscription(keywordsList, matchMode){
       if(perm !== 'granted'){ showToast('Notifications', 'Permission not granted — allow notifications in browser settings.', 'ALERT'); return; }
     }
     if('serviceWorker' in navigator && 'PushManager' in window){
-      let reg = await navigator.serviceWorker.register('sw.js?v=17');
+      let reg = await navigator.serviceWorker.register('sw.js?v=18');
       await navigator.serviceWorker.ready;
       if(reg.active){
         reg.active.postMessage({ type: 'SAVE_USER_PUSH_RULES', rules: { keywords: kws, match_mode: mode } });
@@ -1971,43 +1995,50 @@ function urlBase64ToUint8Array(base64String){
 
 async function syncLiveState(showNotificationOnSuccess){
   try{
-    let res = null;
-    try { res = await fetch('/api/live_feed?t='+Date.now(), { cache: 'no-store' }); } catch(_e) {}
-    if(!res || !res.ok){
-      try { res = await fetch(API_BASE + '/state?t='+Date.now(), { cache: 'no-store' }); } catch(_e) {}
-    }
-    if(!res || !res.ok){
-      try { res = await fetch('/daily/live_state.json?'+Date.now(), { cache: 'no-store' }); } catch(_e) {}
-    }
-    if(!res || !res.ok){
-      try { res = await fetch('https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/live_state.json?'+Date.now(), { cache: 'no-store' }); } catch(_e) {}
-    }
-    if(!res || !res.ok){
-      try { res = await fetch('live_state.json?'+Date.now(), { cache: 'no-store' }); } catch(_e) {}
-    }
-    if(res && res.ok){
-      const data = await res.json();
-      if(data && data.alerts && data.alerts.length){
-        const seenIds = new Set();
-        const seenTitles = new Set();
-        const combined = [];
-        for(const item of [...data.alerts, ...(state.alerts || [])]){
-          const iid = item.id || '';
-          const tkey = (item.original_title || item.title_en || item.title || '').slice(0,45).toLowerCase();
-          if(seenIds.has(iid) || (tkey && seenTitles.has(tkey))) continue;
-          seenIds.add(iid);
-          if(tkey) seenTitles.add(tkey);
-          combined.push(item);
-        }
-        combined.sort((a, b) => {
-          const ta = Date.parse(a.timestamp || a.timestamp_utc || '') || 0;
-          const tb = Date.parse(b.timestamp || b.timestamp_utc || '') || 0;
-          return tb - ta;
-        });
-        state.alerts = combined.slice(0, 120);
-        if(data.sources_registry_summary) state.sources_registry_summary = data.sources_registry_summary;
-        if(data.early_signals) state.early_signals = data.early_signals;
+    const ts = Date.now();
+    const urls = [
+      '/api/live_feed?t=' + ts,
+      'https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/live_state.json?t=' + ts,
+      '/daily/live_state.json?t=' + ts
+    ];
+    const settled = await Promise.allSettled(
+      urls.map(u => fetch(u, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null))
+    );
+    const incomingAlerts = [];
+    let bestSummary = null;
+    let bestEarly = null;
+    let bestCoverage = null;
+    for(const s of settled){
+      const data = s.status === 'fulfilled' ? s.value : null;
+      if(!data) continue;
+      if(Array.isArray(data.alerts) && data.alerts.length){
+        incomingAlerts.push(...data.alerts);
       }
+      if(!bestSummary && data.sources_registry_summary) bestSummary = data.sources_registry_summary;
+      if(!bestEarly && data.early_signals) bestEarly = data.early_signals;
+      if(!bestCoverage && data.coverage) bestCoverage = data.coverage;
+    }
+    if(incomingAlerts.length){
+      const seenIds = new Set();
+      const seenTitles = new Set();
+      const combined = [];
+      for(const item of [...incomingAlerts, ...(state.alerts || [])]){
+        const iid = item.id || '';
+        const tkey = (item.original_title || item.title_en || item.title || '').slice(0,45).toLowerCase();
+        if(seenIds.has(iid) || (tkey && seenTitles.has(tkey))) continue;
+        seenIds.add(iid);
+        if(tkey) seenTitles.add(tkey);
+        combined.push(item);
+      }
+      combined.sort((a, b) => {
+        const ta = Date.parse(a.timestamp || a.timestamp_utc || '') || 0;
+        const tb = Date.parse(b.timestamp || b.timestamp_utc || '') || 0;
+        return tb - ta;
+      });
+      state.alerts = combined.slice(0, 140);
+      if(bestSummary) state.sources_registry_summary = bestSummary;
+      if(bestEarly) state.early_signals = bestEarly;
+      if(bestCoverage) state.coverage = bestCoverage;
     }
     // Also merge real-time SANAD news.json (Telegram + X + YouTube live feed) and enrich every item
     try {
@@ -2115,7 +2146,7 @@ function updateStatusTime(){
 setInterval(updateStatusTime, 30000);
 updateStatusTime();
 
-if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js?v=17').catch(()=>{}); }
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js?v=18').catch(()=>{}); }
 
 window.addEventListener('DOMContentLoaded',()=>{
   (state.alerts || []).forEach((a, i) => enrichAlertClient(a, i));
@@ -2126,6 +2157,7 @@ window.addEventListener('DOMContentLoaded',()=>{
   document.addEventListener('visibilitychange', ()=>{
     if(!document.hidden) syncLiveState(false);
   });
+  window.addEventListener('focus', ()=>{ syncLiveState(false); });
 });
 })();
 </script>
