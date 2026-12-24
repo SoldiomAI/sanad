@@ -26,6 +26,43 @@ function stripHtml(html) {
     .trim();
 }
 
+function truncateClean(str, maxLen = 220) {
+  const s = (str || "").trim();
+  if (s.length <= maxLen) return s;
+  const cut = s.slice(0, maxLen);
+  const lastSpace = cut.lastIndexOf(" ");
+  return (lastSpace > maxLen * 0.7 ? cut.slice(0, lastSpace) : cut) + "…";
+}
+
+function resolveGeoFromText(rawText, enText, defaultCh) {
+  const hay = `${rawText || ""} ${enText || ""}`.toLowerCase();
+  if (/kuwait|الكويت|كويت|کویت/.test(hay)) {
+    return { loc: "Kuwait City · Al Kuwayt", lat: 29.3759, lon: 47.9774, reg: "KUWAIT" };
+  }
+  if (/hormuz|هرمز|تنگه هرمز|نفتکش|oil tanker|persian gulf|arabian gulf|الخليج العربي|خلیج فارس/.test(hay)) {
+    return { loc: "Strait of Hormuz & Musandam", lat: 26.5667, lon: 56.2500, reg: "GULF" };
+  }
+  if (/saudi|riyadh|السعودية|الرياض|عربستان|uae|dubai|abu dhabi|الإمارات|دبي|أبوظبي|qatar|doha|قطر|الدوحة|bahrain|البحرين|oman|عمان/.test(hay)) {
+    return { loc: "Arabian Gulf · GCC Sector", lat: 25.2854, lon: 51.5310, reg: "GULF" };
+  }
+  if (/gaza|palestine|غزة|فلسطين|لبنان|بيروت|lebanon|beirut|syria|damascus|سوريا|دمشق|jordan|الأردن/.test(hay)) {
+    return { loc: "Levant & Eastern Med Sector", lat: 33.8938, lon: 35.5018, reg: "LEVANT" };
+  }
+  if (/yemen|houthi|red sea|bab el-mandeb|somalia|اليمن|الحوثي|البحر الأحمر|الصومال/.test(hay)) {
+    return { loc: "Red Sea & Horn of Africa", lat: 15.5527, lon: 42.5510, reg: "RED_SEA" };
+  }
+  if (/iraq|baghdad|basra|العراق|بغداد|البصرة/.test(hay)) {
+    return { loc: "Iraq · Basra & Baghdad Sector", lat: 33.3152, lon: 44.3661, reg: "IRAN_IRAQ" };
+  }
+  if (/iran|tehran|irgc|sepah|araghchi|إيران|طهران|ایران|تهران|سپاه|عراقچی/.test(hay)) {
+    return { loc: "Iran · Tehran Sector", lat: 35.6892, lon: 51.3890, reg: "IRAN_IRAQ" };
+  }
+  if (/united states|america|washington|trump|congress|آمریکا|واشنگتن|الولايات المتحدة|واشنطن|الكونغرس|peru|cuba|russia|ukraine|china|europe/.test(hay)) {
+    return { loc: "International Desk · Global Monitor", lat: 38.8951, lon: -77.0364, reg: "GLOBAL" };
+  }
+  return { loc: defaultCh.location_label || defaultCh.loc || "Regional Desk", lat: defaultCh.lat || 29.3759, lon: defaultCh.lon || 47.9774, reg: defaultCh.macro_region || defaultCh.reg || "GULF" };
+}
+
 async function quickTranslate(text, tl) {
   if (!text) return "";
   try {
@@ -104,10 +141,11 @@ export default async function handler(req, res) {
         hasArabicOrPersian ? quickTranslate(item.raw_title, "en") : Promise.resolve(item.raw_title),
         quickTranslate(item.raw_title, "ar")
       ]);
-      const cleanEn = (enText || item.raw_title).slice(0, 185);
-      const cleanAr = (arText || item.raw_title).slice(0, 185);
-      const briefEn = `• Breaking Event: ${cleanEn}\n• Location & Scope: ${item.location_label} (${item.macro_region})\n• Verification & Source: Verified ${item.authenticity_badge} via ${item.source_primary}`;
-      const briefAr = `• الحدث الرئيسي: ${cleanAr}\n• الموقع والنطاق: ${item.location_label} (${item.macro_region})\n• المصدر والتوثيق: موثق (${item.authenticity_badge}) عبر ${item.source_primary}`;
+      const geo = resolveGeoFromText(item.raw_title, enText, item);
+      const cleanEn = truncateClean(enText || item.raw_title, 220);
+      const cleanAr = truncateClean(arText || item.raw_title, 220);
+      const briefEn = `• Breaking Event: ${cleanEn}\n• Location & Scope: ${geo.loc} (${geo.reg})\n• Verification & Source: Verified ${item.authenticity_badge} via ${item.source_primary}`;
+      const briefAr = `• الحدث الرئيسي: ${cleanAr}\n• الموقع والنطاق: ${geo.loc} (${geo.reg})\n• المصدر والتوثيق: موثق (${item.authenticity_badge}) عبر ${item.source_primary}`;
 
       return {
         id: item.id,
@@ -129,10 +167,10 @@ export default async function handler(req, res) {
         full_translated_ar: arText || item.raw_title,
         summary_en: briefEn,
         summary_ar: briefAr,
-        location_label: item.location_label,
-        macro_region: item.macro_region,
-        lat: item.lat,
-        lon: item.lon,
+        location_label: geo.loc,
+        macro_region: geo.reg,
+        lat: geo.lat,
+        lon: geo.lon,
         timestamp: item.timestamp,
         timestamp_utc: item.timestamp,
         source_primary: item.source_primary,
