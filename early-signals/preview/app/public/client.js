@@ -122,10 +122,17 @@ async function api(endpoint,body){
 function status(ok){
  $('connected').textContent=ok?'متصل':'إعادة الاتصال';$('connected').classList.toggle('ok',ok);
 }
+let lastRun=0,lastRevision=0;
 function stats(d){
- lastSeq=d.seq;latestUpdate=Date.now();status(true);
+ // SSE refresh and filter requests can finish in reverse order.
+ if(d.start<lastRun||d.start===lastRun&&(d.seq<lastSeq||d.seq===lastSeq&&d.revision<lastRevision))return;
+ lastRun=d.start;lastRevision=d.revision;lastSeq=d.seq;latestUpdate=Date.now();status(true);
  $('when').textContent=d.lastFetch?'آخر فحص '+dt(d.lastFetch):'بدء الفحص';
- $('nLive').textContent=fmt(d.totals.live);$('nItems').textContent=fmt(d.count);$('nSimilar').textContent=fmt(d.similar);
+ const w=d.materialWindow;
+ const count=w?d.count:(d.evaluation?.verified??d.count);
+ $('nLive').textContent=fmt(d.totals.live);$('nItems').textContent=fmt(count);$('nSimilar').textContent=fmt(d.similar);
+ $('windowHint').textContent=w?'السعة '+fmt(w.capacity)+' مادة · حتى '+fmt(w.maxAgeHours)+' ساعة':'آخر فرز مكتمل';
+ $('windowDetail').textContent='بعد آخر فرز، تضمّ نافذة الرصد '+fmt(count)+' مادة. بعد جمع التغطيات المتشابهة يظهر '+fmt(d.groups)+' مجموعة خبرية. عند امتلائها تحلّ المواد الجديدة محل الأقدم، مع حجز مساحة للتنبيهات الجغرافية. لا تدخل المواد الواردة في العدّاد حتى يكتمل الفرز.';
  const timing=d.timing||{},ev=d.evaluation||{};
  $('leadState').textContent=fmt(timing.total)+' رابط سابق للموجز · '+fmt(timing.probes)+' فحص';
  $('metrics').textContent='رصد مباشر من '+fmt(d.liveSocial)+' حسابات اجتماعية بمواد حديثة. '+(ev.samples?'زمن المقارنة بعد الاستلام في ٩٥٪ من آخر '+fmt(ev.samples)+' مادة هو '+(ev.p95ms/1000).toFixed(1)+' ث أو أقل.':'نجمع قياسات زمن المقارنة.');
@@ -188,7 +195,7 @@ async function openStory(id,push=true){
   else if(e.geo?.precision==='point')out.append(el('p','إحداثيات الحدث من المصدر · '+e.geo.lat.toFixed(3)+' ، '+e.geo.lon.toFixed(3)));
   out.append(el('p','وقت النشر '+dt(e.ts,true)+' · توقيت الكويت'));
   if(e.found)out.append(el('p',(e.received?'سُجّل الاستلام ':'وُجد في النظام ')+new Date(e.found).toLocaleString('ar-KW-u-nu-latn',{timeZone:'Asia/Kuwait',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})+(e.primary?' · النشرة الأصلية':e.via==='archive'||e.via==='esnad'?' · من إسناد':e.candidate?' · لم تُعتمد هوية المصدر بعد':'')));
-  const link=a(e.url,'اقرأ الخبر من المصدر ↗');link.className='primary wide';out.append(link,el('h3','روابط التغطية ('+e.sources.length+')'));
+  const link=a(e.url,'اقرأ الخبر من المصدر ↗');link.className='primary wide';out.append(link,el('h3','روابط التغطية ('+fmt(e.sources.length)+(e.coverageCount>e.sources.length?' من '+fmt(e.coverageCount):'')+')'));
   for(const x of e.sources){const row=el('div',null,'source');const t=a(x.url,x.title+' ↗');t.dir='auto';sourceLinks.push({link:t,id:x.id});row.append(meta(x),t);out.append(row)}
   toArabic.render(e,h,box,sourceLinks);
   out.append(btn('نسخ رابط الخبر',async()=>{try{await navigator.clipboard.writeText(e.url);message('تم نسخ الرابط')}catch{prompt('انسخ الرابط',e.url)}},'secondary wide'));
@@ -245,7 +252,7 @@ async function load(more=false,quiet=false){
  try{
   const data=await api((kind==='review'?'review':source?'sources':'feed')+'?'+params);if(req!==activeReq||view==='alerts')return;
   const before=records;records=more?[...records,...data.items.filter(x=>!records.some(y=>y.id===x.id))]:data.items;
-  stats(data.stats);waiting=false;$('new').classList.remove('yes');$('count').textContent=fmt(data.total)+' نتيجة';if(kind==='review')$('label').textContent='فُحص '+fmt(data.checked)+' من '+fmt(data.registrySize);else if(source)$('label').textContent='روابط الدليل';
+  stats(data.stats);waiting=false;$('new').classList.remove('yes');$('count').textContent=fmt(data.total)+(source?' نتيجة':' مجموعة خبرية');if(kind==='review')$('label').textContent='فُحص '+fmt(data.checked)+' من '+fmt(data.registrySize);else if(source)$('label').textContent='روابط الدليل';
   if(!more){toArabic.forget(list);list.replaceChildren()}
   if(!records.length)list.append(el('p',source?'لا توجد روابط مطابقة لهذا الاختيار.':'لا توجد أخبار مطابقة حالياً. جرّب تغيير البلد أو حالة التحقق.','panel'));
   for(const r of records.slice(more?before.length:0))list.append(source?sourceCard(r):card(r));

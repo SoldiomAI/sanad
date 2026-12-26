@@ -10,7 +10,7 @@ import {makeSocial} from './social.mjs';
 import {stopwatch,archivedSocial} from './timing.mjs';
 import {cluster} from './engine.mjs';
 import {download} from './download.mjs';
-const age=36*3600000, start=Date.now();
+const maxAgeHours=36, capacity=6500, age=maxAgeHours*3600000, start=Date.now();
 export function readDirectory(){
  const packed=Object.keys(process.env).filter(k=>/^PUBLIC_NEWS_DIRECTORY_BR_\d\d$/.test(k)).sort().map(k=>process.env[k]).join('');
  const x=packed?JSON.parse(brotliDecompressSync(Buffer.from(packed,'base64'))):{book:JSON.parse(readFileSync('book.json')),seed:JSON.parse(readFileSync('seed.json'))};
@@ -29,7 +29,7 @@ export function readDirectory(){
  return x;
 }
 const host=u=>new URL(u).hostname.toLowerCase().replace(/^www\./,'');
-export function makeMonitor(path,notify,emit){
+export function makeMonitor(path,notify,emit,{connectSocial=makeSocial}={}){
  const {book,seed}=readDirectory(), country=JSON.parse(readFileSync('countries.json'));
  const ledger=createClock(path),names=new Intl.DisplayNames(['ar'],{type:'region'});
  for(const r of book)if(/^[A-Z]{2}$/.test(r.cc)&&!country[r.cc])country[r.cc]=names.of(r.cc);
@@ -53,8 +53,10 @@ export function makeMonitor(path,notify,emit){
   while(notified.size>2000)notified.delete(notified.keys().next().value);
  }
  const timing=stopwatch(),archive={id:'archive',kind:'social',name:'مواد اجتماعية من إسناد',cc:'',url:'https://raw.githubusercontent.com/SoldiomAI/sanad-data/main/daily/live_state.json'};
- let latency=[],lastCheck=0,verified=0;
- const social=makeSocial({onItem:item=>{lastFetch=Date.now();revision++;store(item,false,item.ts<start)}});
+ let latency=[],lastCheck=0;
+ // entries is a mutable input buffer. Public readings refer to one completed refresh.
+ let windowStats={count:0,groups:0,similar:0};
+ const social=connectSocial({onItem:item=>{lastFetch=Date.now();revision++;store(item,false,item.ts<start)}});
  const pending=new Set(),direct={id:'esnad',name:'إسناد',kind:'esnad',cc:'',url:'https://www.isnad.news/api/live_feed?scope=open'};
  // Internet readers never provide network destinations. Only the reviewed registry and the published Esnad feed are polled.
  function store(item,fromSeed=false,baseline=false){
@@ -93,18 +95,23 @@ export function makeMonitor(path,notify,emit){
  }
  for(const it of old?.items||[])store(it,true);
  for(const it of seed)store(it,true);
+ function selectWindow(cutoff){
+  const all=Array.from(entries.values()).filter(i=>i.ts>=cutoff&&!canceled.has(i.id)).sort((a,b)=>b.ts-a.ts);
+  // Reserve space for less frequent official bulletins under high headline volume.
+  const reserve=new Set(all.filter(i=>i.geo&&(!i.geo.expires||i.geo.expires>Date.now())).slice(0,300));
+  return all.filter(i=>!reserve.has(i)).slice(0,capacity-reserve.size).concat([...reserve]).sort((a,b)=>b.ts-a.ts);
+ }
  function refresh(){
   if(!dirty&&events.length)return;
   const cutoff=Date.now()-age;
   for(const s of Object.values(statuses))if(s.state==='live'&&s.latest<cutoff)s.state='old';
   for(const [id,ts] of canceled)if(ts<cutoff)canceled.delete(id);
-  const all=Array.from(entries.values()).filter(i=>i.ts>=cutoff&&!canceled.has(i.id)).sort((a,b)=>b.ts-a.ts);
-  // Reserve space for less frequent official bulletins under high headline volume.
-  const reserve=new Set(all.filter(i=>i.geo&&(!i.geo.expires||i.geo.expires>Date.now())).slice(0,300));
-  const active=all.filter(i=>!reserve.has(i)).slice(0,6500-reserve.size).concat([...reserve]).sort((a,b)=>b.ts-a.ts);
+  const active=selectWindow(cutoff);
   entries=new Map(active.map(i=>[i.id,i]));
   events=cluster(active);
-  lastCheck=Date.now();verified=active.length;
+  lastCheck=Date.now();
+  windowStats={count:active.length,groups:events.length,similar:events.filter(e=>e.level==='corroborated').length,
+    materialWindow:{capacity,maxAgeHours,asOf:lastCheck,seq:seq+1}};
   for(const i of active)if(!i.evaluated){
     i.evaluated=lastCheck;
     if(i.found>start&&i.ts>=start-30000&&!i.candidate&&i.via!=='archive')latency.push(lastCheck-i.found)
@@ -254,7 +261,7 @@ export function makeMonitor(path,notify,emit){
  }
  function save(){
   try{
-   const snap={statuses,geoVersion:1,canceled:[...canceled],notified:[...notified],items:[...entries.values()].slice(0,6500)};
+   const snap={statuses,geoVersion:1,canceled:[...canceled],notified:[...notified],items:selectWindow(Date.now()-age)};
    writeFileSync(file+'.tmp',JSON.stringify(snap),{mode:0o600});renameSync(file+'.tmp',file);
   }catch{console.warn('Snapshot not persisted')}
  }
@@ -288,15 +295,15 @@ export function makeMonitor(path,notify,emit){
    totals[v.state]=(totals[v.state]||0)+1;
   }
   const observed=timing.report(),lat=latency.slice().sort((a,b)=>a-b);
-  return cachedStats={version:'5.0',expansion,directReads:direct,totals,byKind,lastFetch,start,revision,seq,direct:statuses.esnad?.state,count:entries.size,groups:events.length,similar:events.filter(e=>e.level==='corroborated').length,
+  return cachedStats={version:'5.0',expansion,directReads:direct,totals,byKind,lastFetch,start,revision,seq,direct:statuses.esnad?.state,...windowStats,
    timing:{probes:observed.probes,compared:observed.compared,total:observed.total,last:observed.last},
-   evaluation:{lastCheck,verified,samples:lat.length,p95ms:lat.length?lat[Math.ceil(lat.length*.95)-1]:null},
+   evaluation:{lastCheck,verified:windowStats.count,samples:lat.length,p95ms:lat.length?lat[Math.ceil(lat.length*.95)-1]:null},
    liveSocial:channels.filter(v=>v.state==='live'&&v.id!=='archive').length,primary:book.filter(s=>s.primary&&!s.blocked).length,
    scheduler:{prioritySeconds:45,regionalSeconds:75,standardRssSeconds:900,benchmarkSeconds:45,telegramSeconds:12600,workers:14}};
 
  }
  function asArticle(e,i=e){
-  return {...e,...i,geo:i.geo,summary:i.summary,titleAr:i.titleAr,zoneOnly:i.zoneOnly,primary:i.primary,candidate:i.candidate,aggregator:i.aggregator,via:i.via,sources:e.sources};
+  return {...i,level:e.level,reason:e.reason,sources:e.sources};
  }
  function geo(){
   const items=[];
@@ -319,19 +326,35 @@ export function makeMonitor(path,notify,emit){
   if(canceled.has(id))return null;
   const e=events.find(e=>e.id===id||e.sources.some(i=>i.id===id));
   if(!e){const n=notified.get(id),o=opened.get(id);return n?.until>Date.now()?n.article:o?.until>Date.now()?o.article:null}
-  return {...asArticle(e,e.sources.find(i=>i.id===id)),sources:e.sources.slice(0,25)};
+  const selected=e.sources.find(i=>i.id===id);
+  const sources=selected?[selected,...e.sources.filter(i=>i.id!==id)]:e.sources;
+  return {...asArticle(e,selected),coverageCount:sources.length,sources:sources.slice(0,25)};
  }
  function list(cc,q,level,offset=0,mode=''){
-  let v=events;
-  if(mode==='social'||mode==='primary'||mode==='direct'||mode==='candidate'||mode==='tg'){
-    v=v.flatMap(e=>{
-     const i=e.sources.find(i=>(!cc||cc===i.cc)&&(mode==='direct'?i.kind==='social'&&i.via!=='archive':mode==='social'?i.kind==='social':mode==='primary'?i.primary:mode==='tg'?i.kind==='tg':i.candidate));
-     return i?[asArticle(e,i)]:[]
-    });
+  const query=(q||'').trim().toLowerCase().slice(0,100);
+  // A publisher, search phrase and mode must match one report together.
+  // The group's review level and coverage count still concern the entire story.
+  function match(i){
+   if(cc&&cc!==i.cc)return false;
+   if(query&&!(i.title+' '+i.source).toLowerCase().includes(query))return false;
+   switch(mode){
+    case 'direct':return i.kind==='social'&&i.via!=='archive';
+    case 'social':return i.kind==='social';
+    case 'primary':return !!i.primary;
+    case 'tg':return i.kind==='tg';
+    case 'candidate':return !!i.candidate;
+    default:return true;
+   }
   }
-  if(cc)v=v.filter(e=>e.sources.some(i=>i.cc===cc));
-  if(level)v=v.filter(e=>e.level===level);
-  if(q){const query=q.toLowerCase().slice(0,100);v=v.filter(e=>e.sources.some(i=>(i.title+' '+i.source).toLowerCase().includes(query)))}
+  let v=level?events.filter(e=>e.level===level):events;
+  if(cc||query||mode){
+   const matched=[];
+   for(const e of v){
+    const i=e.sources.find(match);
+    if(i)matched.push(i.id===e.id?e:asArticle(e,i));
+   }
+   v=matched.sort((a,b)=>b.ts-a.ts);
+  }
   return {total:v.length,items:v.slice(offset,offset+35).map(({sources,summary,...r})=>({...r,n:sources.length})),stats:stats()};
  }
  function registry(cc,q,kind,state,offset=0,role=''){
