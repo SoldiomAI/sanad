@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091622"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>إسناد | الرصد المبكر</title><link rel="icon" href="logo.png"><link rel="apple-touch-icon" href="logo.png"><link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css"><script type="module" src="client.js"></script></head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="pulse" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 9 4v6q0 6-9 10-9-4-9-10V6zM8 12l3 3 5-6"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0q0 6 3 8H3q3-2 3-8M10 21q2 2 4 0"/></symbol>
+<symbol id="glass" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="reload" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-.4 6M20 4v6h-6"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+</defs></svg>
+<header><div class="shell head"><div class="brand"><img alt="" src="logo.png"><div>إسناد<small lang="en">FIRST ALERT</small></div><em>تجريبي ٣</em></div>
+<nav>
+<button data-tab="feed"><svg><use href="#pulse"/></svg>الرصد</button>
+<button data-tab="verify"><svg><use href="#shield"/></svg>التحقق</button>
+<button data-tab="sources"><svg><use href="#globe"/></svg>المصادر</button>
+<button data-tab="alerts"><svg><use href="#bell"/></svg>التنبيهات</button>
+</nav>
+<div class="links"><div class="clock"><b id="clock">—</b> الكويت</div><button id="refresh" class="square" aria-label="تحديث"><svg><use href="#reload"/></svg></button></div></div></header>
+<main class="shell"><section class="hero">
+<div class="map" aria-hidden="true"><i></i></div>
+<div class="heroText"><div class="stream"><span id="connected">جارٍ الاتصال</span><time id="when"></time></div>
+<h1 id="heading">الرصد المبكر</h1><div class="stats"><div><b id="nLive">—</b>مصدر بمواد حديثة</div><div><b id="nItems">—</b>مادة مرصودة</div><div><b id="nSimilar">—</b>تقارب في التغطية</div></div></div>
+</section>
+<div class="layout"><section id="main">
+<div id="browse">
+<div class="search"><label><svg><use href="#glass"/></svg><input id="query" type="search" aria-label="بحث" placeholder="ابحث في عناوين الأخبار" maxlength="90"></label><select aria-label="دولة المصدر" id="cc"><option value="">كل الدول</option></select></div>
+<div id="filters"></div>
+<details id="speed"><summary><span>قياس السبق</span><b id="leadState">بانتظار المقارنة</b></summary>
+<div id="metrics"></div><div id="leadRows"></div>
+<p>نحسب الفرق بين رصد الرابط مباشرة وظهوره لأول مرة في عينات موجز إسناد، بشرط غيابه في فحص بعد رصده. لا يثبت ذلك وقت نشره الأول في العالم.</p></details>
+<p id="hint"></p><div id="new"><button id="update">عرض الأخبار الجديدة ↑</button></div>
+<div id="listtop"><b id="label">آخر الأخبار</b><span id="count"></span></div><div id="list" aria-live="off"><p>جارٍ تحميل الأخبار…</p></div>
+<button class="secondary wide" id="more" hidden>عرض المزيد</button></div>
+<section id="settings" class="panel" hidden>
+<h2>تنبيهات هذا الجهاز</h2><p id="permission"></p>
+<label>كلمات المتابعة<input id="words" maxlength="250" placeholder="مثال  الكويت، هرمز، Hormuz"></label>
+<p>افصل العبارات بفاصلة. نطابق كلمة أو عبارة كاملة في العنوان. اتركها فارغة لمتابعة كل العناوين.</p>
+<label>بلد المصدر<select id="scope" aria-label="بلد المصدر للتنبيهات"></select></label>
+<label class="check"><input type="checkbox" id="confirmed"> تنبيهي فقط عند تقارب روايتين مختلفتين</label>
+<button id="on" class="primary wide">تفعيل إشعارات الجهاز</button>
+<div class="twins"><button id="save" class="secondary">حفظ التفضيلات</button><button class="secondary" id="test">جرّب التنبيه</button></div>
+<button id="off" class="off wide" hidden>إيقاف إشعارات الجهاز</button>
+<p id="feedback" role="status"></p>
+<details open><summary>تشغيل التنبيهات على الآيفون</summary>
+<p>افتح الرابط في Safari واضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية». افتح إسناد من الأيقونة الجديدة، واضغط «تفعيل إشعارات الجهاز» ثم «سماح». يتطلب iOS 16.4 أو أحدث.</p>
+<p>قبل التفعيل يعرض زر التجربة تنبيهاً داخل الصفحة فقط. بعد التفعيل يرسل تنبيهاً تجريبياً لأحدث خبر. اضغط التنبيه لفتح الخبر ومراجعة المصادر.</p></details>
+<p>تُحفظ تفضيلات الإشعارات وبيانات اشتراك المتصفح في خادم التجربة عند التفعيل وتُحذف منه عند الإيقاف. التنبيهات العامة محدودة بإشعار في الدقيقة. اختر كلمات أو بلدًا لتسريع التنبيهات المطابقة. نستبعد الإشارات المرشحة من الدفع إلى الجهاز.</p>
+</section>
+</section>
+<aside>
+<section class="panel" id="sourcePanel"><h2>حالة الرصد</h2><p>مصادر بمواد خلال ٣٦ ساعة من إجمالي السجلات</p><div id="breakdown"></div><button id="openSources" class="secondary wide">استعراض دليل المصادر</button></section>
+<section class="panel" id="quickPanel"><h2>تنبيهاتك</h2><p id="short">اختر الكلمات والدول التي تهمك.</p><button id="openAlerts" class="primary wide">ضبط التنبيهات</button></section>
+<section class="panel"><h2>عن التغطية</h2><p>تظهر القنوات غير المعتمدة بوسم «قيد المراجعة». المواد المنقولة من إسناد لا تُحتسب كسبق. لا يُستخدم تكرار المنشور نفسه لتأكيده.</p><p>البلد يشير إلى نطاق المصدر، وقد يقع الحدث في بلد آخر. نستبعد النسخ المتطابقة من التأكيد المستقل ونشير إلى اختلاف الأرقام أو النفي.</p>
+<p>تُفحص المصادر بالتناوب. يعتمد توقيت التنبيه على وقت نشر المصدر، واكتشاف الخبر، وخدمة الجهاز. التحقق الآلي يقارن العناوين ويحتاج مراجعة بشرية.</p>
+<a href="https://www.isnad.news/esnad" target="_blank" rel="noopener noreferrer">فتح إسناد الرئيسي ↗</a></section></aside></div>
+</main>
+<dialog id="detail"><div class="sheet"><div class="sheetTop"><b>تفاصيل الخبر</b><button id="close" aria-label="إغلاق">×</button></div><div id="story"></div></div></dialog>
+<button id="toast" hidden></button>
+</body></html>
