@@ -10,7 +10,7 @@ def test(q):
  if s.startswith('old-'):
   f=root.parent.parent/'esnad.html';dog=hashlib.sha256(raw).hexdigest();return [s,raw==f.read_bytes(),dog]
  if s.startswith('static-'):
-  f=root/'app'/('public'if u!='engine.mjs' else '')/u;return [s,raw==f.read_bytes(),hashlib.sha256(raw).hexdigest()]
+  f=root/'app'/('public'if u not in ('engine.mjs','geo.mjs') else '')/u;return [s,raw==f.read_bytes(),hashlib.sha256(raw).hexdigest()]
  if s=='sse':
   return
  d=json.loads(raw)
@@ -21,14 +21,14 @@ def test(q):
  return [s,d.get('total'),[(i.get('source',i.get('name')),i.get('via'),i.get('state')) for i in d.get('items',[])[:2]]]
 def main():
  out.mkdir(exist_ok=True,parents=True)
- tasks={k:'api/'+v for k,v in dict(status='status',timing='timing',social='sources?kind=social',direct='feed?mode=direct',primary='feed?mode=primary',candidate='feed?mode=candidate',kw='feed?cc=KW',met='sources?cc=KW&kind=rss',disputed='feed?level=disputed',corroborated='feed?level=corroborated',review='review').items()}
+ tasks={k:'api/'+v for k,v in dict(status='status',benchmark='benchmark',receipts='receipts',geo='geo',timing='timing',social='sources?kind=social',direct='feed?mode=direct',primary='feed?mode=primary',candidate='feed?mode=candidate',kw='feed?cc=KW',met='sources?cc=KW&kind=rss',disputed='feed?level=disputed',corroborated='feed?level=corroborated',review='review').items()}
  tasks.update({'old-'+r:'https://www.isnad.news/'+r for r in ['esnad','pulse','first-alert']})
- tasks.update({'static-'+r:r for r in ['index.html','engine.mjs','app.webmanifest','sw.js','client.js','style.css','hero.webp','logo.png']})
+ tasks.update({'static-'+r:r for r in ['desk.html','desk.js','desk.css','index.html','geo.mjs','reader.js','map.js','map.css','world.json','engine.mjs','app.webmanifest','sw.js','client.js','style.css','hero.webp','logo.png']})
  with cf.ThreadPoolExecutor(5) as pool:cases=list(pool.map(test,tasks.items()))
  (out/'validation.json').write_text(json.dumps(cases,ensure_ascii=False,indent=2))
  for a in cases:print(str(a)[:275])
  if 'full' in sys.argv:
-  book=json.loads((root/'app/book.json').read_text())
+  book=json.loads(sp.check_output(['node','--input-type=module','-e',"import {readDirectory} from './monitor.mjs';console.log(JSON.stringify(readDirectory().book))"],cwd=root/'app'))
   def page(q):
    k,i=q
    return json.loads(get(f'api/sources?kind={k}&offset={i}'))['items']

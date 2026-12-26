@@ -8,6 +8,11 @@ const path = require('node:path');
 const feed = require('./api/esnad-feed');
 const quakes = require('./api/esnad-quakes');
 const json = 'application/json; charset=utf-8';
+const fast = require('./api/esnad-fast');
+const timing = require('./api/esnad-timing');
+const bulletins=require('./api/esnad-bulletins');
+const agencies=require('./api/esnad-agencies');
+const pages=require('./api/esnad-pages');
 const maxBody = 6 * 1024 * 1024;
 
 function assets() {
@@ -17,9 +22,10 @@ function assets() {
   });
   add('/sanad-v2/', 'sanad-v2/index.html', 'text/html; charset=utf-8');
   files.set('/sanad-v2/index.html', files.get('/sanad-v2/'));
-  for (const name of ['coverage', 'model', 'related', 'signals', 'desk']) {
+  for (const name of ['coverage', 'model', 'related', 'signals', 'stream', 'desk']) {
     add('/esnad-ui/' + name + '.js', 'esnad-ui/' + name + '.js', 'text/javascript; charset=utf-8');
   }
+  add('/esnad-ui/observations.json', 'esnad-ui/observations.json', json);
   add('/esnad-ui/desk.css', 'esnad-ui/desk.css', 'text/css; charset=utf-8');
   add('/assets/world.svg', '../../assets/world.svg', 'image/svg+xml');
   add('/icons/icon-192.png', '../../icons/icon-192.png', 'image/png');
@@ -32,7 +38,7 @@ function assets() {
 
 // A single refresh per endpoint at a time. Expire errors more quickly than
 // successful snapshots. The upstream handlers enforce size and timeout limits.
-function shared(handler, url) {
+function shared(handler, url, ttl=30000) {
   let until = 0;
   let pending;
   return function read() {
@@ -54,7 +60,7 @@ function shared(handler, url) {
       } catch {
         reply = { status: 502, body: '{"error":"upstream_unavailable"}' };
       }
-      until = Date.now() + (reply.status === 200 ? 30000 : 5000);
+      until = Date.now() + (reply.status === 200 ? ttl : 5000);
       return reply;
     })();
     return pending;
@@ -64,7 +70,13 @@ function shared(handler, url) {
 function createServer() {
   const files = assets();
   const apis = new Map([
+    ['/api/esnad-bulletins', shared(bulletins,'/api/esnad-bulletins')],
+    ['/api/esnad-agencies', shared(agencies,'/api/esnad-agencies')],
+    ...Array.from({length:95},(_,i)=>{const url='/api/esnad-pages?page='+(i+1);return [url,shared(pages,url)];}),
     ['/api/esnad-feed', shared(feed, '/api/esnad-feed')],
+    ['/api/esnad-fast', shared(fast, '/api/esnad-fast', 3500)],
+    ['/api/esnad-kuwait', shared(fast.kuwait, '/api/esnad-kuwait', 14000)],
+    ['/api/esnad-timing', shared(timing, '/api/esnad-timing')],
     ['/api/esnad-quakes', shared(quakes, '/api/esnad-quakes')],
   ]);
   const server = http.createServer({
@@ -91,7 +103,7 @@ function createServer() {
       res.setHeader('Allow', 'GET');
       return send(405, '{"error":"get_only"}');
     }
-    if (req.url.length > 140 || req.url.includes('?') || req.headers['transfer-encoding'] ||
+    if (req.url.length > 140 || (req.url.includes('?') && !pages.index(req.url)) || req.headers['transfer-encoding'] ||
         Number(req.headers['content-length'] || 0) !== 0) {
       return send(400, '{"error":"invalid_request"}');
     }

@@ -1,0 +1,58 @@
+{
+  "enabled": false,
+  "profiles": [
+    [
+      "yaserhojjaj",
+      "السفير العراقي لدى إيران",
+      "issuer",
+      "https://x.com/Yaserhojjaj/status/2136723631010893828"
+    ],
+    [
+      "mew_kwt",
+      "وزارة الكهرباء والماء والطاقة المتجددة الكويتية",
+      "issuer",
+      "https://www.mew.gov.kw/ar/media-center/newsonly"
+    ],
+    [
+      "moi_kuw",
+      "وزارة الداخلية الكويتية",
+      "issuer",
+      "https://www.moi.gov.kw/main/"
+    ],
+    [
+      "centralbank_kw",
+      "بنك الكويت المركزي",
+      "issuer",
+      "https://www.cbk.gov.kw/ar/cbk-news/announcements-and-press-releases/press-releases"
+    ],
+    [
+      "mofaqatar_ar",
+      "وزارة الخارجية القطرية",
+      "issuer",
+      "https://mofa.gov.qa/latest-articles/البيانات-الرسمية"
+    ],
+    [
+      "mofauae",
+      "وزارة الخارجية الإماراتية",
+      "issuer",
+      "https://www.mofa.gov.ae/ar-AE/MediaHub/News"
+    ],
+    [
+      "qatarnewsagency",
+      "وكالة الأنباء القطرية",
+      "agency",
+      "https://qna.org.qa/"
+    ],
+    [
+      "iraqmedianet",
+      "شبكة الإعلام العراقي",
+      "media",
+      "https://news.imn.iq/"
+    ]
+  ],
+  "X_ALLOWED_USERS": "yaserhojjaj,mew_kwt,moi_kuw,centralbank_kw,mofaqatar_ar,mofauae,qatarnewsagency,iraqmedianet",
+  "filter": {
+    "value": "(from:yaserhojjaj OR from:mew_kwt OR from:moi_kuw OR from:centralbank_kw OR from:mofaqatar_ar OR from:mofauae OR from:qatarnewsagency OR from:iraqmedianet) -is:retweet -is:reply -is:quote",
+    "tag": "esnad-sources-42"
+  }
+}

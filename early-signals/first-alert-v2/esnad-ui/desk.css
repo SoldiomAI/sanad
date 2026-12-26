@@ -225,3 +225,52 @@ dialog::backdrop{background:none;backdrop-filter:none}.briefitem{border-color:#a
 .printtitle,.printnote{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}
 .printtitle{font-size:22px;font-weight:bold}.briefitem a,.briefitem span,.brief small,.brief .sub{color:#333}
 }
+.tracker{width:100%;display:flex;align-items:center;justify-content:space-between;min-height:35px;background:#122331;padding:6px var(--gutter);border-top:1px solid #254052;font-size:13px;font-weight:600;color:#68dac7}
+.tracker:hover{background:#183445}.tracker span{display:inline-flex;align-items:center;gap:7px}.tracker span+span{color:#bbd3e4;font-size:12px;font-weight:400;font-variant-numeric:tabular-nums}
+.speedtiles,.trace{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 10px}
+.speedtiles>div,.trace>span{border:1px solid #33475d;border-radius:7px;background:#11212f;padding:10px;display:flex;flex-direction:column;gap:5px}
+.speedtiles strong{font-size:21px;color:#65dbc1}
+.trace{grid-template-columns:repeat(auto-fit,minmax(83px,1fr));margin-top:12px}
+.trace>span{font-size:12px;color:#b4c7d7}.trace b{color:#d7e9ff;font:600 14px Arial;text-align:inherit}
+#detail small+.explain{margin-top:13px}
+#matchdata .evidence,#example .evidence{justify-content:space-between;font-size:13px;gap:5px}
+#matchdata .evidence span,#example .evidence span{color:#8bdccc;font-variant-numeric:tabular-nums}
+#matchdata bdi{max-width:34%;overflow-wrap:anywhere}
+@media(max-width:400px){.tracker span+span{font-size:11px}.speedtiles>div{padding:8px}.speedtiles strong{font-size:17px}.trace{grid-template-columns:repeat(2,minmax(0,1fr))}.trace span{padding:7px 10px}}
+
+/* Publisher evidence and direct-source navigation */
+.trackers{display:flex;background:#122331;border-top:1px solid #254052;align-items:center;justify-content:space-between;padding-inline:var(--gutter);gap:6px}
+.trackers .tracker{border:0;width:auto;gap:14px;padding-inline:0}
+.originBtn,.traceBtn,.origin a,.directoryRow,.deskModes{display:flex;align-items:center;gap:8px}
+.originBtn{font-size:14px;font-weight:600;color:#88c6ff;padding-block:7px}
+.originBtn:hover,.origin a:hover{text-decoration:underline}
+.traceBtn{background:#153042;width:100%;padding:10px 12px;color:#89ddd3;justify-content:space-between;margin:14px 0;border-radius:6px;font-size:14px}
+.origin{margin:15px 0 12px;border-inline-start:2px solid #5bbda9;padding:10px 14px;background:#132333;border-radius:4px;font-size:14px}
+.origin .text{font-size:13px;white-space:nowrap}
+.origin a{color:#a6d5fd;padding:6px 0;flex-wrap:wrap}
+.origin p{margin:5px 0}.origin small{color:#b0bfce;line-height:1.6}
+.originRole{color:#73dac2;white-space:nowrap}
+.directoryRow{border-bottom:1px solid var(--border)}
+.directoryRow .health{flex:1;border:0;padding-block:9px}
+.directoryRow small{display:block;font-size:12px;color:#9aafc2}
+.directoryRow .health:disabled{opacity:.68}
+.directoryRow .ic{color:#8bbfe7}
+.deskModes{flex-wrap:wrap}.deskModes .box{flex:auto;justify-content:center;font-size:13px}
+.evidence time{color:#83d8c9;min-width:62px;font-size:13px;font-variant-numeric:tabular-nums}
+.evidence bdi{flex:1}
+.panelbody summary{cursor:pointer;padding:8px 0;color:#a9d3f6}
+.tabs{mask-image:linear-gradient(to right,transparent,#000 12px,#000 calc(100% - 12px),transparent)}
+.tabs button{padding-inline:10px}
+@media(max-width:430px){.trackers .tracker{gap:8px}.originBtn{font-size:13px}.tabs button{padding-inline:7px;font-size:13px}.origin .row{flex-wrap:wrap}.story .publisher{min-width:0}.tracker span+span{font-size:11px}}
+@media(max-width:365px){.trackers .tracker span+span{display:none}.originBtn{font-size:12px}}
+
+#stream{grid-template-columns:minmax(0,1fr)}
+#toolbar,#list{min-width:0}
+.tabs{flex-wrap:wrap;mask-image:none;gap:3px;justify-content:space-between}
+.tabs button{padding-inline:clamp(6px,.65vw,12px)}
+@media(max-width:374px),(min-width:801px) and (max-width:970px){
+ .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+ .tabs button{padding:4px 1px;font-size:12px}
+ .read .line{gap:5px}.read .line:last-child{flex-wrap:wrap}
+}
+@media(max-width:470px){html[lang=en] .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}html[lang=en] .tabs button{font-size:12px;padding-inline:1px}}

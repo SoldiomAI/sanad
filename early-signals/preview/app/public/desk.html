@@ -1,0 +1,20 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1724"><title>فرق التوقيت | إسناد</title><link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="desk.css"><script type="module" src="desk.js"></script>
+</head><body>
+<header><div class="shell head"><a class="brand" href="./"><img alt="" src="logo.png"><div>إسناد<small lang="en">FIRST ALERT</small></div></a><a href="./?tab=sources">دليل المصادر</a><a href="./">الرجوع للرصد ←</a></div></header>
+<main class="shell board">
+<section class="lede"><div><div class="kicker"><i></i> مرصد التوقيت <span id="status">جارٍ الاتصال</span></div>
+<h1>متى وصل الخبر؟</h1>
+<p>نقارن أول استلام مسجّل في إسناد بوقت نشر القناة لنفس المعلومة. الأوقات بتوقيت الكويت، ولا تشمل البث التلفزيوني أو وصول الإشعار لجهازك.</p></div>
+<div class="volume"><strong id="n">—</strong><span>سجل استلام محفوظ</span><small id="since"></small></div></section>
+<div class="switch" aria-label="طريقة العرض"><button data-v="reviewed" aria-pressed="true">مقارنات مراجَعة</button><button data-v="suggestions">مطابقات آلية</button><button data-v="ledger">سجل الوصول</button></div>
+<p id="summary" role="status"></p><section id="cards"></section>
+<div class="sub"><h2 id="heading">المقارنات</h2><button id="reset" hidden>كل القنوات</button><a id="raw" href="api/benchmark" target="_blank" rel="noopener">بيانات JSON ↗</a></div>
+<section id="entries"></section><button class="secondary wide" hidden id="more">سجلات أقدم</button>
+<details class="check"><summary>الفحص والمصادر وطريقة الحساب</summary><div id="polls"></div>
+<p>فرق التوقيت يساوي وقت النشر المعلن في القناة ناقص وقت استلام الخادم للمادة. الموجب يعني سبق إسناد. أقل من ثانية يُعرض تعادلاً. يعرض السجل آخر ٧ أيام بحد أقصى نحو ١١٥ ألف سجل، وتحتفظ لوحة المراجعة بأدلتها المؤرّخة منفصلة.</p>
+<p>التوقيت يخص الرابط المحدد فقط. قد يسبق الخبرَ منشور آخر على منصة مختلفة. نستبعد من المطابقة الآلية النسخ المستوردة ومجمّعات الأخبار والمصادر قيد التحقق ودفعات التشغيل الأولية والتوقيت الملتبس. لا نستخدم وقت خلاصة الجزيرة للمقارنة عند تعارضه مع وقت المقال.</p>
+<p>نقارن العناوين العربية المتقاربة خلال ثلاث ساعات. نراعي الأرقام والنفي ومرحلة الحدث، ونفصل الترشيحات الآلية عن العينة التي روجعت يدوياً. قد تفوت أخبار بصياغة أو لغة مختلفة. إعادة نشر بيان لا تُضيف شاهداً مستقلاً.</p></details>
+</main></body></html>

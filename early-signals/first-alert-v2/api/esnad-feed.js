@@ -32,12 +32,15 @@ module.exports=async function handler(req,res){
   }
   const [inputs,wire,live]=await Promise.all([
     Promise.all(files.map(snapshot)),
-    loadWire().catch(()=>[{name:'RSS',ok:false}]),
+    loadWire(fetch,Date.now(),120).catch(()=>[{name:'RSS',ok:false}]),
     loadLive()
   ]);
   inputs.unshift(live);
   for(const payload of wire)inputs.push({name:payload.name,kind:'wire',payload});
   const data=build(inputs);
+  const hints=new Map(wire.flatMap(f=>(f.items||[]).filter(row=>row.mentions).map(row=>[row.link,row.mentions])));
+  for(const r of data.items)for(const e of r.evidence)if(hints.has(e.url))e.mentions=hints.get(e.url);
+  require('./_esnad-attribution').enrich(data.items);
   if(!data.items.length){
     res.statusCode=503;
     return res.end(JSON.stringify({error:'sources_unavailable',health:data.health}));

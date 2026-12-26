@@ -22,7 +22,7 @@
     ae:/الامارات|ابوظبي|ابو ظبي|دبي|\b(uae|emirates|abu dhabi|dubai)\b/,
     bh:/البحرين|المنامة|\bbahrain\w*|\bmanama\b/,
     qa:/(?:^| )قطر(?:ية|ي| |$)|الدوحة|\bqatar\w*|\bdoha\b/,
-    om:/سلطنة عمان|مسقط|\b(oman|omani|muscat)\b/,
+    om:/سلطنة عمان|مسقط(?! راس)|\b(oman|omani|muscat)\b/,
     iq:/العراق|بغداد|البصرة|\biraq\w*|\bbaghdad\b/,
     ir:/ايران|طهران|\biran\w*|\btehran\b/,
     eg:/مصر|القاهرة|\b(egypt\w*|cairo)\b/,
@@ -33,7 +33,7 @@
     ye:/اليمن|صنعاء|\byemen\w*/,
   };
   const topics = {
-    maritime:/ملاح[ية]|بحري|تسرب نفطي|نداء استغاثة|باب المندب|البحر الاحمر|ميناء|مواني|سفين|سفن|ناقل[ةا]|هرمز|المضيق|خفر السواحل|\b(maritime|naval|oil spill|distress call|red sea|bab el mandeb|ships?|navy|ports?|vessels?|tankers?|hormuz|shipping|coast guard)\b/,
+    maritime:/ملاح[ية]|بحري|تسرب نفطي|نداء استغاثة|باب المندب|البحر الاحمر|خليج عدن|ميناء|مواني|سفين|سفن|ناقل[ةا]|هرمز|المضيق|خفر السواحل|\b(maritime|naval|warships?|gulf of aden|oil spill|distress call|red sea|bab el mandeb|ships?|navy|ports?|vessels?|tankers?|hormuz|shipping|coast guard)\b/,
     cyber:/سيبران|اختراق|برمجي[اة] خبيث|ثغر[ةا]|تسريب بيانات|\b(cyber\w*|cve|hacker\w*|ransomware|malware|breach|vulnerabilit\w*)\b/,
     business:/اقتصاد|بورص|الاسهم|النفط|الاستثمار|اسعار|\b(stocks?|prices?|energy|oil|econom\w*|market\w*|investment\w*)\b/,
     tech:/ذكاء اصطناعي|الذكاء الاصطناعي|تقني[اة]|تكنولوجيا|\b(ai|technology|artificial intelligence|openai|robot\w*)\b/,
@@ -99,10 +99,11 @@
            (item.original&&!cleanHeadline(item.original))||
            (at && (at>now+60000||at>updated+60000||at<now-72*3600000)))return;
         const u=new URL(url),host=u.hostname.replace(/^www\./,'');
-        const social=['t.me','x.com','bsky.app'].includes(host);
+        const account=['t.me','x.com','bsky.app'].includes(host);
+        const social=account||item.social===true;
         if((social||kind==='pulse'||kind==='wire')&&!at)return;
         // Channel handles and source labels can disagree. Prefer the linked account.
-        const source=social?host+'/@'+u.pathname.split('/')[host==='bsky.app'?2:1]:kind==='pulse'?host:clean(item.source,100)||host;
+        const source=account?host+'/@'+u.pathname.split('/')[host==='bsky.app'?2:1]:kind==='pulse'?host:clean(item.source,100)||host;
         const evidence={url,source,at,origin:name,mode:item.mode||'observed',social,grade:clean(item.grade,40)};
         const normal=fold(title),headline=normal.length>=32&&!social?normal:'';
         let record=byURL.get(url)||headline&&byHeadline.get(headline);
@@ -140,7 +141,7 @@
       } else if(kind==='news'&&p.cats&&typeof p.cats==='object'&&!Array.isArray(p.cats)){
         status.ok=true;
         for(const [category,rows] of Object.entries(p.cats))for(const a of array(rows)){
-          if(a)add({id:a.id,original:a.original_title,title:a.head||a.title,en:a.he||a.title_en,source:a.src||a.source,
+          if(a)add({id:a.id,original:a.original_title,title:a.head||a.title,social:a.social,en:a.he||a.title_en,source:a.src||a.source,
             url:a.link||a.url,at:a.at||a.published,grade:a.grade,category});
         }
       } else if(kind==='pulse'&&Array.isArray(p.alerts)){
@@ -175,7 +176,7 @@
         evidence:[{url,source:'USGS',origin:'USGS',mode:'event',at,social:false}]}];
     });
   }
-  const api={build,link,fold,clean,key,time,earthquakes};
+  const api={build,link,fold,clean,cleanHeadline,key,time,earthquakes};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   else root.Esnad=api;
 })(globalThis);

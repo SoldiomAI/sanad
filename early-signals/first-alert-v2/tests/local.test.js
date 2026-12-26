@@ -30,7 +30,7 @@ test('the desk, scripts and map are served only by exact name', async t => {
   assert.match(page.body, /First Alert/);
   assert.match(page.headers['content-security-policy'], /frame-ancestors 'none'/);
   const assets = [...page.body.matchAll(/(?:src|href)="([^"]+)"/g)].map(m => m[1]);
-  assert.equal(assets.length, 8);
+  assert.equal(assets.length, 9);
   for (const url of [...assets, '/assets/world.svg', '/fonts/ibm-plex-sans-arabic-400.woff2']) {
     assert.equal((await get(url)).status, 200, url);
   }

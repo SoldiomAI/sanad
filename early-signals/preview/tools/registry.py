@@ -88,6 +88,7 @@ def main(args):
   require(url.rstrip('/') not in rss,url)
   rss.add(url.rstrip('/'))
   add('rss',url,name,cc,proof=source,**({'primary':True} if dated else {'candidate':True}))
+ book.extend([{'id': 'kwcap', 'name': 'الأرصاد الكويتية · حدود التحذير', 'cc': 'KW', 'kind': 'rss', 'primary': True, 'url': 'https://www.met.gov.kw/XML/cap.xml', 'proof': 'https://www.met.gov.kw/warnings/warning.php?lang=arb'}, {'id': 'usgshour', 'name': 'USGS · زلازل الساعة الأخيرة', 'cc': '', 'kind': 'rss', 'primary': True, 'zoneOnly': True, 'url': 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.atom', 'proof': 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/atom.php'}])
  require(len(book)==len({v['id'] for v in book}),'Duplicate source ID')
  data=dump(book)
  if args.out.exists() and args.out==args.base and len(json.loads(args.out.read_bytes()))>3540:

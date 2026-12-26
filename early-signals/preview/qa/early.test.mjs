@@ -10,9 +10,9 @@ const id=key(new URL(link)),t=Date.now();
 const live={id,url:link,title:'Airport reopening in Kuwait following runway inspection',ts:t};
 const base=[{source_url:'https://publisher.com/other'}];
 test('Catalog totals, strict IDs, HTTPS upgrades, visibility and exclusions',()=>{
- assert.equal(registry.length,4922);assert.equal(new Set(registry.map(v=>v.id)).size,4922);
- for(const [kind,count]of Object.entries({rss:2024,tg:1300,web:1166,person:432}))assert.equal(registry.filter(v=>v.kind===kind).length,count);
- assert.equal(registry.filter(v=>v.primary).length,10);
+ assert.equal(registry.length,4924);assert.equal(new Set(registry.map(v=>v.id)).size,4924);
+ for(const [kind,count]of Object.entries({rss:2026,tg:1300,web:1166,person:432}))assert.equal(registry.filter(v=>v.kind===kind).length,count);
+ assert.equal(registry.filter(v=>v.primary).length,12);
  assert.equal(registry.filter(v=>v.blocked).length,26);
  for(const v of registry.slice(3540))assert.match(v.fetchUrl||v.url,/^https:\/\//);
 });

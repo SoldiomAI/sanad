@@ -1,0 +1,530 @@
+{
+  "asOfUTC": "2026-12-26T12:53:46.568Z",
+  "method": "Retrospective selected comparisons. Earliest eligible direct source receipt found among retained ESNAD Railway V4 records vs publication on the indicated Arabic channel surface only. Positive delta means ESNAD server earlier. Event ID pages expire. This does not establish first publication across platforms, independence or message delivery.",
+  "population": "Manual matches from a rolling archive capped at 6,500 items. No representative estimate. Exclude seeded, candidate, aggregator, imported and archive inputs as ESNAD receipts. Avoid copying an explicitly credited comparator. Exclude relative dates, distinguish different claims, never count multiple surfaces twice.",
+  "timeUnit": "Unix ms UTC. Kuwait UTC+03:00. Comparator minus ESNAD found. Signed values in seconds round to nearest.",
+  "events": [
+    {
+      "title": "تحذير كتائب حزب الله العراقية للسكان من الاقتراب من السفارة الأميركية ببغداد",
+      "note": "ورد التحذير في النص الوارد من الرؤية العمانية. نسبته إلى وكالات بلا أسماء، فلا نجزم باستقلال الرواية. توقيت المقالات يخص نشرها الأول وقد تكون عُدلت لاحقاً.",
+      "esnad": {
+        "id": "1m5n0a618bi3ds",
+        "sid": "r6f241e0ec4",
+        "source": "Al Roya",
+        "kind": "rss",
+        "url": "https://alroya.om/post/400740/تصعيد-جديد-في-العراق-تحذير-من-الاقتراب-من-محيط-السفارة-الأمريكية-في-بغداد",
+        "api": "https://esnad-signals-preview.up.railway.app/sanad-v2/api/event?id=1m5n0a618bi3ds",
+        "publishedFeed": 1798284900000,
+        "found": 1798285022004,
+        "receivedUTC": "2026-12-26T11:37:02.004Z",
+        "evaluated": 1798285022726
+      },
+      "comparisons": [
+        {
+          "publisher": "الجزيرة",
+          "surface": "telegram",
+          "url": "https://t.me/AjaNews/528571",
+          "field": "time[datetime]",
+          "raw": "2026-12-26T11:38:00+00:00",
+          "at": 1798285080000,
+          "utc": "2026-12-26T11:38:00.000Z",
+          "leadMilliseconds": 57996,
+          "leadSecondsRounded": 58,
+          "additional": [
+            {
+              "surface": "article",
+              "url": "https://www.aljazeera.net/news/2026/12/26/عاجل-المسؤول-الأمني-لكتائب-حزب-الله-2",
+              "field": "JSON-LD datePublished",
+              "raw": "2026-12-26T11:40:00Z",
+              "at": 1798285200000,
+              "utc": "2026-12-26T11:40:00.000Z",
+              "clockCheck": {
+                "url": "https://www.aljazeera.net/news-sitemap.xml",
+                "field": "news:publication_date",
+                "raw": "2026-12-26T11:40:00+00:00",
+                "at": 1798285200000,
+                "utc": "2026-12-26T11:40:00.000Z",
+                "matchesArticle": true,
+                "leadMilliseconds": 177996,
+                "leadSecondsRounded": 178
+              }
+            }
+          ]
+        },
+        {
+          "publisher": "العربية",
+          "surface": "article",
+          "url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/26/العراق-كتائب-حزب-الله-تهدد-رئيس-الوزراء-والسفارة-الاميركية-وتتوعد-بالتصعيد",
+          "field": "JSON-LD datePublished",
+          "raw": "2026-12-26T15:52:00.000+0400",
+          "at": 1798285920000,
+          "utc": "2026-12-26T11:52:00.000Z",
+          "leadMilliseconds": 897996,
+          "leadSecondsRounded": 898,
+          "additional": [
+            {
+              "surface": "telegram",
+              "url": "https://t.me/Alarabiya/172954",
+              "field": "time[datetime]",
+              "raw": "2026-12-26T12:06:29+00:00",
+              "at": 1798286789000,
+              "utc": "2026-12-26T12:06:29.000Z"
+            }
+          ],
+          "clockCheck": {
+            "url": "https://www.alarabiya.net/ar-news-sitemap.xml",
+            "field": "news:publication_date",
+            "raw": "2026-12-26T15:50:32+04:00",
+            "at": 1798285832000,
+            "utc": "2026-12-26T11:50:32.000Z",
+            "matchesArticle": false,
+            "leadMilliseconds": 809996,
+            "leadSecondsRounded": 810
+          },
+          "note": "ساعة الفهرس الرسمي مختلفة عن تاريخ نشر صفحة المقال. المقارنة مع الحقل المبيّن فقط."
+        },
+        {
+          "publisher": "سكاي نيوز عربية",
+          "surface": "article",
+          "url": "https://www.skynewsarabia.com/middle-east/1913816-تحذيرات-وتهديدات-كتائب-حزب-الله-تصعد-ضد-حكومة-الزيدي",
+          "field": "JSON-LD datePublished",
+          "raw": "٢٠٢٦-١٢-٢٦T١٦:١٩:٠٤+0400",
+          "at": 1798287544000,
+          "utc": "2026-12-26T12:19:04.000Z",
+          "leadMilliseconds": 2521996,
+          "leadSecondsRounded": 2522,
+          "additional": [],
+          "clockCheck": {
+            "url": "https://www.skynewsarabia.com/rss",
+            "field": "pubDate",
+            "raw": "Sat, 26 Dec 2026 12:19:04 GMT",
+            "at": 1798287544000,
+            "utc": "2026-12-26T12:19:04.000Z",
+            "matchesArticle": true,
+            "leadMilliseconds": 2521996,
+            "leadSecondsRounded": 2522
+          }
+        }
+      ],
+      "excluded": [
+        "الجزيرة 11:36 UTC على تليغرام تناولت الاعتقالات وحدها ولم تذكر تحذير السفارة.",
+        "مادة النهار 11:21 UTC تناولت السفارة الإيرانية."
+      ]
+    },
+    {
+      "title": "إغلاق الطرق المؤدية إلى مطار رفيق الحريري في بيروت",
+      "note": "ورد البلاغ عن مراسلة رؤيا في عنوان RSS. اختلفت ساعة بيانات مقال رؤيا اللاحقة عن توقيت RSS، فمرجع الوصول هو سجل الخادم. مقارنة الجزيرة تخص إغلاق الطريق لا خبر إغلاق مسلك واحد.",
+      "esnad": {
+        "id": "1wwqcxl1hfctbr",
+        "sid": "re6bc217117",
+        "source": "Roya News",
+        "kind": "rss",
+        "url": "https://royanews.tv/news/404532",
+        "api": "https://esnad-signals-preview.up.railway.app/sanad-v2/api/event?id=1wwqcxl1hfctbr",
+        "publishedFeed": 1798282071000,
+        "found": 1798282357681,
+        "receivedUTC": "2026-12-26T10:52:37.681Z",
+        "evaluated": 1798282358757
+      },
+      "comparisons": [
+        {
+          "publisher": "الجزيرة",
+          "surface": "telegram",
+          "url": "https://t.me/AjaNews/528568",
+          "field": "time[datetime]",
+          "raw": "2026-12-26T10:52:02+00:00",
+          "at": 1798282322000,
+          "utc": "2026-12-26T10:52:02.000Z",
+          "leadMilliseconds": -35681,
+          "leadSecondsRounded": -36,
+          "additional": []
+        }
+      ],
+      "excluded": [
+        {
+          "surface": "telegram",
+          "url": "https://t.me/AjaNews/528566",
+          "field": "time[datetime]",
+          "raw": "2026-12-26T10:18:25+00:00",
+          "at": 1798280305000,
+          "utc": "2026-12-26T10:18:25.000Z",
+          "reason": "مسلك واحد فقط"
+        },
+        {
+          "surface": "article",
+          "url": "https://www.skynewsarabia.com/middle-east/1913811-بالردم-والأتربة-مناصرو-حزب-الله-يقطعون-طرق-مطار-بيروت",
+          "field": "JSON-LD datePublished",
+          "raw": "٢٠٢٦-١٢-٢٦T١٥:٣١:٥٦+0400",
+          "at": 1798284716000,
+          "utc": "2026-12-26T11:31:56.000Z",
+          "reason": "ظهرت على صفحة سكاي العاجلة إشارة سابقة بالوقت النسبي فقط، فلا يُستدل بالمقال على أول تنبيه.",
+          "earlier": "https://www.skynewsarabia.com/breaking-news",
+          "clockCheck": {
+            "url": "https://www.skynewsarabia.com/rss",
+            "field": "pubDate",
+            "raw": "Sat, 26 Dec 2026 11:31:56 GMT",
+            "at": 1798284716000,
+            "utc": "2026-12-26T11:31:56.000Z",
+            "matchesArticle": true,
+            "leadMilliseconds": 2358319,
+            "leadSecondsRounded": 2358
+          }
+        },
+        {
+          "surface": "article",
+          "url": "https://www.alarabiya.net/arab-and-world/2026/12/26/تشديد-امني-للجيش-في-بيروت-تحسبا-لتحركات-حزب-الله",
+          "field": "JSON-LD datePublished",
+          "raw": "2026-12-26T14:45:00.000+0400",
+          "at": 1798281900000,
+          "utc": "2026-12-26T10:45:00.000Z",
+          "reason": "اختلف العنوان الأول في رابط العربية ورسالة تليغرام عن العنوان الحالي. لم نتحقق من وقت إضافة خبر إغلاق الطريق.",
+          "clockCheck": {
+            "url": "https://www.alarabiya.net/ar-news-sitemap.xml",
+            "field": "news:publication_date",
+            "raw": "2026-12-26T13:55:33+04:00",
+            "at": 1798278933000,
+            "utc": "2026-12-26T09:55:33.000Z",
+            "matchesArticle": false,
+            "leadMilliseconds": -3424681,
+            "leadSecondsRounded": -3425
+          },
+          "note": "ساعة الفهرس الرسمي مختلفة عن تاريخ نشر صفحة المقال. المقارنة مع الحقل المبيّن فقط."
+        }
+      ]
+    },
+    {
+      "title": "إعادة افتتاح جسر القساطل على الطريق الدولي M4 في سوريا",
+      "note": "نقل زمان الوصل والجزيرة عن سانا. المقارنة في التوقيت ولا تُعدّ الروايتان تأكيدين مستقلين.",
+      "esnad": {
+        "id": "0ltydrw0k28w0k",
+        "sid": "rbc62d49ec1",
+        "source": "Zaman al-Wasl",
+        "kind": "rss",
+        "url": "https://www.zamanalwsl.net/news/article/180680",
+        "api": "https://esnad-signals-preview.up.railway.app/sanad-v2/api/event?id=0ltydrw0k28w0k",
+        "publishedFeed": 1798287355000,
+        "found": 1798288552324,
+        "receivedUTC": "2026-12-26T12:35:52.324Z",
+        "evaluated": 1798288553254
+      },
+      "comparisons": [
+        {
+          "publisher": "الجزيرة",
+          "surface": "article",
+          "url": "https://www.aljazeera.net/news/2026/12/26/عودة-طريق-اللاذقية-أريحا-إم-4-للخدمة",
+          "field": "JSON-LD datePublished",
+          "raw": "2026-12-26T11:30:13Z",
+          "at": 1798284613000,
+          "utc": "2026-12-26T11:30:13.000Z",
+          "leadMilliseconds": -3939324,
+          "leadSecondsRounded": -3939,
+          "additional": [],
+          "clockCheck": {
+            "url": "https://www.aljazeera.net/news-sitemap.xml",
+            "field": "news:publication_date",
+            "raw": "2026-12-26T11:30:13+00:00",
+            "at": 1798284613000,
+            "utc": "2026-12-26T11:30:13.000Z",
+            "matchesArticle": true,
+            "leadMilliseconds": -3939324,
+            "leadSecondsRounded": -3939
+          }
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "title": "تظاهر أنصار الشيخة حسينة قبيل عودتها المعلنة في بنغلادش",
+      "note": "مقارنة فرانس 24 العربية مع صفحة الجزيرة العربية فقط. لا تشمل النسخة الإنجليزية للجزيرة ولا تقيس بداية الاحتجاجات.",
+      "esnad": {
+        "id": "0zslt9905gupk5",
+        "sid": "r097e152eea",
+        "source": "فرانس 24 عربي",
+        "kind": "rss",
+        "url": "https://www.france24.com/ar/آسيا/20261226-بنغلادش-أنصار-رئيسة-الوزراء-المخلوعة-الشيخة-حسينة-يتظاهرون-قبيل-الموعد-المعلن-لعودتها-من-الهند",
+        "api": "https://esnad-signals-preview.up.railway.app/sanad-v2/api/event?id=0zslt9905gupk5",
+        "publishedFeed": 1798282794000,
+        "found": 1798283643713,
+        "receivedUTC": "2026-12-26T11:14:03.713Z",
+        "evaluated": 1798283644942
+      },
+      "comparisons": [
+        {
+          "publisher": "الجزيرة",
+          "surface": "article",
+          "url": "https://www.aljazeera.net/news/2026/12/26/احتجاجات-واستنفار-في-بنغلاديش-قبيل",
+          "field": "JSON-LD datePublished",
+          "raw": "2026-12-26T11:35:21Z",
+          "at": 1798284921000,
+          "utc": "2026-12-26T11:35:21.000Z",
+          "leadMilliseconds": 1277287,
+          "leadSecondsRounded": 1277,
+          "additional": [],
+          "clockCheck": {
+            "url": "https://www.aljazeera.net/news-sitemap.xml",
+            "field": "news:publication_date",
+            "raw": "2026-12-26T11:35:21+00:00",
+            "at": 1798284921000,
+            "utc": "2026-12-26T11:35:21.000Z",
+            "matchesArticle": true,
+            "leadMilliseconds": 1277287,
+            "leadSecondsRounded": 1277
+          }
+        }
+      ],
+      "excluded": [
+        {
+          "surface": "article",
+          "url": "https://www.alarabiya.net/arab-and-world/2026/12/26/الاف-من-انصار-رئيسة-الوزراء-المخلوعة-الشيخة-حسينة-يتظاهرون-في-بنغلاديش",
+          "field": "JSON-LD datePublished",
+          "raw": "2026-12-26T12:32:00.000+0400",
+          "at": 1798273920000,
+          "utc": "2026-12-26T08:32:00.000Z",
+          "reason": "مقال العربية أسبق من نافذة الأخبار المحفوظة فلا نعرف أول وقت وصول لهذا الحدث.",
+          "clockCheck": {
+            "url": "https://www.alarabiya.net/ar-news-sitemap.xml",
+            "field": "news:publication_date",
+            "raw": "2026-12-26T12:34:38+04:00",
+            "at": 1798274078000,
+            "utc": "2026-12-26T08:34:38.000Z",
+            "matchesArticle": false,
+            "leadMilliseconds": -9565713,
+            "leadSecondsRounded": -9566
+          },
+          "note": "ساعة الفهرس الرسمي مختلفة عن تاريخ نشر صفحة المقال. المقارنة مع الحقل المبيّن فقط."
+        }
+      ]
+    },
+    {
+      "title": "إعلان ضبط مخبأ في محافظة ميسان",
+      "note": "أشارت عاجل وسكاي برسالتيهما إلى بيان الإعلام الأمني العراقي عبر وكالة الأنباء العراقية واع. مصدر البيان واحد.",
+      "esnad": {
+        "id": "1js33ir11yyjyn",
+        "sid": "rd5dce54112",
+        "source": "عاجل",
+        "kind": "rss",
+        "url": "https://ajel.sa/international/2gvmbdduh",
+        "api": "https://esnad-signals-preview.up.railway.app/sanad-v2/api/event?id=1js33ir11yyjyn",
+        "publishedFeed": 1798283206000,
+        "found": 1798283213781,
+        "receivedUTC": "2026-12-26T11:06:53.781Z",
+        "evaluated": 1798283214846
+      },
+      "comparisons": [
+        {
+          "publisher": "سكاي نيوز عربية",
+          "surface": "article",
+          "url": "https://www.skynewsarabia.com/middle-east/1913808-العراق-ضبط-مخبأ-للمقذوفات-الحربية-محافظة-ميسان",
+          "field": "JSON-LD datePublished",
+          "raw": "٢٠٢٦-١٢-٢٦T١٥:٢٧:٠٩+0400",
+          "at": 1798284429000,
+          "utc": "2026-12-26T11:27:09.000Z",
+          "leadMilliseconds": 1215219,
+          "leadSecondsRounded": 1215,
+          "additional": [],
+          "clockCheck": {
+            "url": "https://www.skynewsarabia.com/rss",
+            "field": "pubDate",
+            "raw": "Sat, 26 Dec 2026 11:27:09 GMT",
+            "at": 1798284429000,
+            "utc": "2026-12-26T11:27:09.000Z",
+            "matchesArticle": true,
+            "leadMilliseconds": 1215219,
+            "leadSecondsRounded": 1215
+          }
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "title": "تصريح مستشار رئيس الوزراء الإثيوبي بشأن القوات المصرية قرب الحدود",
+      "note": "نقلت سبق عن وكالة الأنباء الإثيوبية. نشرت العربية الخبر على موقعها قبل حسابها في تليغرام.",
+      "esnad": {
+        "id": "0xms35e0vvnmbg",
+        "sid": "r4b7fed84a4",
+        "source": "سبق",
+        "kind": "rss",
+        "url": "https://sabq.org/article/tivzo09",
+        "api": "https://esnad-signals-preview.up.railway.app/sanad-v2/api/event?id=0xms35e0vvnmbg",
+        "publishedFeed": 1798286599000,
+        "found": 1798286918443,
+        "receivedUTC": "2026-12-26T12:08:38.443Z",
+        "evaluated": 1798286919031
+      },
+      "comparisons": [
+        {
+          "publisher": "العربية",
+          "surface": "article",
+          "url": "https://www.alarabiya.net/arab-and-world/sudan/2026/12/26/اثيوبيا-للسودان-السماح-بوجود-قوات-مصرية-قرب-حدودنا-خط-احمر-",
+          "field": "JSON-LD datePublished",
+          "raw": "2026-12-26T15:45:00.000+0400",
+          "at": 1798285500000,
+          "utc": "2026-12-26T11:45:00.000Z",
+          "leadMilliseconds": -1418443,
+          "leadSecondsRounded": -1418,
+          "additional": [
+            {
+              "surface": "telegram",
+              "url": "https://t.me/Alarabiya/172952",
+              "field": "time[datetime]",
+              "raw": "2026-12-26T11:55:04+00:00",
+              "at": 1798286104000,
+              "utc": "2026-12-26T11:55:04.000Z"
+            }
+          ],
+          "clockCheck": {
+            "url": "https://www.alarabiya.net/ar-news-sitemap.xml",
+            "field": "news:publication_date",
+            "raw": "2026-12-26T15:49:51+04:00",
+            "at": 1798285791000,
+            "utc": "2026-12-26T11:49:51.000Z",
+            "matchesArticle": false,
+            "leadMilliseconds": -1127443,
+            "leadSecondsRounded": -1127
+          },
+          "note": "ساعة الفهرس الرسمي مختلفة عن تاريخ نشر صفحة المقال. المقارنة مع الحقل المبيّن فقط."
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "title": "دفاع ديان لوفرين عن صورة محمد صلاح العائلية",
+      "note": "مقارنة خبر بالفرنسية من موقع ليرال في السنغال بمقال سكاي بالعربية. لا تشمل وقت المنشور الشخصي الأصلي.",
+      "esnad": {
+        "id": "17hftx50pthz9l",
+        "sid": "r83cc6508a7",
+        "source": "Leral",
+        "kind": "rss",
+        "url": "https://www.leral.net/Mohamed-Salah-critique-pour-sa-photo-de-Noel-Dejan-Lovren-prend-sa-defense_a414166.html",
+        "api": "https://esnad-signals-preview.up.railway.app/sanad-v2/api/event?id=17hftx50pthz9l",
+        "publishedFeed": 1798288080000,
+        "found": 1798288897292,
+        "receivedUTC": "2026-12-26T12:41:37.292Z",
+        "evaluated": 1798288899300
+      },
+      "comparisons": [
+        {
+          "publisher": "سكاي نيوز عربية",
+          "surface": "article",
+          "url": "https://www.skynewsarabia.com/sport/1913815-صورة-صلاح-تثير-الجدل-وزميله-السابق-ليفربول-يدافع-عنه",
+          "field": "JSON-LD datePublished",
+          "raw": "٢٠٢٦-١٢-٢٦T١٦:٢٢:٥١+0400",
+          "at": 1798287771000,
+          "utc": "2026-12-26T12:22:51.000Z",
+          "leadMilliseconds": -1126292,
+          "leadSecondsRounded": -1126,
+          "additional": [],
+          "clockCheck": {
+            "url": "https://www.skynewsarabia.com/rss",
+            "field": "pubDate",
+            "raw": "Sat, 26 Dec 2026 12:22:51 GMT",
+            "at": 1798287771000,
+            "utc": "2026-12-26T12:22:51.000Z",
+            "matchesArticle": true,
+            "leadMilliseconds": -1126292,
+            "leadSecondsRounded": -1126
+          }
+        }
+      ],
+      "excluded": []
+    }
+  ],
+  "aljazeeraClockConflicts": [
+    {
+      "surface": "article",
+      "url": "https://www.aljazeera.net/news/2026/12/26/بتكليف-من-الزيدي-وفد-عراقي-رفيع",
+      "field": "JSON-LD datePublished",
+      "raw": "2026-12-26T10:21:24Z",
+      "at": 1798280484000,
+      "utc": "2026-12-26T10:21:24.000Z",
+      "rssRaw": "Sat, 26 Dec 2026 10:21:24 +0300",
+      "rssAt": 1798269684000,
+      "deltaMs": 10800000,
+      "clockCheck": {
+        "url": "https://www.aljazeera.net/news-sitemap.xml",
+        "field": "news:publication_date",
+        "raw": "2026-12-26T10:21:24+00:00",
+        "at": 1798280484000,
+        "utc": "2026-12-26T10:21:24.000Z",
+        "matchesArticle": true
+      }
+    },
+    {
+      "surface": "article",
+      "url": "https://www.aljazeera.net/news/2026/12/26/عاجل-المسؤول-الأمني-لكتائب-حزب-الله-2",
+      "field": "JSON-LD datePublished",
+      "raw": "2026-12-26T11:40:00Z",
+      "at": 1798285200000,
+      "utc": "2026-12-26T11:40:00.000Z",
+      "rssRaw": "Sat, 26 Dec 2026 11:40:00 +0300",
+      "rssAt": 1798274400000,
+      "deltaMs": 10800000,
+      "clockCheck": {
+        "url": "https://www.aljazeera.net/news-sitemap.xml",
+        "field": "news:publication_date",
+        "raw": "2026-12-26T11:40:00+00:00",
+        "at": 1798285200000,
+        "utc": "2026-12-26T11:40:00.000Z",
+        "matchesArticle": true
+      }
+    },
+    {
+      "surface": "article",
+      "url": "https://www.aljazeera.net/news/2026/12/26/إندونيسيا-تنفي-سعيها-لشراء-منظومة-إس-400",
+      "field": "JSON-LD datePublished",
+      "raw": "2026-12-26T11:29:02Z",
+      "at": 1798284542000,
+      "utc": "2026-12-26T11:29:02.000Z",
+      "rssRaw": "Sat, 26 Dec 2026 11:29:02 +0300",
+      "rssAt": 1798273742000,
+      "deltaMs": 10800000,
+      "clockCheck": {
+        "url": "https://www.aljazeera.net/news-sitemap.xml",
+        "field": "news:publication_date",
+        "raw": "2026-12-26T11:29:02+00:00",
+        "at": 1798284542000,
+        "utc": "2026-12-26T11:29:02.000Z",
+        "matchesArticle": true
+      }
+    },
+    {
+      "surface": "article",
+      "url": "https://www.aljazeera.net/news/2026/12/26/عودة-طريق-اللاذقية-أريحا-إم-4-للخدمة",
+      "field": "JSON-LD datePublished",
+      "raw": "2026-12-26T11:30:13Z",
+      "at": 1798284613000,
+      "utc": "2026-12-26T11:30:13.000Z",
+      "rssRaw": "Sat, 26 Dec 2026 11:30:13 +0300",
+      "rssAt": 1798273813000,
+      "deltaMs": 10800000,
+      "clockCheck": {
+        "url": "https://www.aljazeera.net/news-sitemap.xml",
+        "field": "news:publication_date",
+        "raw": "2026-12-26T11:30:13+00:00",
+        "at": 1798284613000,
+        "utc": "2026-12-26T11:30:13.000Z",
+        "matchesArticle": true
+      }
+    },
+    {
+      "surface": "article",
+      "url": "https://www.aljazeera.net/news/2026/12/26/احتجاجات-واستنفار-في-بنغلاديش-قبيل",
+      "field": "JSON-LD datePublished",
+      "raw": "2026-12-26T11:35:21Z",
+      "at": 1798284921000,
+      "utc": "2026-12-26T11:35:21.000Z",
+      "rssRaw": "Sat, 26 Dec 2026 11:35:21 +0300",
+      "rssAt": 1798274121000,
+      "deltaMs": 10800000,
+      "clockCheck": {
+        "url": "https://www.aljazeera.net/news-sitemap.xml",
+        "field": "news:publication_date",
+        "raw": "2026-12-26T11:35:21+00:00",
+        "at": 1798284921000,
+        "utc": "2026-12-26T11:35:21.000Z",
+        "matchesArticle": true
+      }
+    }
+  ],
+  "clockPolicy": "Compare the explicitly identified publication field on each linked source. Retain differing timestamps rather than silently substituting one. A publisher may publish earlier on other platforms or update text later. A duration between two timestamps is not a newsroom speed estimate."
+}

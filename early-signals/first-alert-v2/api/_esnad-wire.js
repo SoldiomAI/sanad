@@ -2,6 +2,7 @@
 
 // Regional feeds from pipeline/daily_anchor.py and four Kuwait publishers from
 // ISNAD_News_Import.zip (05_GCC_6.opml). Publisher country is not event location.
+const {citations}=require('./_esnad-attribution');
 const FEEDS = [
   ['سكاي نيوز عربية', 'https://www.skynewsarabia.com/web/rss'],
   ['الجزيرة نت', 'https://www.aljazeera.net/aljazeerarss'],
@@ -34,8 +35,9 @@ function* fields(xml) {
     const [, cdata, tag, text] = match;
     if (tag === undefined) {
       const key = stack[3];
-      if (row && stack.length === 4 && ['title', 'link', 'pubdate', 'dc:date'].includes(key)) {
+      if (row && stack.length === 4 && ['title', 'link', 'pubdate', 'dc:date', 'description'].includes(key)) {
         row[key] = (row[key] || '') + (cdata ?? decode(text || ''));
+        if(key==='description')row[key]=row[key].slice(0,3500);
         if (row[key].length > 4096) throw new Error('RSS field too long');
       }
       continue;
@@ -106,7 +108,7 @@ async function readRss(fetchImpl, feed, domain) {
   throw new Error('Too many redirects');
 }
 
-async function loadWire(fetchImpl = fetch, now = Date.now()) {
+async function loadWire(fetchImpl = fetch, now = Date.now(), limit=20) {
   return Promise.all(FEEDS.map(async ([name, feed]) => {
     const domain = new URL(feed).hostname.replace(/^www\./, '');
     try {
@@ -127,9 +129,10 @@ async function loadWire(fetchImpl = fetch, now = Date.now()) {
         if (!updated || at > updated) updated = at;
         if (now - time > 86400000) continue;
         const link = url.href;
-        if (!unique.has(link) || unique.get(link).at < at) unique.set(link, { head, src: name, link, at });
+        const mentions=citations(head,decode(row.description||'').replace(/<[^<>]*>/g,' '));
+        if (!unique.has(link) || unique.get(link).at < at) unique.set(link, { head, src: name, link, at,...(mentions.length?{mentions}:{}) });
       }
-      const items = [...unique.values()].sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, 20);
+      const items = [...unique.values()].sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, Math.min(120,limit));
       return { name, ok: items.length > 0, updated, items };
     } catch {
       return { name, ok: false, updated: null, items: [] };
@@ -137,4 +140,4 @@ async function loadWire(fetchImpl = fetch, now = Date.now()) {
   }));
 }
 
-module.exports = { loadWire };
+module.exports = { loadWire, fields, decode };

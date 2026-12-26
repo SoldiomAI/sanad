@@ -69,3 +69,57 @@ test('Specific maritime events are distinguished from port commentary and drills
   assert.deepEqual(signals([report(h)],now),[]);
  }
 });
+
+test('Sports, price metaphors and routine mentions stay out of the queue',()=>{
+  for(const h of [
+    'المنتخب يتعاقد مع لاعبين لتعزيز خط هجومه في الدوري',
+    'Soccer striker on fire as team strengthens its attack',
+    'Stock market crash hits Gulf shares as oil prices collapse',
+    'انهيار أسعار النفط بعد إغلاق البورصة',
+    'استغرق اجتماع الوزراء ساعتين','المتحدث يقول إن الظروف لن تعطل عملي',
+    'Kuwait fire department opens new fire station',
+    'Read this https://example.com/fire/evacuation'
+  ])assert.deepEqual(signals([report(h)],now),[],h);
+});
+test('Retrospectives, speculation, diplomacy and exercises are background',()=>{
+  for(const h of [
+    'في مثل هذا اليوم حريق في الكويت','حصاد 2026 حوادث إغلاق المطارات',
+    'عاجل | وفد يصل المنطقة لبحث استهداف ناقلات النفط',
+    'مع تزايد احتمالات الهجوم العسكري رصد سفينة حربية',
+    'ذكرى مرور عام على انفجار المرفأ','A year in review of tanker attacks',
+    'Ministry condemns the attacks on ships','Fire drill at international airport',
+    'تجربة إخلاء في ميناء الشويخ','Coast guard holds oil spill drill offshore'
+  ])assert.deepEqual(signals([report(h)],now),[],h);
+});
+test('Denials are scoped to incident occurrence, with contradictory reports preserved',()=>{
+  for(const h of [
+    'وزارة الداخلية تنفي وقوع انفجار في الشويخ','النفط تنفي صحة الأنباء عن تسرب نفطي',
+    'لا صحة لما يتداول عن إغلاق ميناء الشعيبة','ماكو حريق بالمطار',
+    'Port authority denies reports of a tanker attack','No evidence of oil spill near port'
+  ])assert.deepEqual(signals([report(h)],now),[],h);
+  const conflict={...report('مسؤول ينفي وقوع انفجار في الميناء'),conflict:true};
+  assert.equal(signals([conflict],now)[0].status,'conflict');
+  const mixed=report('السلطات تنفي وقوع انفجار وأكدت إغلاق ميناء الشويخ');
+  assert.deepEqual(signals([mixed],now)[0].reasons,['disruption']);
+  assert.deepEqual(signals([report('No fire but a power outage at the port')],now)[0].reasons,['disruption']);
+});
+test('Preserve incidents even at sports venues, during exercises and alongside markets',()=>{
+  for(const [h,reason] of [
+    ['Football match suspended after stadium fire','safety'],
+    ['Attack on football stadium reported in Kuwait','safety'],
+    ['اندلاع حريق حقيقي خلال تمرين وهمي في المطار','safety'],
+    ['Oil prices collapse after attack on tanker','maritime'],
+    ['لا إصابات بعد انفجار في الميناء','safety'],
+    ['Militia denies responsibility for attack on vessel near Hormuz','maritime'],
+    ['توقّف الملاحة بعد جنوح السفينة في ميناء الأحمدي','disruption'],
+    ['هجوم سيبراني على شركة كويتية','cyber'],
+    ['متابعة العاصفة الرعدية وتحذير من أمطار غزيرة','weather'],
+    ['Power outage at Kuwait oil terminal','disruption']
+  ])assert.ok(signals([report(h)],now)[0]?.reasons.includes(reason),h);
+});
+test('Military verb storm cannot trigger weather, even in a second translation',()=>{
+  const r={...report('قوات تقتحم مدينة'),en:'Troops storm the city'};
+  assert.deepEqual(signals([r],now)[0].reasons,['safety']);
+  assert.deepEqual(signals([report('Storm warning for the coast')],now)[0].reasons,['weather']);
+  assert.deepEqual(signals([{...report('Oil'),en:'spill'}],now),[]);
+});

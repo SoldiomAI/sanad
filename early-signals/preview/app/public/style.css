@@ -13,3 +13,27 @@ dialog{background:#0f1d2c;color:inherit;width:min(96vw,660px);max-height:85dvh;p
 #speed summary{cursor:pointer;color:#e0eef7}#speed b{float:left;color:#75e5ce;font-size:12px}#metrics{margin-top:13px}#speed p{margin:8px 0;color:#a4bbcc}#leadRows{overflow-wrap:anywhere}
 #filters .chips button{min-height:42px}.badge.disabled{color:#ffc889;background:#423421}
 @media(max-width:680px){#speed{font-size:12px}.chips{gap:6px}.chips button{font-size:12.5px;padding:6px 10px}#speed b{font-size:11px}.meta b{max-width:100%;overflow-wrap:anywhere}}
+#heroMap{position:absolute;inset-inline-end:22px;top:calc(50% - 23px);padding:12px 14px;font-weight:650;border:1px solid #47847e;border-radius:12px;background:#0a252fe6;color:var(--teal);box-shadow:0 4px 22px #00162166}
+#heroMap svg{width:18px;height:18px}
+.mapView .hero{border:0;border-radius:0;background:none;padding:0 3px;margin:20px 0 15px;display:flex;align-items:center;justify-content:space-between}
+.mapView .heroText{width:100%;display:flex;align-items:center;justify-content:space-between;flex-direction:row-reverse}
+.mapView .hero .map,.mapView .stats,.mapView .hero #when{display:none}
+.mapView h1{margin:0;font-size:24px;line-height:1.5}
+#geoMap{scroll-margin:12px}.rubric{display:flex;align-items:center;justify-content:space-between;gap:8px;line-height:1.5;flex-wrap:wrap}
+.rubric span{font-size:13px;color:#b7cad9}.rubric b,.dist{font-size:15px;color:var(--teal)}.dist{display:block;margin-bottom:9px}
+.zonePanel{border:1px solid #34525f;background:#102433;border-radius:16px;padding:14px 17px 16px;margin:14px 0 24px}
+.zonePanel .rubric button{color:var(--blue);border-radius:9px;background:#1c3748;font-size:14px;min-height:40px;padding:6px 12px;font-weight:bold}
+.zonePanel p{font-size:13.5px;margin:7px 0 0;line-height:1.7;color:#bccddc}#rangeTest,#rangeStatus p{color:var(--gold)}
+#settings .zonePanel{margin-bottom:8px;padding:12px}#settings #geoPolicy{font-size:12px}
+#story .digest{border:1px solid #2a545a;border-radius:14px;background:#112b35;overflow-wrap:anywhere;margin:15px 0}
+.briefCopy{padding:14px 16px}.briefCopy p{margin-bottom:0;color:#c2d3e1}.briefCopy ul{padding-inline-start:19px;margin:10px 0 0}.briefCopy li{line-height:1.85;margin:5px 0;font-size:16px}.briefCopy li::marker{color:var(--teal)}.briefCopy small{font-size:12px;line-height:1.6;color:#a8c0d0;display:block;margin-top:11px}
+.original{background:#0e2230;border-top:1px solid #284956;padding:12px 16px;font-size:14px}.original p{margin:9px 0 0;color:#d5e2eb}
+.assessment{display:flex;align-items:center;gap:9px;line-height:1.7;font-size:13px;color:#b9cbd9}.assessment .badge{flex-shrink:0}.loadingTitle{color:var(--muted)}
+dialog{overscroll-behavior:contain}body:has(dialog[open]){overflow:hidden}
+@media(max-width:1000px){nav{gap:2px}nav button{padding:9px 8px;font-size:14px}}
+@media(max-width:760px){nav button{padding:7px 0;font-size:12px}#heroMap{top:38px;inset-inline-end:12px;padding:9px 10px;font-size:12px}.mapView .hero{margin:11px 0}.mapView h1{font-size:21px}.zonePanel{padding:12px;margin:12px 0 20px}.briefCopy{padding:13px}.briefCopy li{font-size:15px}.rubric span{font-size:12px}#story h2{font-size:20px}.mapView .shell:not(.head){max-width:545px}}
+@media(max-width:365px){#heroMap{font-size:11px;padding:8px 6px}.hero h1{font-size:21px}.zonePanel .rubric button{font-size:13px;padding:5px 8px}.rubric b{font-size:14px}}
+
+.timingBanner{background:#102b33;display:flex;align-items:center;gap:10px;padding:13px 15px;border:1px solid #24525a;border-radius:12px;margin-bottom:14px;color:var(--teal);text-decoration:none;font-size:14px}.timingBanner span{color:#c4d7dc;font-size:13px}.timingBanner strong{margin-right:auto}.timingBanner svg{width:18px;height:18px}.chips{flex-wrap:wrap}.chips select{max-width:100%;font-size:13px}#speed summary{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap}
+@media(max-width:610px){.timingBanner{display:grid;grid-template-columns:auto 1fr auto;gap:0 9px;padding:9px 14px}.timingBanner span{grid-column:2}.timingBanner strong{grid-area:1/3/3}.timingBanner svg{grid-row:1/3}.chips select{min-height:38px}}
+.chips select{min-width:145px;height:44px;line-height:normal;padding:0 10px;flex:1 1 150px;display:block;text-overflow:ellipsis}

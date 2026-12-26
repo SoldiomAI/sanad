@@ -86,7 +86,7 @@ export async function download(url,validators={}){
     if([301,302,303,307,308].includes(code)&&res.headers.location){
       res.destroy();
       if(hops===2)throw Error('Publisher redirect limit');
-      target=new URL(res.headers.location,target);continue;
+      target=new URL(res.headers.location,target);if(validators.sameOrigin&&target.origin!==original.origin)throw Error("Different origin");continue;
     }
     const result={code,text:''};
     if(same&&validHeader(res.headers.etag))result.etag=res.headers.etag;

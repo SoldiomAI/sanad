@@ -1,36 +1,14 @@
-# Early signals for the First Alert PWA
+# First Alert preview integration
 
-This is an additive integration kit for SoldiomAI/sanad, reviewed alongside main at b1d1703d9193cf9a90b57a6d93e81933d6ef1e62. The independent review page lives in `sanad-v2/index.html`. The patch contains only new paths. There are no edits to esnad.html, vercel.json, the manifest, the service worker, workflows, or publishing jobs.
+The browser desk lives in early-signals/first-alert-v2 on the chatgpt/early-signals branch. It consumes read-only endpoints. It registers no service worker and makes no production updates. Run the documented local command from README_AR.md in the parent repository.
 
-## Use only the backend
+## Independent update paths
 
-The backend needs these files together.
+The core endpoints use api/esnad-feed.js, api/_esnad-wire.js, api/_esnad-live.js and api/esnad-quakes.js. The new api/esnad-fast.js reads the dedicated monitor’s latest page of up to 35 rows. The browser polls it every five seconds while visible with backoff on failure. The response has a five-second CDN lifetime with a two-second revalidation allowance. This can miss items during bursts. The fixed Kuwait search api/esnad-kuwait.js polls every 20 seconds and has a 15-second CDN lifetime. It imports the shared fast adapter. The sensor and full-feed paths refresh separately every 60 seconds. api/esnad-timing.js is fetched when the timing view is opened, with a 30-second CDN lifetime.
 
-- `api/esnad-feed.js`, `api/_esnad-wire.js`, `api/_esnad-live.js` and `api/esnad-quakes.js`
-- `esnad-ui/model.js` and `esnad-ui/signals.js` (shared CommonJS and browser modules)
-- The five backend JavaScript test files in `tests/`
+Use esnad-ui/stream.js after model.js and signals.js to merge direct, Kuwait, full and sensor inputs. The direct lane retains up to 220 recent rows across successful pages for up to five minutes after the last observation. This is temporary browser state. Recompute at every refresh and upon resuming a tab. The event-country filter uses mentions and publisher metadata only when explicitly given, never a publisher's home country from the fast feed. Supplemental observations are excluded from live decisions after expiry. Raw data received from different clocks can be skewed. No background push, commercial model inference or production account is required.
 
-Use the existing Vercel Node runtime. No additional npm dependencies or API keys are required. The UI, Python collector and docs are optional. Keep this queue separate from the PWA's existing trusted alerts and state.
-
-## Review the patch on a new branch
-
-Run from a clean checkout of the SANAD repository. Both alternatives below assume a new local branch. Skip the switch command if already on the review branch. Use the two patches in order or only the first one for a backend review.
-
-```sh
-git switch -c chatgpt/early-signals
-git apply --check /path/to/01-backend.patch
-git apply --index /path/to/01-backend.patch
-node --test tests/esnad*.test.js
-git diff --cached --stat
-
-# Optional review page and manual collector
-git apply --check /path/to/02-review.patch
-git apply --index /path/to/02-review.patch
-python3 -B -m unittest discover -s tests -p 'test_esnad_sources.py'
-git diff --cached --name-status
-```
-
-All entries should be additions. Stop on a path collision, review differences and resolve them on the new branch. No production routing change is required for the backend. The review page relies on the existing assets/world.svg, icons and IBM Plex Arabic fonts. Vercel can serve the directory at /sanad-v2/. The isolated preview redirects its own root to this path. That preview-only redirect is excluded from both patches.
+The example below integrates the two original endpoints on their own. For the fast desk use the independent request scheduling in esnad-ui/desk.js instead of waiting for all responses together.
 
 ## Consume the signal engine in the existing 23 screens
 
@@ -77,10 +55,16 @@ For operational validation, record publisher timestamp, first server receipt, fi
 
 The reference workflow is [Dataminr First Alert](https://www.dataminr.com/products/first-alert/). The implementation uses the project atlas, fonts and public inputs listed above. There is no dependency on a licensed Dataminr service. The sources in the pilot do not establish any latency advantage over TV or wire news.
 
-At /sanad-v2/ the regional view includes Kuwait, the rest of the GCC, Iraq, Iran, Yemen and maritime topics. The default window is 24 hours. The global tab includes all available regions in that window. Country totals use feed metadata or title mentions. Clicking a country filters the list. Tapping the connection indicator exposes each input's last data timestamp and count before merging. Topic, geographical and signal filters compose with free text. Early signals expire after six hours. The browser recomputes eligibility on refresh and resume.
+At /sanad-v2/ the regional view includes Kuwait, the rest of the GCC, Iraq, Iran, Yemen and maritime topics. The default window is 24 hours. The default All news tab includes all available regions in that window. Country totals use feed metadata or title mentions. Clicking a country filters the list. Tapping the connection indicator exposes each input's last data timestamp and count before merging. Topic, geographical and signal filters compose with free text. Early signals expire after six hours. The browser recomputes eligibility on refresh and resume.
 
 The optional /esnad-ui/related.js module compares substantive headline phrases within 12 hours. It preserves separate reports. Similar writing cannot establish whether two accounts are independent. Translations, dates and source labels can inherit upstream errors. The language control switches the UI and selects the alternate title when the feed supplies one. The source timeline lists evidence for an item, not a verified incident history.
 
 Saved reports and keywords stay in local storage in the preview origin. They do not sync to a user account. A watchlist banner appears when a future poll finds a matching new item from the last hour. No background worker, email, SMS or push integration is enabled. Clicking a row sets #alert/{item.id}. Reloading selects that item when retained in the feed or the device's saved list. External sharing uses the linked source directly so it does not propagate preview authorization. Event deep links in the existing production service worker are untouched.
 
 Briefs contain up to twelve selected headlines and links with optional notes. The draft lasts only for the current browser page. Export uses the operating system's print dialog, or copy the text with its links. For a later integration keep preview drafts, source names, timestamps and verification state together.
+
+## Desk 4.2 integration
+
+Use the new API routes /api/esnad-bulletins and /api/esnad-agencies independently. Both return the existing version 1 envelope. Invoke stream.combine(base, fast, quakes, now, kuwait, [bulletins, agencies], olderRows). Read older rows from /api/esnad-pages?page=1 through 95 while more is true. Each page requests up to three positional slices of 35. They start after the latest page and can drift across updates. A partial result can miss items. Do not use history for new alerts. The adapter imports up to 120 dated RSS links per newsroom per check when supplied.
+
+An evidence role describes the publishing organization. The mentions array holds names and directory links detected by rules, with explicit indicating a possible attribution cue only. A day value is a civil date without time. Do not convert it to midnight for latency or push. The manual example in desk.js and the reviewed photo registry are separate from automatic detection. Place the underscore-prefixed modules beside their handlers. The UI needs the existing assets, fonts, and icon directories at the repository root. No production routing, worker or environment changes are part of this package.
