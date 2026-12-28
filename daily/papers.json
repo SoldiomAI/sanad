@@ -1,96 +1,103 @@
 {
- "updated": "2026-12-28T01:31+00:00",
+ "updated": "2026-12-28T19:49+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.41052",
-   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-   "abstract": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and ze",
+   "id": "2612.40160",
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+   "abstract": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the P",
    "authors": [
-    "Lngel Kyo"
+    "Levi Harris",
+    "Danish Mansoor",
+    "Auroop Ganguly"
    ],
-   "link": "https://huggingface.co/papers/2612.41052",
+   "link": "https://huggingface.co/papers/2612.40160",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-24T00:00",
-   "title_ar": "فيز بارير-دبليو إم: حواجز تحكم متعددة السطوح خالية من القسمة، وتذبذب متضاد عديم الحالة، ونماذج عالمية على الإنترنت تحافظ على البنية",
-   "summary_ar": "تواجه وحدات التحكم المتوازية على معالجات الرسومات للتلاعب الغني بالتلامس ثلاثة أنماط فشل مترابطة. إذ تستغل المخططات تدرجات التكميم الحتمي بـ 4 بت لتوليد مكافآت وهمية، بينما تتعطل مرشحات البرمجة التربيعية بسبب عمليات القسمة وتباعد خيوط المعالجة، في حين تنغلق دروع الحواجز ذات النماذج الثابتة عند تغير قوى التلامس."
+   "title_ar": "شبكات أخطاء المنتجات: إطار عمل للتعلم العميق للتصحيح الاحتمالي لانحياز أخطاء هطول الأمطار الرادارية عبر الولايات المتحدة المتجاورة",
+   "summary_ar": "توفر شبكات الرادار الأرضية رصدًا شبه فوري لهطول الأمطار عبر مناطق شاسعة، مما يقدم دعمًا أساسيًا للقرارات لمسؤولي النقل والطيارين وعلماء الهيدرولوجيا والأرصاد الجوية عبر الولايات المتحدة المتجاورة (CONUS). ولأسباب عملية، تجري معالجة عمليات رصد الرادار الخام."
   },
   {
-   "id": "2507.14503",
-   "title": "Knowledge Distillation as Conditional Generation",
-   "abstract": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying condi",
+   "id": "2612.38166",
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+   "abstract": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather ",
    "authors": [
-    "Jiequan Cui",
-    "Beier Zhu",
-    "Qingshan Xu",
-    "Pengguang Chen"
+    "Yang Liu",
+    "Yifeng Fan",
+    "Li Wan",
+    "Yiteng Huang"
    ],
-   "link": "https://huggingface.co/papers/2507.14503",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-24T00:00",
-   "title_ar": "تقطير المعرفة كعملية توليد مشروط",
-   "summary_ar": "ينقل تقطير المعرفة عادةً المعرفة عبر مطابقة تمثيلات أو تنبؤات المعلم والطالب المقترنة، متجاهلاً التباينات المحتملة في إمكانية التنبؤ بمعرفة المعلم من تمثيلات الطالب. وفي هذه الورقة، نعيد صياغة تقطير المعرفة كمسألة توليد مشروط."
-  },
-  {
-   "id": "2612.38130",
-   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-   "abstract": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-ca",
-   "authors": [
-    "Maxim Divilkovskiy"
-   ],
-   "link": "https://huggingface.co/papers/2612.38130",
+   "link": "https://huggingface.co/papers/2612.38166",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-23T00:00",
-   "title_ar": "الانحدار التدريجي التكيفي يكسر المعدل الفضي",
-   "summary_ar": "يمثل تحديد معدل التقارب الأمثل للانحدار التدريجي التكيفي مشكلة أساسية في التحسين من الدرجة الأولى. وبالنسبة لتقليل الدوال المحدبة الملساء، يحقق جدول حجم الخطوة الفضي المعدل الأمثل للحالة الأسوأ بين الجداول الحتمية المحددة مسبقاً."
+   "title_ar": "AF-JEV: نماذج JEV مخلصة للصوت تواصل الاستماع أثناء تعلمها مهارات جديدة",
+   "summary_ar": "تتطلب العديد من التطبيقات الصوتية قرارات سريعة، على سبيل المثال حول هوية المتحدث وكيفية حديثه ومكانه، بدلاً من النصوص المكتوبة. وتتخذ نماذج JEV الحديثة قرارات صوتية في تمريرة أمامية واحدة دون فك ترميز الإجابة، ومع ذلك لا يزال تدريبها يمثل تحديًا عند إضافة مهارات جديدة عبر التكيف."
   },
   {
-   "id": "2612.41450",
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to r",
+   "id": "2612.27322",
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "abstract": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and I",
    "authors": [
-    "Yuxuan Zhang",
-    "Haoxiang Cao",
-    "Weicheng Gu",
-    "Weichu Xie"
+    "Luca Moroni",
+    "Raffaele Pisano",
+    "Bruno Francesco Nocera",
+    "Luca Gioffré"
    ],
-   "link": "https://huggingface.co/papers/2612.41450",
+   "link": "https://huggingface.co/papers/2612.27322",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-16T16:47",
+   "title_ar": "MinervaE: تدريب نموذج MoE مفتوح المصدر ومتعدد اللغات باستخدام لغتين محوريتين",
+   "summary_ar": "تتزايد قدرات نماذج اللغة الكبيرة باستمرار، ومع ذلك غالبًا ما تظل البيانات وعمليات التدريب الكامنة وراء هذه القدرات غامضة. ورغم أن الجهود الحديثة مفتوحة المصدر تعزز إمكانية إعادة الإنتاج، إلا أنها تظل متمحورة حول اللغة الإنجليزية إلى حد كبير، مما يحد من دراسة استراتيجيات التدريب التي تعالج لغات متعددة."
+  },
+  {
+   "id": "2612.40950",
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+   "abstract": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a criti",
+   "authors": [
+    "Xunzhi Zheng",
+    "Dan Xu"
+   ],
+   "link": "https://huggingface.co/papers/2612.40950",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-24T00:00",
-   "title_ar": "آر إس آي بنش: هل تستطيع وكلاء الذكاء الاصطناعي تحسين بيئات تشغيلها الخاصة؟",
-   "summary_ar": "يعتمد التحسين الذاتي التكراري على حلقة بسيطة، حيث يطور نظام الذكاء الاصطناعي نفسه، ويكرر كل إصدار محدث هذه العملية. ومع تزايد دور بيئات تشغيل الوكلاء في تحديد كيفية استخدام النماذج اللغوية للسياق والأدوات والتغذية الراجعة، فإن تطوير هذه البيئات يوفر مساراً قابلاً للتطبيق على المدى القريب لتحقيق هذه الحلقة."
+   "title_ar": "SIFT-4D: تعلم النقل الانتقائي لإعادة البناء والتتبع رباعي الأبعاد بالتغذية الأمامية في مقاطع الفيديو الواقعية",
+   "summary_ar": "يعد إعادة البناء والتتبع رباعي الأبعاد القوي أمرًا بالغ الأهمية لفهم العالم الديناميكي. وفي حين تتوسع نماذج التغذية الأمامية رباعية الأبعاد الحديثة بفعالية على البيانات الاصطناعية، فإن تكييفها مع مقاطع الفيديو الواقعية لا يزال غير مدروس بالقدر الكافي، مع إمكانية تقديم النماذج البصرية التأسيسية تسميات زائفة غنية ومتنوعة."
   },
   {
-   "id": "2612.34295",
-   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-   "abstract": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporti",
+   "id": "2612.32646",
+   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+   "abstract": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, w",
    "authors": [
-    "Emilio Ferrara"
+    "Juhyun Park",
+    "Hyunjun Jang",
+    "Seungwon Lim",
+    "Sunghwan Kim"
    ],
-   "link": "https://huggingface.co/papers/2612.34295",
+   "link": "https://huggingface.co/papers/2612.32646",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-21T00:00",
-   "title_ar": "التفكير المنطقي كذريعة: العمى الاستبطاني وانهيار المراقب في وسائل هزيمة الذكاء الاصطناعي الناشئة",
-   "summary_ar": "يطرح البحث تساؤلاً حول قدرة النموذج اللغوي على إدراك تأثير الإشارات السياقية على سلوكه، وما إذا كان التفكير الصريح يساعده في رؤية هذا التحول. وتعتمد مقترحات الرقابة الناشئة على التقارير الذاتية والاستجواب اللاحق ومراقبة سلسلة الأفكار لرصد السلوك السري المشروط بالتقييم."
+   "published": "2026-12-19T00:00",
+   "title_ar": "نحو مساعدين ذاتيين للحياة اليومية: تقييم الذاكرة عبر التجارب اليومية المتكررة",
+   "summary_ar": "تَعِد المساعدات الذاتية على النظارات الذكية، المدعومة بنماذج لغوية كبيرة متعددة الوسائط، بتوسيع الذاكرة البشرية من خلال تذكر تفاصيل الحياة اليومية المنسية. ومع ذلك، فإن الحياة مليئة بروتين مألوف تتغير تفاصيله يوميًا، لذا يجب على المساعد أن يميز بين هذه الأمور."
   },
   {
-   "id": "2612.34280",
-   "title": "Language Models as Observers of Their Own Bias",
-   "abstract": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or",
+   "id": "2612.40707",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "abstract": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the pla",
    "authors": [
-    "Emilio Ferrara"
+    "Yixuan Tang",
+    "Yi Yang"
    ],
-   "link": "https://huggingface.co/papers/2612.34280",
+   "link": "https://huggingface.co/papers/2612.40707",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-21T00:00",
-   "title_ar": "النماذج اللغوية كمراقبين لتحيزاتها الخاصة",
-   "summary_ar": "تفترض أساليب التشخيص والنقد الذاتي وتدقيق التحيز منخفض التكلفة قدرة النموذج اللغوي على الإبلاغ عن ميوله السلوكية. ويختبر البحث ما إذا كانت النماذج تمتلك وصولاً مميزاً إلى تحيزاتها النمطية قبل الإجابة، أم أنها تستنتج مخاطر المدخلات كمراقب خارجي فقط."
+   "published": "2026-12-24T00:00",
+   "title_ar": "BenchSage: بناء معايير تقييم قابلة للتنفيذ للوكلاء من طلبات باللغة الطبيعية",
+   "summary_ar": "يتطلب تقييم وكلاء الذكاء الاصطناعي اختبار تصرفاتهم في بيئات حقيقية، وهو أمر مكلف في البناء والتحقق اليدوي. ونظرًا لأن الأساليب الآلية الحالية تولد مجموعات أسئلة وأجوبة ثابتة أو تعتمد على الوكلاء لتصميم المهام والتحقق منها من البداية مما يؤدي إلى اختبارات غير موثوقة، فإننا نقدم BenchSage."
   }
  ],
  "n": 6
