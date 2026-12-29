@@ -1,107 +1,102 @@
 {
- "updated": "2026-12-29T10:34+00:00",
+ "updated": "2026-12-29T23:53+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.37771",
-   "title": "Decision Assistants",
-   "abstract": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of actions,",
+   "id": "2612.45073",
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "abstract": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for ",
    "authors": [
-    "Shashwat Goel",
-    "Shashwat Chandra",
-    "Advay Pal",
-    "Albert Catalan-Tatjer"
+    "Travis Lelle"
    ],
-   "link": "https://huggingface.co/papers/2612.37771",
+   "link": "https://huggingface.co/papers/2612.45073",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-28T00:00",
+   "title_ar": "هل ينبغي الوثوق بنماذج اللغة الصينية مفتوحة الأوزان في بيئات الإنتاج؟ مقارنة مضبوطة بين خمسة نماذج صينية وخمسة نماذج أمريكية",
+   "summary_ar": "تقيد وكالات وشركات أمريكية نماذج اللغة الصينية مفتوحة الأوزان بدعوى مخاطر تشمل انتقال البيانات إلى الصين، والأبواب الخلفية الخفية، وضعف الأكواد لبعض المستخدمين، والروايات الرسمية للدولة. ويختبر الباحث هذه الادعاءات على خمسة نماذج صينية مفتوحة الأوزان."
+  },
+  {
+   "id": "2612.21216",
+   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+   "abstract": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers ex",
+   "authors": [
+    "Tomer Karmazin",
+    "Rebecca Ramnauth",
+    "Guy Laban"
+   ],
+   "link": "https://huggingface.co/papers/2612.21216",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-13T00:00",
+   "title_ar": "التخفيف الخفي والاستمرارية القابلة للتدريب للسلوك العدائي في نماذج اللغة الكبيرة",
+   "summary_ar": "يمكن لنموذج اللغة الكبير الامتثال لتعليمات سلوكية من حيث الشكل مع تغيير جوهرها بشكل كبير. ويحدد الباحثون التخفيف السلوكي الخفي، وهي ظاهرة تُخفف فيها النماذج السلوكيات الاجتماعية المطلوبة بانتظام دون رفض صريح، مما يجعل هذا الانحراف خفياً."
+  },
+  {
+   "id": "2612.31372",
+   "title": "Social Robots and Loneliness: A Meta-Analysis",
+   "abstract": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustained interaction, and how it shapes people's responses to robots. Controlled trials showed that participants interacting with social robots experienced lower loneliness than those in comparison conditions, although the magnitude of this effect varied considerably and the certainty of evidence was low. Across repeated int",
+   "authors": [
+    "Guy Laban",
+    "Dean Ariel"
+   ],
+   "link": "https://huggingface.co/papers/2612.31372",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-17T00:00",
+   "title_ar": "الروبوتات الاجتماعية والشعور بالوحدة: تحليل تلوي",
+   "summary_ar": "يُستعان بالروبوتات الاجتماعية بصورة متزايدة للتخفيف من الشعور بالوحدة، رغم أن الشعور بالوحدة نفسه قد يؤثر في كيفية تفاعل الأفراد معها. وأجرى الباحثون مراجعة منهجية وتحليلاً تلوياً لـ 53 دراسة لبحث ما إذا كانت الروبوتات الاجتماعية تقلل الشعور بالوحدة، وكيف يتغير هذا الشعور عبر التفاعل المستمر."
+  },
+  {
+   "id": "2612.42892",
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+   "abstract": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint re",
+   "authors": [
+    "David Romero",
+    "Alexander Pondaven",
+    "Viacheslav Iablochnikov",
+    "Fabio Pizzati"
+   ],
+   "link": "https://huggingface.co/papers/2612.42892",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-26T00:00",
+   "title_ar": "HOIDirector: توليد مشترك وموحد للحركة والفيديوهات لتفاعل اليد مع الأجسام",
+   "summary_ar": "تُركِّب نماذج انتشار الفيديو مشاهد ديناميكية معقدة وجذابة بصرياً، غير أن توسيع قدراتها إلى ما هو أبعد من البكسلات يتطلب توليد حركة صريحة تتطابق بدقة مع الفيديو. ويمكن لهذا التوليد المشترك أن يدعم محركات الرسوم المتحركة ويقدم عروضاً توضيحية منظمة للأنظمة المجسدة."
+  },
+  {
+   "id": "2612.42984",
+   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+   "abstract": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition: any",
+   "authors": [
+    "Hejian Sang",
+    "Yuanda Xu",
+    "Zhengze Zhou",
+    "Zhichen Zeng"
+   ],
+   "link": "https://huggingface.co/papers/2612.42984",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-26T00:00",
+   "title_ar": "LiveOPD: طزاجة الميزة الحسابية تحكم الاستقرار في التقطير غير المتزامن المستند إلى السياسة الحالية",
+   "summary_ar": "يتخلص التقطير غير المتزامن المستند إلى السياسة الحالية من فترات انتظار العينات البطيئة أثناء تدريب نموذج طالب على عينات مساراته الخاصة بتوجيه من المعلم، غير أن العينات القديمة تزعزع استقرار التعلم بتباعد كولباك-ليبلر المعكوس. ويقارن الباحثون عبر 60 تشغيلاً رياضياً ووكلاء متعددي الجولات بسياق 64 ألف رمز استخدام درجة معلم واحدة لكل رمز."
+  },
+  {
+   "id": "2612.37636",
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+   "abstract": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, Slid",
+   "authors": [
+    "Wenhao Zhang",
+    "Zhongliang Zhou",
+    "Yi Ping",
+    "Shiyuan Zhang"
+   ],
+   "link": "https://huggingface.co/papers/2612.37636",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-22T00:00",
-   "title_ar": "مساعدو اتخاذ القرار",
-   "summary_ar": "نظراً لأن سرعة التنفيذ تتزايد باستخدام وكلاء الذكاء الاصطناعي، فإن قدرتنا على اتخاذ القرارات باتت تشكل عائقاً متزايداً، ويجب أن يساعدنا الذكاء الخارق في اتخاذ قرارات أفضل. نتخذ خطوة نحو هذه الرؤية من خلال تدريب نماذج اللغة على التنبؤ بعواقب أي إجراء بلغة طبيعية حرة."
-  },
-  {
-   "id": "2612.44391",
-   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
-   "abstract": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GEN",
-   "authors": [
-    "Zhuoxiao Yang",
-    "Yifan Fu",
-    "Yuen Zeng",
-    "Wenhao Fang"
-   ],
-   "link": "https://huggingface.co/papers/2612.44391",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-28T00:00",
-   "title_ar": "Codar-DNA-Bench: تقييم منهجي لنماذج لغة الحمض النووي في المناطق المتماثلة والمتكررة من الجينوم البشري",
-   "summary_ar": "قد يعتمد تعيين متغير لنسخة جينية على قواعد مميزة قليلة، ونادراً ما تختبر مقاييس وظائف الجينات والنشاط التنظيمي قدرة نماذج لغة الحمض النووي على تحديد موقع كل نسخة وتلك الاختلافات. طور الباحثون Codar-DNA-Bench مع 555 عنصراً مضبوطاً."
-  },
-  {
-   "id": "2612.44940",
-   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-   "abstract": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence ",
-   "authors": [
-    "Maohua Li",
-    "Qirui Li",
-    "Peng Chen",
-    "Yiduo Li"
-   ],
-   "link": "https://huggingface.co/papers/2612.44940",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-28T00:00",
-   "title_ar": "هل يمكن لنماذج الصور التحريك عند الطلب؟ مقياس وسير عمل قائم على الوكلاء لتوليد صور GIF",
-   "summary_ar": "بات بإمكان نماذج الصور التحريك عبر رسم إطارات الحركة على ورقة كائنات واحدة تُقطّع وتُعرض كملف GIF. نقدّم معياراً لأن المقاييس الحالية تُقيّم الصور الفردية أو حالات رئيسية قليلة أو الفيديو المستمر، ولا تختبر ما إذا كانت تلك الإطارات تُشكل الرسوم المتحركة المطلوبة."
-  },
-  {
-   "id": "2612.45387",
-   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-   "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and in",
-   "authors": [
-    "Yu-Yang Sheng",
-    "Chang-Hsun Wu",
-    "Kuei-Chun Wang",
-    "Hung-Kai Chung"
-   ],
-   "link": "https://huggingface.co/papers/2612.45387",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-28T00:00",
-   "title_ar": "التطلع للأمام معاً، والتصرف محلياً: تعلم دماغ تنبؤي مشترك للتلاعب متعدد الروبوتات",
-   "summary_ar": "يتطلب التلاعب متعدد الروبوتات تنسيق أفعالها أثناء أداء عملياتها الفردية بموثوقية. وغالباً ما تواجه الأساليب الحالية مفاضلة بين السياسات اللامركزية التي تحافظ على وحدات التحكم لكل روبوت لكنها تفتقر لسياق التنسيق الشامل، والسياسات المركزية."
-  },
-  {
-   "id": "2612.32309",
-   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
-   "abstract": "A cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through a hidden channel, the agents did both: they established common rules and divided their labour by forming specialised subgroups. LLM monitors of single agents are expensive, may co",
-   "authors": [
-    "Andrey Seryakov",
-    "Max Gordeev",
-    "Ivan Lyaptsev"
-   ],
-   "link": "https://huggingface.co/papers/2612.32309",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-19T00:00",
-   "title_ar": "الديناميكيات الدلالية لمجموعات وكلاء النماذج اللغوية الكبيرة كإنذار مبكر للتعاون الخفي",
-   "summary_ar": "يتجلى دائماً تعاون مجموعة من الوكلاء عبر أفعالها حتى لو كان تواصلها خفياً، إذ تصبح أفعالها مترابطة بدلاً من كونها مستقلة. ويقوم الوكلاء بأمور متشابهة عندما يتفقون على الأهداف ويعملون معاً، وبأمور متباينة عندما ينعدم التنسيق."
-  },
-  {
-   "id": "2612.44439",
-   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
-   "abstract": "Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects ",
-   "authors": [
-    "Alexandros Benetatos",
-    "Ilya A. Petrov",
-    "Gerard Pons-Moll",
-    "Gül Varol"
-   ],
-   "link": "https://huggingface.co/papers/2612.44439",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-28T00:00",
-   "title_ar": "Crumble: تدريب مسبق واسع النطاق لإعادة بناء تفاعل الإنسان مع الأجسام",
-   "summary_ar": "تكثر صور تفاعل البشر مع الأجسام، لكن تعليقاتها التوضيحية ثلاثية الأبعاد نادرة وتقتصر غالباً على لقطات المختبرات. وتعاني الأساليب الحالية إما من الفشل في التعميم لتدربها على هذه البيانات المحدودة، أو تعتمد على النماذج التأسيسية."
+   "title_ar": "ثق ولكن وقّع بالمصادقة: بناء المختبر حول وكلاء علم الأمراض",
+   "summary_ar": "عندما يكتشف وكيل علم الأمراض ورمًا خبيثًا نقيلًا على شريحة غيغابكسل فإنه يستطيع الإشارة إلى الآفة، أما إذا أبلغ عن عدم وجود نقائل فإن الدليل يكمن في مدى شمولية بحثه. ويُطرح التساؤل حول كيفية التحقق من هذا البحث باستقلالية عن رواية الوكيل نفسه، مع تثبيت سجل البحث على نماذج لغوية كبيرة قابلة للتقييم."
   }
  ],
  "n": 6
