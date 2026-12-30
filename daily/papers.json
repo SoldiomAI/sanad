@@ -1,102 +1,107 @@
 {
- "updated": "2026-12-29T23:53+00:00",
+ "updated": "2026-12-30T12:43+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.45073",
-   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-   "abstract": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for ",
+   "id": "2612.46239",
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+   "abstract": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-l",
    "authors": [
-    "Travis Lelle"
+    "Seungjae Lim",
+    "Sukmin Cho",
+    "Sumin Lee",
+    "Youngjin Kwon"
    ],
-   "link": "https://huggingface.co/papers/2612.45073",
+   "link": "https://huggingface.co/papers/2612.46239",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-28T00:00",
-   "title_ar": "هل ينبغي الوثوق بنماذج اللغة الصينية مفتوحة الأوزان في بيئات الإنتاج؟ مقارنة مضبوطة بين خمسة نماذج صينية وخمسة نماذج أمريكية",
-   "summary_ar": "تقيد وكالات وشركات أمريكية نماذج اللغة الصينية مفتوحة الأوزان بدعوى مخاطر تشمل انتقال البيانات إلى الصين، والأبواب الخلفية الخفية، وضعف الأكواد لبعض المستخدمين، والروايات الرسمية للدولة. ويختبر الباحث هذه الادعاءات على خمسة نماذج صينية مفتوحة الأوزان."
+   "published": "2026-12-29T00:00",
+   "title_ar": "كاست: الاستضافة المشتركة المدركة للمكانية لخدمة نماذج اللغات الكبيرة متعددة الوكلاء بكفاءة",
+   "summary_ar": "تستدعي الأنظمة متعددة الوكلاء وكلاء محددين بشكل متكرر عبر سياقات متنامية، مما يتيح فرصًا كبيرة لإعادة استخدام بادئات مفاتيح وقيم الذاكرة المخبئية (KV). ويعتمد تحول هذه الفرص إلى إصابات ناجحة في الذاكرة المخبئية على تحديد أي الوكلاء يتشاركون نسخة الخادم نفسها، حيث تحدد حركة بياناتهم بقاء هذه البادئات."
   },
   {
-   "id": "2612.21216",
-   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-   "abstract": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers ex",
+   "id": "2612.41409",
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+   "abstract": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by o",
    "authors": [
-    "Tomer Karmazin",
-    "Rebecca Ramnauth",
-    "Guy Laban"
+    "Shengrong Gu",
+    "Peiyan Guan",
+    "Yequan Bie",
+    "Duo Li"
    ],
-   "link": "https://huggingface.co/papers/2612.21216",
+   "link": "https://huggingface.co/papers/2612.41409",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-13T00:00",
-   "title_ar": "التخفيف الخفي والاستمرارية القابلة للتدريب للسلوك العدائي في نماذج اللغة الكبيرة",
-   "summary_ar": "يمكن لنموذج اللغة الكبير الامتثال لتعليمات سلوكية من حيث الشكل مع تغيير جوهرها بشكل كبير. ويحدد الباحثون التخفيف السلوكي الخفي، وهي ظاهرة تُخفف فيها النماذج السلوكيات الاجتماعية المطلوبة بانتظام دون رفض صريح، مما يجعل هذا الانحراف خفياً."
+   "published": "2026-12-24T00:00",
+   "title_ar": "داكابو: استبدال موحد للشخصيات في الوقت الفعلي لمقاطع فيديو تمتد لدقائق",
+   "summary_ar": "يعمل استبدال شخصيات الفيديو على تبديل الأشخاص في الفيديو المصدر بهويات مرجعية مع الحفاظ على الحركة والإضاءة والمارة ومزامنة الشفاه. وتعمل الأساليب الحالية عادةً على مقاطع قصيرة تتراوح بين 5 إلى 10 ثوانٍ، كما تواجه صعوبة في التوسع نظرًا لارتفاع تكلفة الانتباه ثنائي الاتجاه وندرة مقاطع الفيديو الطويلة المقترنة للتدريب."
   },
   {
-   "id": "2612.31372",
-   "title": "Social Robots and Loneliness: A Meta-Analysis",
-   "abstract": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustained interaction, and how it shapes people's responses to robots. Controlled trials showed that participants interacting with social robots experienced lower loneliness than those in comparison conditions, although the magnitude of this effect varied considerably and the certainty of evidence was low. Across repeated int",
+   "id": "2612.42257",
+   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+   "abstract": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map, where repeated observations of the same objects introduce long-range constraints into an increment",
    "authors": [
-    "Guy Laban",
-    "Dean Ariel"
+    "Tom Fischer",
+    "Xiaojie Zhang",
+    "Lukas Rosenberger Schmid",
+    "Wolfram Burgard"
    ],
-   "link": "https://huggingface.co/papers/2612.31372",
+   "link": "https://huggingface.co/papers/2612.42257",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-17T00:00",
-   "title_ar": "الروبوتات الاجتماعية والشعور بالوحدة: تحليل تلوي",
-   "summary_ar": "يُستعان بالروبوتات الاجتماعية بصورة متزايدة للتخفيف من الشعور بالوحدة، رغم أن الشعور بالوحدة نفسه قد يؤثر في كيفية تفاعل الأفراد معها. وأجرى الباحثون مراجعة منهجية وتحليلاً تلوياً لـ 53 دراسة لبحث ما إذا كانت الروبوتات الاجتماعية تقلل الشعور بالوحدة، وكيف يتغير هذا الشعور عبر التفاعل المستمر."
+   "published": "2026-12-25T00:00",
+   "title_ar": "سلالوم: التموضع المتدفق ورسم الخرائط طويلة المدى للكائنات من الفيديو",
+   "summary_ar": "تُقدّر نماذج إعادة البناء ثلاثية الأبعاد ذات التغذية الأمامية حركة الكاميرا وهندسة المشهد من فيديو RGB، لكنها تفتقر عادةً إلى تمثيلات دائمة للكائنات المنفردة. ونقدم نظام \"سلالوم\"، وهو نظام تدفقي يعتمد على RGB فقط للتموضع المشترك للكاميرا ورسم خرائط دائمة للكائنات بمقياس متري."
   },
   {
-   "id": "2612.42892",
-   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
-   "abstract": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint re",
+   "id": "2612.46632",
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+   "abstract": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-tim",
    "authors": [
-    "David Romero",
-    "Alexander Pondaven",
-    "Viacheslav Iablochnikov",
-    "Fabio Pizzati"
+    "Younggeun Lee",
+    "Byeonghyeon Lee",
+    "Seungtae Nam",
+    "Seungryong Lee"
    ],
-   "link": "https://huggingface.co/papers/2612.42892",
+   "link": "https://huggingface.co/papers/2612.46632",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-26T00:00",
-   "title_ar": "HOIDirector: توليد مشترك وموحد للحركة والفيديوهات لتفاعل اليد مع الأجسام",
-   "summary_ar": "تُركِّب نماذج انتشار الفيديو مشاهد ديناميكية معقدة وجذابة بصرياً، غير أن توسيع قدراتها إلى ما هو أبعد من البكسلات يتطلب توليد حركة صريحة تتطابق بدقة مع الفيديو. ويمكن لهذا التوليد المشترك أن يدعم محركات الرسوم المتحركة ويقدم عروضاً توضيحية منظمة للأنظمة المجسدة."
+   "published": "2026-12-29T00:00",
+   "title_ar": "فلاش إل في إس إم: محول بزمن ثابت لتوليد مشاهد من زوايا جديدة",
+   "summary_ar": "برزت التمثيلات الكامنة للمشاهد كبديل واعد لتوليد المشاهد من زوايا جديدة، حيث تُشفّر الملاحظات متعددة الزوايا إلى ميزات مُتعلَّمة دون الاعتماد على بدائيات هندسية محددة مسبقًا أو عمليات تصيير. وعلى الرغم من واعديتها، فإن تحقيقها باستخدام البنى العصبية الحديثة يواجه تحديات."
   },
   {
-   "id": "2612.42984",
-   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-   "abstract": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition: any",
+   "id": "2612.39754",
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H^2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to othe",
    "authors": [
-    "Hejian Sang",
-    "Yuanda Xu",
-    "Zhengze Zhou",
-    "Zhichen Zeng"
+    "JiHyuk Byun",
+    "Jungmyung Wi",
+    "Geewook Kim"
    ],
-   "link": "https://huggingface.co/papers/2612.42984",
+   "link": "https://huggingface.co/papers/2612.39754",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-26T00:00",
-   "title_ar": "LiveOPD: طزاجة الميزة الحسابية تحكم الاستقرار في التقطير غير المتزامن المستند إلى السياسة الحالية",
-   "summary_ar": "يتخلص التقطير غير المتزامن المستند إلى السياسة الحالية من فترات انتظار العينات البطيئة أثناء تدريب نموذج طالب على عينات مساراته الخاصة بتوجيه من المعلم، غير أن العينات القديمة تزعزع استقرار التعلم بتباعد كولباك-ليبلر المعكوس. ويقارن الباحثون عبر 60 تشغيلاً رياضياً ووكلاء متعددي الجولات بسياق 64 ألف رمز استخدام درجة معلم واحدة لكل رمز."
+   "published": "2026-12-24T00:00",
+   "title_ar": "مفيد للمستخدم، وغير ضار بالآخرين؟ معيار للخدمة المباشرة لوكلاء الويب المفيدين وغير الضارين عند تعارض الأمرين",
+   "summary_ar": "أصبح وكلاء الويب يقومون بالحجز والشراء والنشر نيابة عن المستخدمين على مواقع حقيقية، لكن تلبية كل ما يطلبه المستخدم قد تلحق الضرر بالآخرين؛ فحجز خمسة مطاعم لمستخدم سيزور واحدًا فقط يترك أربع طاولات فارغة، بينما الرفض التام يتركه بلا أي حجز. ويعتمد القدر الواجب تنفيذه على طبيعة الخدمة."
   },
   {
-   "id": "2612.37636",
-   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-   "abstract": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, Slid",
+   "id": "2612.43639",
+   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "abstract": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support t",
    "authors": [
-    "Wenhao Zhang",
-    "Zhongliang Zhou",
-    "Yi Ping",
-    "Shiyuan Zhang"
+    "Dongyoon Hwang",
+    "Dongjin Kim",
+    "Byungkun Lee",
+    "Kyungmin Lee"
    ],
-   "link": "https://huggingface.co/papers/2612.37636",
+   "link": "https://huggingface.co/papers/2612.43639",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-22T00:00",
-   "title_ar": "ثق ولكن وقّع بالمصادقة: بناء المختبر حول وكلاء علم الأمراض",
-   "summary_ar": "عندما يكتشف وكيل علم الأمراض ورمًا خبيثًا نقيلًا على شريحة غيغابكسل فإنه يستطيع الإشارة إلى الآفة، أما إذا أبلغ عن عدم وجود نقائل فإن الدليل يكمن في مدى شمولية بحثه. ويُطرح التساؤل حول كيفية التحقق من هذا البحث باستقلالية عن رواية الوكيل نفسه، مع تثبيت سجل البحث على نماذج لغوية كبيرة قابلة للتقييم."
+   "published": "2026-12-27T00:00",
+   "title_ar": "بوينت ماب في إل إيه: توسيع نطاق تعلم الروبوت باستخدام خرائط النقاط المتمحورة حوله",
+   "summary_ar": "غالبًا ما تواجه نماذج الرؤية واللغة والعمل (VLAs) صعوبة في المعالجة الدقيقة لأن المشاهدات الصورية لا توفر مباشرة الهندسة المترية ثلاثية الأبعاد للبيئة المادية. ونقدم \"بوينت ماب في إل إيه\"، وهو أول نموذج من هذا النوع مُدرَّب مسبقًا على نطاق واسع باستخدام خرائط نقاط متمحورة حول الروبوت للفهم المكاني ثلاثي الأبعاد المشترك."
   }
  ],
  "n": 6
