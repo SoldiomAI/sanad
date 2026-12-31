@@ -1,106 +1,104 @@
 {
- "updated": "2026-12-31T01:16+00:00",
+ "updated": "2026-12-31T16:41+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.46914",
-   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-   "abstract": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-",
+   "id": "2612.44631",
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+   "abstract": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or challenges it. Recent additions to MISP and its data libraries support this work from initial collection through review, correction and sharing with partners. We map guidance from the ",
    "authors": [
-    "Aditya Jain",
-    "Anmol Pandey",
-    "Liang Chen"
+    "Alexandre Dulaunoy",
+    "Cédric Bonhomme"
    ],
-   "link": "https://huggingface.co/papers/2612.46914",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-29T00:00",
-   "title_ar": "نيم باوند (MnemBound): استرجاع دقيق للأجزاء وزائف للحدث في ذاكرة الوكلاء متعددة المستأجرين",
-   "summary_ar": "تواجه أنظمة ذاكرة الوكلاء متعددة المستأجرين خاصية أمنية متميزة عن التسريب بين المستأجرين. فحتى مع فرض التحكم بالوصول وحمل كل جزء مسترجع أصلًا صالحًا لسجل حقيقي في مستأجر حقيقي، قد يختلق استدعاء الوكيل اللاحق للحدث الموصوف بتلك الأجزاء وقائع زائفة."
-  },
-  {
-   "id": "2612.43775",
-   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-   "abstract": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cata",
-   "authors": [
-    "Bin Xia",
-    "Jian Wang",
-    "Jiehui Huang",
-    "Wenhu Zhang"
-   ],
-   "link": "https://huggingface.co/papers/2612.43775",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-27T00:00",
-   "title_ar": "ديزاين إكس (DesignX): الترميز والتوليد للتصميم البصري القائم على التوصية",
-   "summary_ar": "على الرغم من التطورات الأخيرة في التوليد البصري بالذكاء الاصطناعي، لا يزال التصميم الاحترافي يواجه تحديين: تمكين غير الخبراء من إنشاء تصاميم احترافية، وتحويل الصور النقطية إلى تمثيلات موحدة وقابلة للتعديل تشمل الصور النقطية والرسوميات المتجهية والنصوص. ولمعالجة هذه التحديات، قُدم هذا العمل."
-  },
-  {
-   "id": "2612.45362",
-   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-   "abstract": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band cov",
-   "authors": [
-    "Arnesh Batra",
-    "Karthik Gaur",
-    "Paras Balani",
-    "Ashutosh Ojha"
-   ],
-   "link": "https://huggingface.co/papers/2612.45362",
+   "link": "https://huggingface.co/papers/2612.44631",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-28T00:00",
-   "title_ar": "أستريون (Astreon): تعلم ذاتي الإشراف غير مقيد بالمستشعرات للتصوير الفلكي متعدد النطاقات",
-   "summary_ar": "ترصد المسوح الفلكية السماء بأطوال موجية ودقات مكانية وأعماق مختلفة، مما يعقد نقل التمثيلات المتعلمة عبر الأجهزة، خاصة للنماذج التي تفترض مجموعة ثابتة من النطاقات الضوئية. لذلك، نقدم \"أستريون\"، وهو إطار تعلم ذاتي الإشراف لمعالجة هذه المشكلة."
+   "title_ar": "تحليل التلاعب بالمعلومات والتدخل الأجنبي (FIMI) والتضليل الإعلامي باستخدام MISP",
+   "summary_ar": "توضح هذه الورقة كيف يمكن للمحللين استخدام منصة MISP مفتوحة المصدر لمعلومات التهديدات للتحقيق في التلاعب بالمعلومات والتدخل الأجنبي والتضليل الإعلامي. فالأدلة على تداول رسالة ما قد تقدم معلومات ضئيلة حول من نسّق نشرها أو الأثر الذي أحدثته."
   },
   {
-   "id": "2612.45578",
-   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-   "abstract": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to",
+   "id": "2612.46643",
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "abstract": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate th",
    "authors": [
-    "Muxin Zhou",
-    "Lechen Zhang",
-    "Dezhen Song"
+    "Zhengyuan Lin",
+    "Xiaojie Xu",
+    "Zhen Li",
+    "Yufei Zheng"
    ],
-   "link": "https://huggingface.co/papers/2612.45578",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-28T00:00",
-   "title_ar": "ماب ناف بنش (MapNavBench): تشخيص الملاحة بنماذج الرؤية واللغة في ظل الفجوات بين الخريطة والعالم الواقعي",
-   "summary_ar": "تبحث الدراسة في إمكانية ملاحة الروبوت عبر خرائط موجهة للبشر، مثل خرائط الزوار ومخططات الطوابق والرسومات اليدوية، للوصول إلى وجهة محددة دون مسح المكان مسبقًا. ويتناول العمل قدرة نماذج الرؤية واللغة على الملاحة عند وجود فجوات بين هذه الخرائط والعالم الفعلي كحالات الكوارث."
-  },
-  {
-   "id": "2606.31093",
-   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-   "abstract": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow",
-   "authors": [
-    "Bin Xiao",
-    "Jingfu Dong",
-    "Changran Wang",
-    "Yitian Chen"
-   ],
-   "link": "https://huggingface.co/papers/2606.31093",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-27T00:00",
-   "title_ar": "أومني فلو (Omni-Flow): إطار استدلال مفكك للنماذج متعددة الوسائط المركبة",
-   "summary_ar": "تطورت النماذج متعددة الوسائط الكبيرة الحديثة إلى أنظمة مركبة سريعة التكرار تجمع ديناميكيًا بين المشفرات، والركائز اللغوية، ووحدات مطابقة التدفق أو الانتشار، والمرمزات. في المقابل، لا تزال أطر العمل الحالية مقيدة بمسارات تدفق ثابتة واقتران الحساب بالحالة الخاصة بالمحرك وتواجه صعوبات في التعامل معها."
-  },
-  {
-   "id": "2612.46239",
-   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-   "abstract": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-l",
-   "authors": [
-    "Seungjae Lim",
-    "Sukmin Cho",
-    "Sumin Lee",
-    "Youngjin Kwon"
-   ],
-   "link": "https://huggingface.co/papers/2612.46239",
+   "link": "https://huggingface.co/papers/2612.46643",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-29T00:00",
-   "title_ar": "كاست (Cast): التموضع المشترك المدرك للمحلية لخدمة نماذج اللغة الكبيرة متعددة الوكلاء بكفاءة",
-   "summary_ar": "تستدعي الأنظمة متعددة الوكلاء وكلاء محددين بشكل متكرر عبر سياقات متنامية، مما يخلق فرصًا كبيرة لإعادة استخدام بادئة مفاتيح وقيم الذاكرة (prefix KV). ويعتمد تحول هذه الفرص إلى إصابات ناجحة في الذاكرة المؤقتة على تحديد الوكلاء الذين يتشاركون مثيل الخدمة نفسه؛ إذ تحدد حركة مرورهم بقاء البادئة، في حين يؤدي فقدانها إلى تدني الكفاءة."
+   "title_ar": "VividWorld: توليد قائم على الوكلاء لعوالم ثلاثية الأبعاد ديناميكية وقابلة للاستكشاف",
+   "summary_ar": "يتطلب توليد عوالم ديناميكية قابلة للاستكشاف بحرية من النص اتساقًا مكانيًا وزمانيًا طويل الأمد. وتُركِّب نماذج العوالم الفيديوية الملاحظات المرئية مباشرة، مما يجعل الحفاظ على هذا الاتساق أمرًا صعبًا أثناء الاستكشاف المطوّل والزيارات المتكررة."
+  },
+  {
+   "id": "2612.41457",
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in tr",
+   "authors": [
+    "Shengqiong Wu",
+    "Michael Ying Yang",
+    "Long Chen",
+    "Angela Dai"
+   ],
+   "link": "https://huggingface.co/papers/2612.41457",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-24T00:00",
+   "title_ar": "إعادة التفكير في مخططات المشهد في عصر النماذج التأسيسية: من العلاقات البصرية إلى تجريدات حالة العالم",
+   "summary_ar": "قُدِّمت مخططات المشهد لوصف الكائنات داخل الصورة والعلاقات بينها. ووسّعها الباحثون لاحقًا لتشمل بيئات مرصودة من زوايا متعددة، ومشاهد تتغير بمرور الوقت، وحالات يُخطط ويتصرف بناءً عليها الوكلاء المجسّدون."
+  },
+  {
+   "id": "2612.49053",
+   "title": "Image Generation Is Not Pixel Reconstruction",
+   "abstract": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle ge",
+   "authors": [
+    "Kam Woh Ng",
+    "Zhong Ken Hew",
+    "Chee Seng Chan"
+   ],
+   "link": "https://huggingface.co/papers/2612.49053",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-30T00:00",
+   "title_ar": "توليد الصور ليس إعادة بناء للبكسلات",
+   "summary_ar": "تُنمذج معظم مولدات الصور الكامنة تمثيلات مُتعلَّمة مخصصة لإعادة بناء البكسلات، مما يحفظ التفاصيل الدقيقة الخاصة بكل صورة. ومع ذلك، فإن توليد الصور ليس إعادة بناء للبكسلات، نظرًا لأن العديد من أشكال هذه التفاصيل يظل مقبولًا بمجرد تحديد البنية الكلية للمشهد."
+  },
+  {
+   "id": "2612.35352",
+   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "abstract": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is whether changing the demonstration changes its behavior as intended---and whether that intent survives a change of scene. This calls for a benchmark that systematically varies both ",
+   "authors": [
+    "Yuyang Liu",
+    "Xueguang Lyu",
+    "Yang Gao"
+   ],
+   "link": "https://huggingface.co/papers/2612.35352",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-21T00:00",
+   "title_ar": "RoboVIF: هل تتبع الروبوتات ما يُعرض عليها؟",
+   "summary_ar": "يمكن للعرض التوضيحي نقل ماهية العمل وكيفية تنفيذه، بما في ذلك التفاصيل المكانية والإجرائية التي يصعب التعبير عنها بالكلمات. وتدرس الورقة رسميًا اتباع التعليمات المرئية (VIF): استنتاج متطلبات المهمة المنقولة عبر عرض توضيحي مرئي وإنجازها."
+  },
+  {
+   "id": "2611.02440",
+   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+   "abstract": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-contained, executable software engineering (SWE) tasks. SessionFarmer aligns dialogues with commit history to consolidate related interactions into goal-centered work episodes, recoveri",
+   "authors": [
+    "Ao Lu",
+    "Yuanhao Zeng",
+    "Shaocheng Lan",
+    "Sijie Xu"
+   ],
+   "link": "https://huggingface.co/papers/2611.02440",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-26T00:00",
+   "title_ar": "استخراج معايير تقييم هندسة البرمجيات من جلسات البرمجة العفوية الواقعية",
+   "summary_ar": "تحتاج فرق التطوير إلى مهام قابلة للتكرار من مستودعاتها وسير عملها الخاصة لتقييم وكلاء البرمجة. ومع أن التعاون الحواري بين المطور والوكيل يترك سجلات تفاعل وفيرة، إلا أن هذه السجلات الأولية تتسم بالضوضاء والتشتت عبر الجولات والجلسات."
   }
  ],
  "n": 6
