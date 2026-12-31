@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-30T12:43+00:00",
+ "updated": "2026-12-31T01:16+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
+  {
+   "id": "2612.46914",
+   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+   "abstract": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-",
+   "authors": [
+    "Aditya Jain",
+    "Anmol Pandey",
+    "Liang Chen"
+   ],
+   "link": "https://huggingface.co/papers/2612.46914",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-29T00:00",
+   "title_ar": "نيم باوند (MnemBound): استرجاع دقيق للأجزاء وزائف للحدث في ذاكرة الوكلاء متعددة المستأجرين",
+   "summary_ar": "تواجه أنظمة ذاكرة الوكلاء متعددة المستأجرين خاصية أمنية متميزة عن التسريب بين المستأجرين. فحتى مع فرض التحكم بالوصول وحمل كل جزء مسترجع أصلًا صالحًا لسجل حقيقي في مستأجر حقيقي، قد يختلق استدعاء الوكيل اللاحق للحدث الموصوف بتلك الأجزاء وقائع زائفة."
+  },
+  {
+   "id": "2612.43775",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "abstract": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cata",
+   "authors": [
+    "Bin Xia",
+    "Jian Wang",
+    "Jiehui Huang",
+    "Wenhu Zhang"
+   ],
+   "link": "https://huggingface.co/papers/2612.43775",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-27T00:00",
+   "title_ar": "ديزاين إكس (DesignX): الترميز والتوليد للتصميم البصري القائم على التوصية",
+   "summary_ar": "على الرغم من التطورات الأخيرة في التوليد البصري بالذكاء الاصطناعي، لا يزال التصميم الاحترافي يواجه تحديين: تمكين غير الخبراء من إنشاء تصاميم احترافية، وتحويل الصور النقطية إلى تمثيلات موحدة وقابلة للتعديل تشمل الصور النقطية والرسوميات المتجهية والنصوص. ولمعالجة هذه التحديات، قُدم هذا العمل."
+  },
+  {
+   "id": "2612.45362",
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "abstract": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band cov",
+   "authors": [
+    "Arnesh Batra",
+    "Karthik Gaur",
+    "Paras Balani",
+    "Ashutosh Ojha"
+   ],
+   "link": "https://huggingface.co/papers/2612.45362",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-28T00:00",
+   "title_ar": "أستريون (Astreon): تعلم ذاتي الإشراف غير مقيد بالمستشعرات للتصوير الفلكي متعدد النطاقات",
+   "summary_ar": "ترصد المسوح الفلكية السماء بأطوال موجية ودقات مكانية وأعماق مختلفة، مما يعقد نقل التمثيلات المتعلمة عبر الأجهزة، خاصة للنماذج التي تفترض مجموعة ثابتة من النطاقات الضوئية. لذلك، نقدم \"أستريون\"، وهو إطار تعلم ذاتي الإشراف لمعالجة هذه المشكلة."
+  },
+  {
+   "id": "2612.45578",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "abstract": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to",
+   "authors": [
+    "Muxin Zhou",
+    "Lechen Zhang",
+    "Dezhen Song"
+   ],
+   "link": "https://huggingface.co/papers/2612.45578",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-28T00:00",
+   "title_ar": "ماب ناف بنش (MapNavBench): تشخيص الملاحة بنماذج الرؤية واللغة في ظل الفجوات بين الخريطة والعالم الواقعي",
+   "summary_ar": "تبحث الدراسة في إمكانية ملاحة الروبوت عبر خرائط موجهة للبشر، مثل خرائط الزوار ومخططات الطوابق والرسومات اليدوية، للوصول إلى وجهة محددة دون مسح المكان مسبقًا. ويتناول العمل قدرة نماذج الرؤية واللغة على الملاحة عند وجود فجوات بين هذه الخرائط والعالم الفعلي كحالات الكوارث."
+  },
+  {
+   "id": "2606.31093",
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+   "abstract": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow",
+   "authors": [
+    "Bin Xiao",
+    "Jingfu Dong",
+    "Changran Wang",
+    "Yitian Chen"
+   ],
+   "link": "https://huggingface.co/papers/2606.31093",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-27T00:00",
+   "title_ar": "أومني فلو (Omni-Flow): إطار استدلال مفكك للنماذج متعددة الوسائط المركبة",
+   "summary_ar": "تطورت النماذج متعددة الوسائط الكبيرة الحديثة إلى أنظمة مركبة سريعة التكرار تجمع ديناميكيًا بين المشفرات، والركائز اللغوية، ووحدات مطابقة التدفق أو الانتشار، والمرمزات. في المقابل، لا تزال أطر العمل الحالية مقيدة بمسارات تدفق ثابتة واقتران الحساب بالحالة الخاصة بالمحرك وتواجه صعوبات في التعامل معها."
+  },
   {
    "id": "2612.46239",
    "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
@@ -16,92 +99,8 @@
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-29T00:00",
-   "title_ar": "كاست: الاستضافة المشتركة المدركة للمكانية لخدمة نماذج اللغات الكبيرة متعددة الوكلاء بكفاءة",
-   "summary_ar": "تستدعي الأنظمة متعددة الوكلاء وكلاء محددين بشكل متكرر عبر سياقات متنامية، مما يتيح فرصًا كبيرة لإعادة استخدام بادئات مفاتيح وقيم الذاكرة المخبئية (KV). ويعتمد تحول هذه الفرص إلى إصابات ناجحة في الذاكرة المخبئية على تحديد أي الوكلاء يتشاركون نسخة الخادم نفسها، حيث تحدد حركة بياناتهم بقاء هذه البادئات."
-  },
-  {
-   "id": "2612.41409",
-   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-   "abstract": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by o",
-   "authors": [
-    "Shengrong Gu",
-    "Peiyan Guan",
-    "Yequan Bie",
-    "Duo Li"
-   ],
-   "link": "https://huggingface.co/papers/2612.41409",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-24T00:00",
-   "title_ar": "داكابو: استبدال موحد للشخصيات في الوقت الفعلي لمقاطع فيديو تمتد لدقائق",
-   "summary_ar": "يعمل استبدال شخصيات الفيديو على تبديل الأشخاص في الفيديو المصدر بهويات مرجعية مع الحفاظ على الحركة والإضاءة والمارة ومزامنة الشفاه. وتعمل الأساليب الحالية عادةً على مقاطع قصيرة تتراوح بين 5 إلى 10 ثوانٍ، كما تواجه صعوبة في التوسع نظرًا لارتفاع تكلفة الانتباه ثنائي الاتجاه وندرة مقاطع الفيديو الطويلة المقترنة للتدريب."
-  },
-  {
-   "id": "2612.42257",
-   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
-   "abstract": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map, where repeated observations of the same objects introduce long-range constraints into an increment",
-   "authors": [
-    "Tom Fischer",
-    "Xiaojie Zhang",
-    "Lukas Rosenberger Schmid",
-    "Wolfram Burgard"
-   ],
-   "link": "https://huggingface.co/papers/2612.42257",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-25T00:00",
-   "title_ar": "سلالوم: التموضع المتدفق ورسم الخرائط طويلة المدى للكائنات من الفيديو",
-   "summary_ar": "تُقدّر نماذج إعادة البناء ثلاثية الأبعاد ذات التغذية الأمامية حركة الكاميرا وهندسة المشهد من فيديو RGB، لكنها تفتقر عادةً إلى تمثيلات دائمة للكائنات المنفردة. ونقدم نظام \"سلالوم\"، وهو نظام تدفقي يعتمد على RGB فقط للتموضع المشترك للكاميرا ورسم خرائط دائمة للكائنات بمقياس متري."
-  },
-  {
-   "id": "2612.46632",
-   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-   "abstract": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-tim",
-   "authors": [
-    "Younggeun Lee",
-    "Byeonghyeon Lee",
-    "Seungtae Nam",
-    "Seungryong Lee"
-   ],
-   "link": "https://huggingface.co/papers/2612.46632",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-29T00:00",
-   "title_ar": "فلاش إل في إس إم: محول بزمن ثابت لتوليد مشاهد من زوايا جديدة",
-   "summary_ar": "برزت التمثيلات الكامنة للمشاهد كبديل واعد لتوليد المشاهد من زوايا جديدة، حيث تُشفّر الملاحظات متعددة الزوايا إلى ميزات مُتعلَّمة دون الاعتماد على بدائيات هندسية محددة مسبقًا أو عمليات تصيير. وعلى الرغم من واعديتها، فإن تحقيقها باستخدام البنى العصبية الحديثة يواجه تحديات."
-  },
-  {
-   "id": "2612.39754",
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-   "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H^2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to othe",
-   "authors": [
-    "JiHyuk Byun",
-    "Jungmyung Wi",
-    "Geewook Kim"
-   ],
-   "link": "https://huggingface.co/papers/2612.39754",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-24T00:00",
-   "title_ar": "مفيد للمستخدم، وغير ضار بالآخرين؟ معيار للخدمة المباشرة لوكلاء الويب المفيدين وغير الضارين عند تعارض الأمرين",
-   "summary_ar": "أصبح وكلاء الويب يقومون بالحجز والشراء والنشر نيابة عن المستخدمين على مواقع حقيقية، لكن تلبية كل ما يطلبه المستخدم قد تلحق الضرر بالآخرين؛ فحجز خمسة مطاعم لمستخدم سيزور واحدًا فقط يترك أربع طاولات فارغة، بينما الرفض التام يتركه بلا أي حجز. ويعتمد القدر الواجب تنفيذه على طبيعة الخدمة."
-  },
-  {
-   "id": "2612.43639",
-   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
-   "abstract": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support t",
-   "authors": [
-    "Dongyoon Hwang",
-    "Dongjin Kim",
-    "Byungkun Lee",
-    "Kyungmin Lee"
-   ],
-   "link": "https://huggingface.co/papers/2612.43639",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-27T00:00",
-   "title_ar": "بوينت ماب في إل إيه: توسيع نطاق تعلم الروبوت باستخدام خرائط النقاط المتمحورة حوله",
-   "summary_ar": "غالبًا ما تواجه نماذج الرؤية واللغة والعمل (VLAs) صعوبة في المعالجة الدقيقة لأن المشاهدات الصورية لا توفر مباشرة الهندسة المترية ثلاثية الأبعاد للبيئة المادية. ونقدم \"بوينت ماب في إل إيه\"، وهو أول نموذج من هذا النوع مُدرَّب مسبقًا على نطاق واسع باستخدام خرائط نقاط متمحورة حول الروبوت للفهم المكاني ثلاثي الأبعاد المشترك."
+   "title_ar": "كاست (Cast): التموضع المشترك المدرك للمحلية لخدمة نماذج اللغة الكبيرة متعددة الوكلاء بكفاءة",
+   "summary_ar": "تستدعي الأنظمة متعددة الوكلاء وكلاء محددين بشكل متكرر عبر سياقات متنامية، مما يخلق فرصًا كبيرة لإعادة استخدام بادئة مفاتيح وقيم الذاكرة (prefix KV). ويعتمد تحول هذه الفرص إلى إصابات ناجحة في الذاكرة المؤقتة على تحديد الوكلاء الذين يتشاركون مثيل الخدمة نفسه؛ إذ تحدد حركة مرورهم بقاء البادئة، في حين يؤدي فقدانها إلى تدني الكفاءة."
   }
  ],
  "n": 6
