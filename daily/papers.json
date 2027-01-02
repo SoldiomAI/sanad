@@ -1,107 +1,107 @@
 {
- "updated": "2027-01-01T10:44+00:00",
+ "updated": "2027-01-02T00:56+00:00",
  "note": "الورقةُ مصدرٌ أوّل — الرابطُ يُحيلُ إليها نفسِها لا إلى خبرٍ عنها",
  "items": [
   {
-   "id": "2612.47348",
-   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-   "abstract": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while ",
+   "id": "2612.49288",
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "abstract": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and vie",
    "authors": [
-    "Yuen Chen",
-    "Hari Sundaram",
-    "Han Zhao"
+    "Chong Zeng",
+    "Xuanda Yang",
+    "Lvmin Zhang",
+    "Miloš Hašan"
    ],
-   "link": "https://huggingface.co/papers/2612.47348",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-29T00:00",
-   "title_ar": "كوزال ميكس: تقييم الاكتشاف السببي الهجين باستخدام النماذج اللغوية",
-   "summary_ar": "تستنتج الطرق التقليدية للاكتشاف السببي البنية من البيانات العددية، بينما تستفيد النماذج اللغوية الكبيرة من المعرفة المسبقة حول المتغيرات وآلياتها. ويبحث العمل فيما إذا كان الجمع بين هذين المصدرين يحسّن استعادة المخطط السببي، خصوصاً عند توافق أسماء المتغيرات والبيانات."
-  },
-  {
-   "id": "2609.37656",
-   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
-   "abstract": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex mu",
-   "authors": [
-    "Bowen Yuan",
-    "Danny Wang",
-    "Ruihong Qiu",
-    "Zijian Wang"
-   ],
-   "link": "https://huggingface.co/papers/2609.37656",
+   "link": "https://huggingface.co/papers/2612.49288",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-30T00:00",
-   "title_ar": "تتبع الأدلة: الإسناد الموثوق للرموز عبر الاستدلال البصري اللغوي",
-   "summary_ar": "تُظهر النماذج البصرية اللغوية الكبيرة قدرات استدلالية قوية، ولكن يصعب تحديد الأدلة البصرية والنصية الداعمة لإجاباتها. ويشرح الإسناد الموثوق للرموز استجابة النموذج عبر منح درجات ترتّب رموز الصورة والأمر بحسب مساهمتها."
+   "title_ar": "MatDuet: استخراج إجرائي للمواد قائم على الوكلاء من نماذج الفيديو التوليدية",
+   "summary_ar": "تُعد المواد الإجرائية برامج قابلة للتعديل تُولّد مظهر السطح بدقة عشوائية، لكن تأليفها يتطلب خبرة كبيرة. ويُمثل توليدها تلقائيًا مشكلة صعبة تنطوي على تصميم برامجي منفصل وملاءمة مستمرة للمعلمات، لذا نُقدّم MatDuet."
   },
   {
-   "id": "2612.51192",
-   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-   "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time s",
+   "id": "2612.41929",
+   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+   "abstract": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc codec that reconstructs a semantic vector for every original Gaussian while leaving the geometry and downstream rendering interface unchanged. Concretely, we design a regional sharing strategy that ex",
    "authors": [
-    "Junyu Zhang",
-    "Mingtong Zhang",
-    "Runpei Dong",
-    "Xialin He"
+    "Xu Wang",
+    "Haojie Chen",
+    "Lingzhuo Liu",
+    "Qiudan Zhang"
    ],
-   "link": "https://huggingface.co/papers/2612.51192",
+   "link": "https://huggingface.co/papers/2612.41929",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-25T00:00",
+   "title_ar": "ACGaussian: دلالات كائنات مضغوطة بالأطلس لطريقة 3D Gaussian Splatting",
+   "summary_ar": "تُرفق تقنية 3D Gaussian Splatting (3DGS) الدلالية ميزات عالية الأبعاد بالبدائيات الغاوسية، لكنها تفرض أيضًا تحديات حرجة مثل العبء المفرط على التخزين وعرض نطاق الإرسال المحدود. وعادةً ما تُعيد أساليب الحقول المدمجة الحالية تصميم بناء الحقل، في حين تعتمد الشفرة المتجهة العامة..."
+  },
+  {
+   "id": "2612.48018",
+   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+   "abstract": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII ",
+   "authors": [
+    "Arya Fayyazi",
+    "Saeid Shokoufa",
+    "Seyedarmin Azizi",
+    "Erfan Baghaei Portaghloo"
+   ],
+   "link": "https://huggingface.co/papers/2612.48018",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-30T00:00",
+   "title_ar": "التذكر قد يُسبب النسيان، وينبغي له ذلك: التثبيط المستحث بالاسترجاع ضد التداخل الاستباقي في النماذج اللغوية الكبيرة",
+   "summary_ar": "عندما تتغير حقيقة ما ضمن نص، ينبغي للنموذج اللغوي تقديم أحدث قيمة، ولكنه غالبًا ما يُعطي قيمة قديمة. ويزداد هذا التداخل الاستباقي سوءًا كلما تكرر تغير الحقيقة مع جدوى ضئيلة جدًا للهندسة التوجيهية، غير أن الذاكرة البشرية تمتلك علاجًا لذلك؛ إذ يؤدي استرجاع ذكرى معينة إلى كبح الذكرى المنافسة."
+  },
+  {
+   "id": "2612.49973",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "abstract": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that ",
+   "authors": [
+    "Cai Xu",
+    "Zheyuan Yang",
+    "Yilun Zhao"
+   ],
+   "link": "https://huggingface.co/papers/2612.49973",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-31T00:00",
-   "title_ar": "دريم ون: التخيّل القائم على الفيديو فقط يتيح التطوير الذاتي لنماذج العالم والعمل الموحدة",
-   "summary_ar": "يهدف العمل إلى إطلاق الإمكانات الكاملة لنماذج العالم والعمل لنقل معرفتها بالفيديو عن التفاعلات الفيزيائية والربط اللغوي إلى أفعال الروبوت، خاصة للتعميم على مهام جديدة. ويبتني النهج على استبصارين، أولهما تكييف هذه النماذج لتخيّل النجاح."
+   "title_ar": "ABForge: تعزيز الاستدلال التجريبي في النماذج اللغوية الكبيرة من أهداف التحقق إلى تصميم الاجتثاث المنضبط",
+   "summary_ar": "تختبر دراسات الاجتثاث المكونات المسؤولة عن نتائج الطريقة من بين أجزائها، ويتطلب تصميم إحداها اتخاذ قرارين: تحديد ما يجب اختباره، وكيفية اختباره عبر مقارنة منضبطة تُغيّر العامل المستهدف فقط. وقد صغنا هذين القرارين في مهمتين هما: تحديد هدف الاجتثاث و..."
   },
   {
-   "id": "2612.47935",
-   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-   "abstract": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies ro",
+   "id": "2612.39189",
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "abstract": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared hum",
    "authors": [
-    "Weifeng Lin",
-    "Xuecheng Wu",
-    "Ruiqi Yan",
-    "Chaojun Ni"
+    "Zihao Li",
+    "Sirui Chen",
+    "Xuying Ning",
+    "Tianxin Wei"
    ],
-   "link": "https://huggingface.co/papers/2612.47935",
+   "link": "https://huggingface.co/papers/2612.39189",
+   "src": "Hugging Face Papers",
+   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
+   "published": "2026-12-23T00:00",
+   "title_ar": "MetaEnv: التعلّم لبناء عالم أصيل للوكلاء",
+   "summary_ar": "بينما تبحث معظم دراسات وكلاء الذكاء الاصطناعي في كيفية تكيفهم مع العالم الحقيقي، فإن هذا العالم ليس بالضرورة ملائمًا لهم. ونحن نطرح منظورًا بديلًا يرى إمكانية تكييف العالم نفسه لدعم وكلاء الذكاء الاصطناعي على نحو أفضل، ونُقدّم نموذج التحسين الشامل للوكلاء (Agentic World Optimization)."
+  },
+  {
+   "id": "2612.48539",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "abstract": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insigh",
+   "authors": [
+    "Yingbo Xiao",
+    "Zhenyu Li",
+    "Bin Hu",
+    "Liujia Ma"
+   ],
+   "link": "https://huggingface.co/papers/2612.48539",
    "src": "Hugging Face Papers",
    "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
    "published": "2026-12-30T00:00",
-   "title_ar": "ريفلكس-آر يو إيه: وكلاء استخدام الروبوت سريعة واقتصادية التكلفة عبر أغلفة متطورة بشكل مشترك ومزيج من السياسات",
-   "summary_ar": "تتيح وكلاء استخدام الروبوت للنماذج البصرية اللغوية التحكم في الروبوتات عبر التخطيط واستخدام الأدوات والتحقق، لكن استدعاء نموذج كبير في كل خطوة تحكّم يعد بطيئاً ومكلفاً. ويعد الجمع بين نموذج طليعي كـ (النظام 2) وسياسة عمل سريعة كـ (النظام 1) بتقليل زمن التشغيل."
-  },
-  {
-   "id": "2612.49296",
-   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-   "abstract": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biase",
-   "authors": [
-    "Zanwei Zhou",
-    "Yizhen Zhang",
-    "Xijun Wang",
-    "Xiaobo Shu"
-   ],
-   "link": "https://huggingface.co/papers/2612.49296",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-30T00:00",
-   "title_ar": "فرض الإسقاط: تسوية تاريخية غير متحيزة لتوليد الفيديو على نطاق الدقائق",
-   "summary_ar": "تعتمد مولدات الفيديو ذاتية الانحدار على الإطارات السابقة للحفاظ على الاستمرارية الزمنية، غير أن هذا السجل المخزن ينقل أخطاء التوليد إلى التنبؤات المستقبلية. ولمنع النماذج من الاعتماد المفرط على السجل غير المثالي، يقدم العمل طريقة تسوية تاريخية بسيطة."
-  },
-  {
-   "id": "2612.44359",
-   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-   "abstract": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, ",
-   "authors": [
-    "Xuanwang Zhang",
-    "Yuteng Han",
-    "Xinyu Liu",
-    "Junze Zhu"
-   ],
-   "link": "https://huggingface.co/papers/2612.44359",
-   "src": "Hugging Face Papers",
-   "via": "انتقاءُ مجتمعِ الباحثين اليوميّ",
-   "published": "2026-12-29T00:00",
-   "title_ar": "ويب بروغرام بنش: هل تستطيع وكلاء البرمجة إعادة بناء تطبيقات حية من الصفر عبر التفاعل في وضع الصندوق الأسود؟",
-   "summary_ar": "حقق وكلاء البرمجة تقدماً كبيراً في إصلاح الأخطاء وتطبيق الميزات داخل المستودعات البرمجية الحالية، إلا أن بناء تطبيقات حقيقية كاملة من الصفر يظل تحدياً مفتوحاً. وتقيّم المعايير الحالية لتطوير البرمجيات جوانب جزئية فقط من هذه القدرة."
+   "title_ar": "ReconViaGen-Agent: تعزيز النماذج اللغوية البصرية مفتوحة الأوزان لإعادة بناء المشاهد القابلة للتعديل",
+   "summary_ar": "يمكن لوكلاء البرمجة إعادة بناء مشهد داخلي كبرنامج قابل للتنفيذ، يظل فيه كل كائن ومادة وإضاءة قابلاً للتعديل. ومع ذلك، لا تزال النماذج اللغوية البصرية (VLMs) مفتوحة الأوزان متأخرة عن النماذج المغلقة في الدقة الهندسية، كما أن برمجة كل كائن من الصفر تزيد المهمة صعوبة."
   }
  ],
  "n": 6
